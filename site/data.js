@@ -240,6 +240,24 @@ const ARCHETYPES = {
       avoid: "Treating an aggregator that captures your incentive market as a partner rather than a competitor for the margin",
     },
   },
+  PENDLE: {
+    name: "Meta-yield venue",
+    exemplar: "Pendle",
+    thesis: "The meta-yield venue that monetizes everyone else's GTM.",
+    wedge: "Yield tokenization (PT/YT)",
+    channels: "Collateral listings; issuer campaigns",
+    incentiveStyle: "Rides others' points; vePENDLE to sPENDLE",
+    llamaName: "Pendle", llamaCategory: "Yield",
+    trap: "Your TVL is a derivative of everyone else's incentive cycles. Build the cycle-agnostic revenue leg before that cycle turns, not after, and don't call an early uptick proof it worked.",
+    file: CS + "pendle.md",
+    related: ["CURVE", "ETHENA"],
+    next90: {
+      prove: "A cycle-agnostic revenue source (fees not tied to any single points season or funding regime) live before the cycle you ride turns",
+      delay: "Treating a post-pivot uptick as proof the pivot worked",
+      watch: "TVL as a multiple of your pre-narrative base, not just the peak-to-trough drawdown",
+      avoid: "Marketing yourself as \"the venue\" without a plan for when the campaigns you ride go quiet",
+    },
+  },
 };
 
 const QUESTIONS = [
@@ -270,6 +288,7 @@ const QUESTIONS = [
       { label: "Tokenized treasury / regulated yield access", scores: { ONDO: 4 } },
       { label: "DEX / trading / liquidity infrastructure", scores: { UNI: 3 } },
       { label: "DEX / incentive marketplace (gauge votes, ve-tokenomics, bribe market)", scores: { CURVE: 4, UNI: 1 } },
+      { label: "Yield tokenization / meta-yield venue (splits yield into fixed + leveraged claims)", scores: { PENDLE: 4 } },
       { label: "An entirely new primitive, no existing category", scores: { EIGEN: 3, ETHENA: 1 } },
     ],
   },
@@ -284,7 +303,7 @@ const QUESTIONS = [
       { label: "A chain/foundation sponsors me as their ecosystem default", scores: { JUSTLEND: 6, SPARK: 1 } },
       { label: "I build on top of incumbents and inherit their trust/liquidity", scores: { MORPHO: 6, LIDO: 1 } },
       { label: "I already have (or am close to) a distribution deal with an exchange, wallet, or fintech", scores: { AAVE: 5, ETHENA: 2, MORPHO: 1 } },
-      { label: "Strong credibility capital (top-tier VC, academic, founder brand) behind a new narrative", scores: { EIGEN: 3, LIDO: 1, ETHENA: 1, CURVE: 2 } },
+      { label: "Strong credibility capital (top-tier VC, academic, founder brand) behind a new narrative", scores: { EIGEN: 3, LIDO: 1, ETHENA: 1, CURVE: 2, PENDLE: 2 } },
       {
         label: "None of the above, product + incentives, bootstrapped in the open",
         recommenderLabel: "None of these yet, I'd be bootstrapping",
@@ -298,7 +317,7 @@ const QUESTIONS = [
     subtitle: "Not who you hope to serve eventually. Who actually shows up first.",
     recommenderTitle: "Who would you target first?",
     options: [
-      { label: "Retail DeFi users, directly on my front end", scores: { UNI: 2, ETHERFI: 2, LIDO: 1, ETHENA: 1 } },
+      { label: "Retail DeFi users, directly on my front end", scores: { UNI: 2, ETHERFI: 2, LIDO: 1, ETHENA: 1, PENDLE: 3 } },
       { label: "Developers / other protocols (B2B)", scores: { UNI: 3, MORPHO: 2, EIGEN: 2 } },
       { label: "Exchanges, wallets, fintechs who embed me (B2B2C)", scores: { AAVE: 3, MORPHO: 3, ETHENA: 2 } },
       { label: "Institutions (funds, DAO treasuries, TradFi)", scores: { ONDO: 3, MAPLE: 3, LIDO: 1 } },
@@ -348,7 +367,7 @@ const QUESTIONS = [
     subtitle: null,
     options: [
       { label: "Crowded, I win on execution and distribution", scores: { AAVE: 1, MORPHO: 2, ETHERFI: 1 } },
-      { label: "Existing category with a structural twist (better rates, liquid wrapper, new collateral)", scores: { MORPHO: 2, ETHENA: 2, LIDO: 1, CURVE: 1 } },
+      { label: "Existing category with a structural twist (better rates, liquid wrapper, new collateral)", scores: { MORPHO: 2, ETHENA: 2, LIDO: 1, CURVE: 1, PENDLE: 1 } },
       { label: "I'm creating the category, it doesn't exist yet", scores: { EIGEN: 3, ETHENA: 1 } },
     ],
   },
@@ -362,7 +381,7 @@ const QUESTIONS = [
       { label: "We do: our own app or front end is the primary touchpoint", scores: { UNI: 2, ETHERFI: 1, ETHENA: 1 } },
       { label: "Partners do: exchanges, wallets, custodians, fintechs embed us", scores: { AAVE: 5, MORPHO: 2, ETHENA: 2 } },
       { label: "A parent ecosystem does: DAO, chain, or foundation channels users to us", scores: { SPARK: 5, JUSTLEND: 3 } },
-      { label: "Integrators/builders do: other protocols build on top of us", scores: { MORPHO: 5, EIGEN: 2, UNI: 1, CURVE: 3 } },
+      { label: "Integrators/builders do: other protocols build on top of us", scores: { MORPHO: 5, EIGEN: 2, UNI: 1, CURVE: 3, PENDLE: 2 } },
       { label: "Institutional sales/distribution partners do: brokers, allocators, custodians", scores: { ONDO: 4, MAPLE: 3 } },
     ],
   },

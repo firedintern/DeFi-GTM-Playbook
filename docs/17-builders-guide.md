@@ -18,3 +18,4 @@ Read the [Cross-Protocol Synthesis](15-synthesis.md) first for the patterns, the
 | Building on a single chain ecosystem | [JustLend](protocols/justlend.md), [Spark](protocols/spark.md) | Sponsorship works but does not travel |
 | Designing emissions, gauges, or a bribe system | [Curve](protocols/curve.md), [Appendix B.6](appendix-b-glossary.md#b6-governance-tokenomics-and-bribes) | Sell the decision, but plan for decay |
 | Renting governance as distribution (no ve-system of your own) | [Curve](protocols/curve.md#the-curve-wars-and-the-crvcvx-correlation), [Appendix B.6](appendix-b-glossary.md#b6-governance-tokenomics-and-bribes) | Buy votes or bribes to rent someone else's liquidity |
+| Monetizing other protocols' incentive spend | [Pendle](protocols/pendle.md#the-points-meta-symbiosis-ptyt-as-everyone-elses-leverage-venue), [Ethena](protocols/ethena.md) | Be the venue their campaigns need |

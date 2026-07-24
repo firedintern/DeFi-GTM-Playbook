@@ -1,6 +1,6 @@
 # DeFi GTM Playbook
 
-**GTM & Growth Strategies of the Leading DeFi Protocols**: thirteen protocol case studies, a cross-protocol synthesis, and a condensed playbook for builders. Fact-checked edition (v11), July 2026.
+**GTM & Growth Strategies of the Leading DeFi Protocols**: fourteen protocol case studies, a cross-protocol synthesis, and a condensed playbook for builders. Fact-checked edition (v13), July 2026.
 
 This project looks at how the most successful DeFi protocols went to market and grew, and distills a repeatable playbook from the patterns. It is open source: corrections, updates as protocols evolve, and new case studies are welcome via PR; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -14,8 +14,8 @@ All three are static, self-contained pages (no tracking, no external calls beyon
 
 ## Contents
 
-- **[Market snapshot](docs/01-market-snapshot.md)**: the thirteen-protocol set, TVL, and primary GTM motion at a glance.
-- **Case studies** (in `docs/protocols/`): [Aave](docs/protocols/aave.md), [Lido](docs/protocols/lido.md), [Morpho](docs/protocols/morpho.md), [Sky (MakerDAO)](docs/protocols/sky-maker.md), [Spark](docs/protocols/spark.md), [EigenCloud](docs/protocols/eigencloud.md), [Ethena](docs/protocols/ethena.md), [Maple Finance](docs/protocols/maple-finance.md), [JustLend](docs/protocols/justlend.md), [Ondo Finance](docs/protocols/ondo-finance.md), [ether.fi](docs/protocols/etherfi.md), [Uniswap](docs/protocols/uniswap.md), [Curve](docs/protocols/curve.md).
+- **[Market snapshot](docs/01-market-snapshot.md)**: the fourteen-protocol set, TVL, and primary GTM motion at a glance.
+- **Case studies** (in `docs/protocols/`): [Aave](docs/protocols/aave.md), [Lido](docs/protocols/lido.md), [Morpho](docs/protocols/morpho.md), [Sky (MakerDAO)](docs/protocols/sky-maker.md), [Spark](docs/protocols/spark.md), [EigenCloud](docs/protocols/eigencloud.md), [Ethena](docs/protocols/ethena.md), [Maple Finance](docs/protocols/maple-finance.md), [JustLend](docs/protocols/justlend.md), [Ondo Finance](docs/protocols/ondo-finance.md), [ether.fi](docs/protocols/etherfi.md), [Uniswap](docs/protocols/uniswap.md), [Curve](docs/protocols/curve.md), [Pendle](docs/protocols/pendle.md).
 - **[Cross-protocol synthesis](docs/15-synthesis.md)**: the recurring patterns, incentive-architecture quality test, GTM archetype map, and common failure modes.
 - **[Condensed playbook](docs/16-playbook.md)**: the distilled sequence for a new DeFi protocol's GTM.
 - **[Builder's guide](docs/17-builders-guide.md)**: maps common builder situations ("designing a points campaign," "landing a B2B2C embed") to the case studies worth reading.
@@ -24,7 +24,7 @@ All three are static, self-contained pages (no tracking, no external calls beyon
 
 ## Methodology and how to read claims
 
-The protocol set is fixed: Aave, Lido, Morpho, Sky (MakerDAO), Spark, EigenCloud (EigenLayer), Ethena, Maple Finance, JustLend, Ondo Finance, ether.fi, Uniswap, and Curve, anchored on the DeFiLlama TVL leaderboard and finalized editorially (see [Appendix A](docs/appendix-a-methodology.md)). Each profile covers the founding wedge, the launch GTM, the growth levers that compounded, distribution channels, and the current phase.
+The protocol set is fixed: Aave, Lido, Morpho, Sky (MakerDAO), Spark, EigenCloud (EigenLayer), Ethena, Maple Finance, JustLend, Ondo Finance, ether.fi, Uniswap, Curve, and Pendle, anchored on the DeFiLlama TVL leaderboard and finalized editorially (see [Appendix A](docs/appendix-a-methodology.md)). Each profile covers the founding wedge, the launch GTM, the growth levers that compounded, distribution channels, and the current phase.
 
 Three types of statement appear in this document, and they carry different confidence:
 
