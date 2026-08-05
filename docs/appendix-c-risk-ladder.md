@@ -1,4 +1,4 @@
-# Appendix C: The Risk Ladder (Why APY Alone Is Not a GTM Metric)
+# Appendix C: The Risk Ladder
 
 A protocol advertising a headline APY is making an implicit claim about risk, whether it says so or not. Two products at 8% APY are not the same offer if one carries smart-contract risk on a single audited lending pool and the other carries 3x liquidation risk on a looped position. **The right comparison is never APY-vs-APY. It is APY-per-unit-of-risk**, where the risk vector spans smart-contract risk (bugs, exploits), oracle risk (mispriced collateral), liquidity risk (cannot exit at NAV), counterparty risk (issuer or exchange fails), leverage risk (liquidation cascade), and adverse-selection risk (informed traders extract value from passive positions).
 
