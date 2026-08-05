@@ -16,6 +16,8 @@ High-quality examples: [Lido](protocols/lido.md)'s Curve subsidies (bought credi
 
 Low-quality, from the same set: [Spark](protocols/spark.md)'s TVL swings with campaign cycles; [EigenLayer](protocols/eigencloud.md)'s TVL fell roughly 75% from peak once points-era expectations cleared; [Sky](protocols/sky-maker.md)'s migration bonuses moved tokens faster than preference; [Curve](protocols/curve.md)'s ~95% drawdown from its January 2022 peak as emissions-priced liquidity lost to revenue-backed and embedded models; [Pendle](protocols/pendle.md)'s ~91% drawdown from its September 2025 peak, since a venue priced off other protocols' incentive cycles decays when those cycles turn. Same instrument, opposite outcomes. The difference is whether the subsidy targets a structural doubt or simulates product-market fit.
 
+A related lens: incentive quality is inseparable from which risk rung the yield sits on. A protocol advertising an aggressive APY without disclosing the leverage, counterparty, or liquidity risk behind it is running the same failure mode as an unanchored subsidy, just priced through risk instead of through emissions. See [Appendix C: the risk ladder](appendix-c-risk-ladder.md) for the eight-rung breakdown and which case studies sit on which rung.
+
 ## GTM archetype map
 
 | Protocol | Primary wedge | GTM archetype | Main channels | Incentive style |

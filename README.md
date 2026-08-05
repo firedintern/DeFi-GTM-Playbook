@@ -21,6 +21,7 @@ All three are static, self-contained pages (no tracking, no external calls beyon
 - **[Builder's guide](docs/17-builders-guide.md)**: maps common builder situations ("designing a points campaign," "landing a B2B2C embed") to the case studies worth reading.
 - **[Appendix A: methodology](docs/appendix-a-methodology.md)**: protocol selection rationale and full source list.
 - **[Appendix B: GTM grammar](docs/appendix-b-glossary.md)**: the mechanics behind the growth loops (LP tokens, looping, LSTs/LRTs, points, veTokenomics, and more), each explained by why it matters for GTM. Skim this first if you're new to DeFi.
+- **[Appendix C: the risk ladder](docs/appendix-c-risk-ladder.md)**: why APY alone is not a GTM metric, an eight-rung risk taxonomy (adapted from Re7 Capital) from native staking to basis trading, and which case studies sit on which rung.
 
 ## Methodology and how to read claims
 
