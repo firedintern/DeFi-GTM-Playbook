@@ -17,7 +17,8 @@ from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SLUGS = ["aave", "lido", "morpho", "sky", "spark", "eigencloud", "ethena", "maple-finance",
-         "justlend", "ondo-finance", "ether.fi", "uniswap", "curve-finance", "pendle"]
+         "justlend", "ondo-finance", "ether.fi", "uniswap", "curve-finance", "pendle",
+         "hyperliquid"]
 
 
 def history(slug):

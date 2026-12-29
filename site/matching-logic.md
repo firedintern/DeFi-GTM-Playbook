@@ -1,6 +1,6 @@
 # GTM Archetype Finder: Question Bank & Scoring Spec
 
-Design spec for the interactive portal. The quiz maps a founder's answers to the closest GTM archetype(s) from the [fourteen case studies](../docs/15-synthesis.md#gtm-archetype-map), with transparent scoring. Every match must be explainable as "you answered X, which is the pattern <protocol> used."
+Design spec for the interactive portal. The quiz maps a founder's answers to the closest GTM archetype(s) from the [fifteen case studies](../docs/15-synthesis.md#gtm-archetype-map), with transparent scoring. Every match must be explainable as "you answered X, which is the pattern <protocol> used."
 
 The tool classifies **current shape** for founders who are already building, and offers a **grounded recommendation** for founders who aren't yet; see [Mode split](#mode-split-diagnostic-vs-recommender) below. For anyone with a current shape, every question describes what they already have or are doing today (their actual cold-start resource, actual user relationship, actual yield source), not what they should aspire to become. That keeps the result a diagnostic ("here's the pattern you're already in, and its trap") rather than a recommendation, which matters because the stakes of a wrong recommendation are much higher than the stakes of a wrong diagnosis. Pre-idea founders have no current shape to diagnose, so they get a different question set and a different framing; see below.
 
@@ -54,7 +54,7 @@ The pattern across every rewrite: diagnostic mode asks about **fact** (what is t
 
 ---
 
-## The 14 archetypes
+## The 15 archetypes
 
 | ID | Archetype | Exemplar | Case study |
 |---|---|---|---|
@@ -72,10 +72,13 @@ The pattern across every rewrite: diagnostic mode asks about **fact** (what is t
 | `UNI` | Developer platform | Uniswap | [uniswap.md](../docs/protocols/uniswap.md) |
 | `CURVE` | Incentive marketplace (ve) | Curve | [curve.md](../docs/protocols/curve.md) |
 | `PENDLE` | Meta-yield venue | Pendle | [pendle.md](../docs/protocols/pendle.md) |
+| `HYPER` | Owned venue, opened to builders | Hyperliquid | [hyperliquid.md](../docs/protocols/hyperliquid.md) |
 
 **v4 revision.** Adds Curve as a 13th archetype following the v11 research update. Curve's GTM shape (sell the emissions decision via gauge votes; customers become token buyers; distribution outsourced to a third-party bribe market) doesn't overlap cleanly with any existing option, so it gets one new decisive signal (Q1's new "DEX / incentive marketplace" option, +4) plus light secondary scoring (+1 to +3) on existing options in Q2, Q7, Q9, and Q10 where its pattern overlaps with Lido, Morpho, and Uniswap's. No existing option's scoring for the other 12 archetypes changed. CURVE's max plausible score (~13) sits below the other archetypes' typical 16-24 winning range by design: it is a narrower, more mechanically specific pattern (it requires a gauge/ve-system to fit), so it should surface confidently only when a founder's answers point at token-directed emissions markets, not as a default high scorer.
 
 **v5 revision.** Adds Pendle as a 14th archetype following the v13 research update. Pendle is mechanically adjacent to Curve (same ve-model lineage, same Convex-style aggregator pattern via Penpie/Equilibria), but its actual GTM engine is distinct: it doesn't sell a governance vote over its own emissions, it sells yield-splitting (PT/YT) that monetizes *other protocols'* points campaigns as a leverage venue. Distinguishing them in scoring: Pendle gets its own decisive Q1 signal ("Yield tokenization / meta-yield venue," +4) rather than sharing Curve's "incentive marketplace" option, plus light secondary scoring (+1 to +3) on Q2 (surviving two years pre-PMF is a credibility-capital story, same bucket Curve and EigenCloud share), Q3 (Pendle's real users are retail yield/points farmers trading PT/YT directly, a genuinely distinct primary-user profile from Curve's protocol-to-protocol pattern), Q7 (structural-twist category status, same bucket Curve shares), and Q9 (integrators/builders own distribution, shared with Curve and Morpho, since Pendle also grows by having other protocols route users through it). PENDLE deliberately does not get Q10 scoring: unlike Curve (whose durable pull is genuinely "deep liquidity and integrations"), Pendle's own case study is explicit that its cycle-agnostic pivots (Boros, Citadels) have not yet proven durable, so awarding it the same "deep liquidity, integrations, composability" signal as Curve would overstate a claim the research itself flags as unresolved. Without a Q10 contribution, PENDLE's max plausible score across all combinations is a flat tie with MORPHO/EIGEN at 9, never a clean win; the Q3 signal breaks that tie and lifts PENDLE's max to ~12, still below CURVE's ~13 and the other archetypes' 16-24 range, reflecting that it is the narrowest, most mechanically specific pattern in the set. No existing option's scoring for the other 13 archetypes changed.
+
+**v6 revision.** Adds Hyperliquid as a 15th archetype (December 2026). A perpetuals exchange had no matching option in Q1, so a new one carries the decisive signal (+5). The other weights are +1 to +3, small enough that they rarely move results for anyone who does not pick the new option: across all 3,326,400 combinations of the earlier options, 0.85% get a different headline result. This revision also fixes shared links, which failed for the last Q1 option because its index has two digits.
 
 ---
 
@@ -100,6 +103,7 @@ Split the old "credit/RWA" bucket in two. Maple and Ondo are adjacent by categor
 | DEX / incentive marketplace (gauge votes, ve-tokenomics, bribe market) | **CURVE +4**, UNI +1 |
 | Yield tokenization / meta-yield venue (splits yield into fixed + leveraged claims) | **PENDLE +4** |
 | An entirely new primitive (no existing category) | EIGEN +3, ETHENA +1 |
+| Perpetuals / order-book exchange | **HYPER +5** |
 
 ### Q2. What's your cold-start resource? (the biggest single differentiator)
 
@@ -112,7 +116,7 @@ Added a fifth option, "already have a partner channel," since B2B2C archetypes (
 | I build on top of incumbents and inherit their trust/liquidity | **MORPHO +6**, LIDO +1 |
 | I already have (or am close to) a distribution deal with an exchange, wallet, or fintech | **AAVE +5**, ETHENA +2, MORPHO +1 |
 | Strong credibility capital (top-tier VC, academic, founder brand) behind a new narrative | EIGEN +3, LIDO +1, ETHENA +1, CURVE +2, PENDLE +2 |
-| None of the above, product + incentives, bootstrapped in the open | UNI +2, ETHENA +1, ETHERFI +1 |
+| None of the above, product + incentives, bootstrapped in the open | UNI +2, ETHENA +1, ETHERFI +1, HYPER +2 |
 
 ### Q3. Who is your primary user in year one?
 
@@ -120,7 +124,7 @@ Unchanged from v1, kept distinct from the new Q9 (distribution owner). This asks
 
 | Option | Scores |
 |---|---|
-| Retail DeFi users, directly on my front end | UNI +2, ETHERFI +2, LIDO +1, ETHENA +1, PENDLE +3 |
+| Retail DeFi users, directly on my front end | UNI +2, ETHERFI +2, LIDO +1, ETHENA +1, PENDLE +3, HYPER +1 |
 | Developers / other protocols (B2B) | UNI +3, MORPHO +2, EIGEN +2 |
 | Exchanges, wallets, fintechs who embed me (B2B2C) | AAVE +3, MORPHO +3, ETHENA +2 |
 | Institutions (funds, DAOs' treasuries, TradFi) | ONDO +3, MAPLE +3, LIDO +1 |
@@ -134,7 +138,7 @@ Rewritten from a 3-option "is there real yield" check into a 6-option question. 
 | Credit spreads / treasury yield / real cash flows | MAPLE +3, MORPHO +2, ONDO +1 |
 | Market-cyclical funding, staking, or basis trades | ETHENA +3, ETHERFI +2, EIGEN +1 |
 | Subsidy from a parent treasury, foundation, or ecosystem sponsor | **SPARK +4**, JUSTLEND +2 |
-| Utility or workflow advantage, not yield | UNI +2, EIGEN +1 |
+| Utility or workflow advantage, not yield | UNI +2, EIGEN +1, HYPER +1 |
 | Habit / default-money status: monetary distribution, not yield | **SKY +4** |
 | A compliance or access wrapper around assets that already yield elsewhere | **ONDO +4**, MAPLE +1 |
 
@@ -148,7 +152,7 @@ Split "all-in on one ecosystem" into sponsored-default vs. deliberate-single-cha
 | Ethereum-first, deep composability bet | LIDO +2, SKY +1, EIGEN +1 |
 | We're the default financial layer for one specific ecosystem (chain/foundation sponsored) | **JUSTLEND +5** |
 | Deliberately single-ecosystem for product or composability reasons, not sponsorship | SPARK +2, LIDO +1 |
-| Planning my own chain/L2 eventually | UNI +2, ETHENA +1 |
+| Planning my own chain/L2 eventually | UNI +2, ETHENA +1, HYPER +3 |
 
 ### Q6. When does compliance actually become necessary for growth?
 
@@ -159,15 +163,15 @@ Reframed from a posture self-report ("compliance-first" sounds mature and gets o
 | Day one, it's the wedge, not a later feature | ONDO +3, MAPLE +3 |
 | After PMF: permissionless core first, permissioned instances once it works | AAVE +2, LIDO +2, MAPLE +1, ETHENA +1 |
 | Only for a specific institutional wrapper, not the core product | MAPLE +2, LIDO +1, ETHENA +1 |
-| Probably never core to this wedge | UNI +1, AAVE +1 |
+| Probably never core to this wedge | UNI +1, AAVE +1, HYPER +1 |
 
 ### Q7. Category status
 
-Unchanged from v1.
+Unchanged from v1, apart from the HYPER weight added in v6.
 
 | Option | Scores |
 |---|---|
-| Crowded category, I win on execution/distribution | AAVE +1, MORPHO +2, ETHERFI +1 |
+| Crowded category, I win on execution/distribution | AAVE +1, MORPHO +2, ETHERFI +1, HYPER +1 |
 | Existing category with a structural twist (better rates, liquid wrapper, new collateral) | MORPHO +2, ETHENA +2, LIDO +1, CURVE +1, PENDLE +1 |
 | I'm creating the category, it doesn't exist yet | EIGEN +3, ETHENA +1 |
 
@@ -188,7 +192,7 @@ The single highest-leverage addition. This is what separates Aave (partners own 
 
 | Option | Scores |
 |---|---|
-| We do: our own app or front end is the primary touchpoint | UNI +2, ETHERFI +1, ETHENA +1 |
+| We do: our own app or front end is the primary touchpoint | UNI +2, ETHERFI +1, ETHENA +1, HYPER +2 |
 | Partners do: exchanges, wallets, custodians, fintechs embed us | **AAVE +5**, MORPHO +2, ETHENA +2 |
 | A parent ecosystem does: DAO, chain, or foundation channels users to us | **SPARK +5**, JUSTLEND +3 |
 | Integrators/builders do: other protocols build on top of us | **MORPHO +5**, EIGEN +2, UNI +1, CURVE +3, PENDLE +2 |
@@ -200,7 +204,7 @@ The second highest-leverage addition. This directly encodes the [incentive-quali
 
 | Option | Scores |
 |---|---|
-| Deep liquidity, integrations, and composability | **LIDO +5**, MORPHO +1, CURVE +3 |
+| Deep liquidity, integrations, and composability | **LIDO +5**, MORPHO +1, CURVE +3, HYPER +3 |
 | Better rates or balance-sheet efficiency that we can actually honor | AAVE +2, MORPHO +2, SPARK +1 |
 | Captive distribution from a sponsor or parent ecosystem | **SPARK +4**, JUSTLEND +3 |
 | A regulatory wrapper or institutional access path competitors don't have | **ONDO +4**, MAPLE +2 |
@@ -251,6 +255,7 @@ Scoring is identical in both modes: same weights, same engine, same 14 archetype
 | UNI | Free growth builds the moat but monetizing too early invites forks. Activate fees only once default status is unassailable |
 | CURVE | When incentives become a market, expect an aggregator to capture the margin. Emission-denominated moats decay as the emissions' value falls; build the real-revenue engine before the cycle turns, not after |
 | PENDLE | Your TVL is a derivative of everyone else's incentive cycles. Build the cycle-agnostic revenue leg before that cycle turns, not after, and don't call an early uptick proof it worked |
+| HYPER | Opening your listings does not guarantee many winners: one deployer holds 98% of Hyperliquid's builder-made open interest. And if your validators can overrule the market to protect your vault, users will price that in. |
 
 ### Next 90 days (per archetype)
 
@@ -272,6 +277,7 @@ Four short, concrete lines per archetype: one thing to prove, one to delay, a me
 | UNI | A second team building on your primitive without your help | Turning on fees or extraction before default status is unquestioned | External developers/integrations building on you, not just volume | Monetizing before the free-growth flywheel has fully compounded |
 | CURVE | A real-revenue engine (fees, not just emissions) live before the emissions cycle turns | Assuming votes/bribes alone are a durable moat | Share of your emissions value directed by third parties vs. your own treasury | Treating an aggregator that captures your incentive market as a partner rather than a competitor for the margin |
 | PENDLE | A cycle-agnostic revenue source (fees not tied to any single points season or funding regime) live before the cycle you ride turns | Treating a post-pivot uptick as proof the pivot worked | TVL as a multiple of your pre-narrative base, not just the peak-to-trough drawdown | Marketing yourself as "the venue" without a plan for when the campaigns you ride go quiet |
+| HYPER | Traders stay for execution and depth after the points end | Opening listings or front ends to partners before your own venue is worth plugging into | Share of volume and open interest that comes through your largest single partner | Quoting TVL as traction: for an exchange it is mostly trader collateral, so report fees and open interest |
 
 ---
 
@@ -311,13 +317,16 @@ Spark 18 · JustLend 8 · Morpho 6 · Aave 5 → **Primary SPARK, High confidenc
 Morpho 20 · Lido 11 · Aave 5 · EigenCloud 5 → **Primary MORPHO, High confidence** (20 ≥ 16 and ≥ 1.8× third place). No secondary (11 is 55% of 20, just under the bar). This is a much cleaner separation from Aave than v1 produced (14 vs. 6, a 43% ratio there too, but Aave was the *only* real contender; here Lido edges into second by way of the "durable pull = liquidity/integrations" answer, which sits closer to Morpho's own graduation story than to Aave's embedded-distribution story). The lesson holds even better than intended: Q9's "integrators own distribution" is a Morpho-exclusive +5 signal that Aave structurally cannot also claim, which is what the rewrite was for.
 
 **Persona 5 (v3, recommender mode): "founder with scattered, non-decisive answers": planning a lending product, credibility-capital cold start, targeting retail, betting on default-money habit (not yield) as the payer, deliberately single-chain, compliance only for a narrow institutional wrapper later, crowded category, running their own app, hoping a regulatory wrapper is the durable pull**
-PENDLE 5 (this persona's "targeting retail" answer now also carries Pendle's v5 Q3 signal), then a nine-way tie at 4 points each (AAVE, MORPHO, LIDO, ETHENA, UNI, ETHERFI, SKY, MAPLE, ONDO), Spark/EigenCloud at 3, CURVE at 2, JustLend at 1 → **Low-confidence fallback** (top score 5 < 8). Still the correct outcome, not a bug: PENDLE's lead is a single point over the pack, from one retail-facing option, not a decisive +5/+6 signal, so it does not change the actual takeaway. None of this founder's answers landed on a decisive signal for any single archetype, so the field stays scattered at the floor value everyone gets from the common-signal questions. No flags fire either; the answers are too scattered to trigger any specific one. Result page shows "the field is open" framing and points to the [synthesis](../docs/15-synthesis.md) and [builder's guide](../docs/17-builders-guide.md) instead of forcing a pick. This is a legitimate and useful pre-idea outcome: it tells this founder that none of their current answers (credibility capital, retail focus, monetary-habit bet, single-chain, narrow compliance) is yet decisive enough to commit to a specific playbook, and that the highest-leverage next step is landing one of Q2's or Q9's decisive-signal answers (a real partner conversation, a real parent-treasury relationship) rather than continuing to plan in the abstract.
+PENDLE 5 (this persona's "targeting retail" answer now also carries Pendle's v5 Q3 signal), then a ten-way tie at 4 points each (AAVE, MORPHO, LIDO, ETHENA, UNI, ETHERFI, SKY, MAPLE, ONDO, HYPER), Spark/EigenCloud at 3, CURVE at 2, JustLend at 1 → **Low-confidence fallback** (top score 5 < 8). Still the correct outcome, not a bug: PENDLE's lead is a single point over the pack, from one retail-facing option, not a decisive +5/+6 signal, so it does not change the actual takeaway. None of this founder's answers landed on a decisive signal for any single archetype, so the field stays scattered at the floor value everyone gets from the common-signal questions. No flags fire either; the answers are too scattered to trigger any specific one. Result page shows "the field is open" framing and points to the [synthesis](../docs/15-synthesis.md) and [builder's guide](../docs/17-builders-guide.md) instead of forcing a pick. This is a legitimate and useful pre-idea outcome: it tells this founder that none of their current answers (credibility capital, retail focus, monetary-habit bet, single-chain, narrow compliance) is yet decisive enough to commit to a specific playbook, and that the highest-leverage next step is landing one of Q2's or Q9's decisive-signal answers (a real partner conversation, a real parent-treasury relationship) rather than continuing to plan in the abstract.
 
 **Persona 6 (v4, added for the Curve archetype): "gauge-and-bribe founder": building a DEX/incentive marketplace, credibility-capital cold start, targeting other protocols (B2B), yield from a utility/workflow advantage rather than a payer, Ethereum-first, compliance probably never core, existing category with a structural twist, other protocols/integrators own distribution, deep liquidity and integrations as the durable pull**
 Curve 13 · Morpho 10 · EigenCloud 9 · Lido 9 · Pendle 5 · Uniswap 8 → **Primary CURVE, Mixed archetype** (10 is 77% of 13, above the 60% secondary bar). This is an honest result, not a miscalibration: Curve's B2B-via-integrators distribution and its "deep liquidity, integrations, composability" durable pull overlap in real ways with Morpho's embedded-B2B-infrastructure DNA (both grow by having other protocols build on top of them), so the two options that carry Curve's only decisive signals (Q1's new option, +4, and Q9's "integrators/builders" and Q10's "liquidity/integrations," +3 each) also feed Morpho, Lido, and EigenCloud. Pendle scores from its shared Q2 credibility-capital and Q9 integrators/builders weights, well below Curve's decisive Q1 signal. No flags fire (this persona's Q6 = "probably never core" would normally be flag-neutral for a non-credit, non-compliance archetype). Confirms Curve is reachable as a primary match without a forced or artificially inflated score, and that adding Curve, then Pendle, did not change any of Personas 1-5's primary or secondary outcome (Persona 4 gains a new third-place CURVE score of 7 and a PENDLE score of 3, since its "integrators own distribution" answer carries both archetypes' light secondary weights, but this sits well below Morpho's winning 20 and doesn't cross the 60% secondary threshold, so Persona 4's result is unchanged).
 
 **Persona 7 (v5, added for the Pendle archetype): "yield-splitting founder": building a yield-tokenization/meta-yield venue, credibility-capital cold start (survived years pre-PMF), targeting retail yield/points farmers directly, yield from a utility/workflow advantage (PT/YT mechanics, not a payer), Ethereum-first, compliance probably never core, existing category with a structural twist, other protocols/integrators own distribution, honestly not much pull without incentives yet**
 Pendle 12 · EigenCloud 7 · Morpho 7 · Ethena 6 · Curve 6 · Uniswap 6 · Lido 5 · ether.fi 5 → **Primary PENDLE, Weak fit** (12 is in the 8-15 band, and 7 is 58% of 12, just under the 60% secondary bar, so no runner-up qualifies as "Mixed"). This is the honest outcome, not a shortfall: Pendle's own case study is explicit that its position is unresolved (a ~91%-off-peak drawdown and unproven cycle-agnostic pivots), and a founder whose answers land them on this pattern without a Q10 durable-pull signal should see that reflected as a real but thin match, not a confident one. Pendle's score comes from three signals stacking: Q1's decisive "yield tokenization / meta-yield venue" (+4), Q3's "retail users directly" (+3, the signal added specifically to make Pendle reachable, since Pendle's real users are the farmers and fixed-income buyers trading PT/YT, not an embedding partner or an institution), and Q9's "integrators/builders own distribution" (+2, shared with Curve and Morpho). The honest Q10 answer ("not much pull without incentives yet") deliberately does not feed PENDLE at all, matching the case study's own finding that Pendle's cycle-agnostic pivots (Boros, Citadels) have not yet proven durable; a founder answering this honestly should not get a false "durable pull" signal, and the resulting Weak-fit band is the mechanism that keeps that honesty visible in the result. Mercenary-TVL flag does not fire here (gated to pre-liquidity stages; this persona reads as already live via Q1/Q3, not routed through Q8's pre-idea branch in this worked example). Confirms Pendle is reachable as a primary match without the Q10 boost Curve received, that its ceiling correctly reads as thin rather than decisive, and that adding Pendle's four scoring touches did not flip any of Personas 1-6's primary or secondary outcome (see the updated Persona 5 and Persona 6 entries above for the specific score changes Pendle introduced there).
+
+**Persona 8 (v6, added for the Hyperliquid archetype): "order-book founder": building a perpetuals exchange, bootstrapped, targeting traders on their own front end, utility rather than yield, planning their own chain, compliance probably never core, crowded category, owns the user relationship, deep liquidity as the durable pull**
+Hyperliquid 19 · Uniswap 11 · Lido 6 → **Primary HYPER, High confidence** (19 ≥ 16 and ≥ 1.8× third place). No secondary (11 is 58% of 19, just under the bar). The mirror case also holds: the same founder building a general DEX with a developer ecosystem as the durable pull scores Uniswap 19 · Hyperliquid 11. The compliance-inevitability flag fires (Q6 = "probably never core"), which suits an exchange now negotiating regulated U.S. access.
 
 ---
 
@@ -327,6 +336,6 @@ Pendle 12 · EigenCloud 7 · Morpho 7 · Ethena 6 · Curve 6 · Uniswap 6 · Lid
 - Stack: single-page vanilla JS, no backend, deployed via GitHub Pages from this repo.
 - Every result links back to the markdown case studies. The portal is a front door to the playbook, not a replacement for it.
 - The scoring matrix in this file is the source of truth; `site/data.js` mirrors it.
-- Answers still encode into the URL hash for sharing; the hash format grows from 8 digits to 10.
+- Answers still encode into the URL hash for sharing; the hash format grows from 8 digits to 10. Since v6 each answer is one base-36 character, so option 11 and up fit. Old all-digit links still work.
 - **Mode implementation (v3)**: Q8 moves to the first question asked. Its answer sets a `mode` flag (`"recommender"` if "Idea / pre-build", else `"diagnostic"`) that the UI reads twice: (1) to pick which stem text renders for Q1–Q7/Q9–Q10 (see the [wording table](#recommender-mode-question-wording); same `scores` objects, just an alternate `recommenderLabel` string per option where it differs from the diagnostic label), and (2) at result time, to gate which sections render (per [Result logic](#result-logic) rule 7) and which flags are eligible to fire (per the Both/Diagnostic-only column above). No second scoring engine, no second archetype dataset; `mode` is read-only metadata that changes labels and visibility, never point values.
 - Data model addition needed in `data.js`: each option in Q1, Q2, Q4, Q5, Q9, Q10 gains an optional `recommenderLabel` field (falls back to `label` when absent, since Q3/Q5/Q7's options carry over verbatim per the wording table). Each question object gains a `recommenderTitle`/`recommenderSubtitle` pair alongside `title`/`subtitle`. `FLAGS` entries gain a `modes: ["diagnostic", "recommender"]` array (defaulting to both) so the two diagnostic-only flags can declare `modes: ["diagnostic"]`.

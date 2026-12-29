@@ -46,11 +46,41 @@ Block [26738881](https://etherscan.io/block/26738881), 2026-12-29 22:14 UTC.
 | Share of Ethereum USDS sitting in sUSDS. | 71.0% | derived from the rows above | [sky-maker](protocols/sky-maker.md) |
 <!-- ONCHAIN:END -->
 
+## Hyperliquid
+
+Hyperliquid runs its own chain, so these checks use its public API instead of an Ethereum contract. Run them with:
+
+```bash
+python3 scripts/verify_hyperliquid.py
+```
+
+The API only returns the current state, so a later run will not match this table. You are also trusting Hyperliquid's own server unless you run a node. Used in the [Hyperliquid case study](protocols/hyperliquid.md).
+
+<!-- HYPERLIQUID:START -->
+Read at 2026-12-29 22:42 UTC.
+
+| Check | Result | API request |
+|---|---|---|
+| Open interest, core markets | $6.56B | `metaAndAssetCtxs` |
+| Open interest, builder-deployed (HIP-3) markets | $4.61B | `metaAndAssetCtxs` for each exchange in `perpDexs` |
+| HIP-3 share of open interest | 41.3% | derived |
+| HIP-3 share of 24h volume | 31.1% | derived |
+| Largest HIP-3 exchange (`xyz`), share of HIP-3 open interest | 98.2% | derived |
+| HYPE held by the Assistance Fund | 50,621,865 HYPE | `spotClearinghouseState` |
+| What the fund paid for it | $1.55B | `spotClearinghouseState`, `entryNtl` |
+| HYPE credited to users at genesis | 270,937,789 HYPE to 94,019 addresses | `tokenDetails`, leaving out four non-user balances |
+| Validators | 27 active of 35 | `validatorSummaries` |
+| Stake on the 5 Hyper Foundation validators | 47.6% | `validatorSummaries` |
+| Stake on the ten largest validators | 76.4% | `validatorSummaries` |
+| HLP vault value | $140.1M | `vaultDetails` |
+| HLP all-time profit | $142.0M | `vaultDetails` |
+<!-- HYPERLIQUID:END -->
+
 ## What this does and does not prove
 
 - It proves a number stored in a contract at a given block: a supply, a balance, a setting.
 - It does not prove dollar TVL, which also needs prices, or why something happened.
-- It covers Ethereum mainnet only. Supply on other chains is not included.
+- The contract checks cover Ethereum mainnet only. Supply on other chains is not included.
 - Contract addresses come from the protocol's own repositories where possible, or from DefiLlama's adapters. Each source is recorded in [checks.json](../data/onchain/checks.json).
 
 ## Add a check
@@ -64,7 +94,7 @@ These claims could be proven on-chain but have no verified transaction or contra
 | Claim | What would prove it |
 |---|---|
 | Aave's ~29,835 WETH shortfall on Arbitrum | `getReserveDeficit` on the Aave V3 Arbitrum pool |
-| The KelpDAO exploit mint, 18 April 2026 | The bridge transaction hash |
+| The KelpDAO bridge exploit, 18 April 2026 | The bridge transaction hash |
 | 100M UNI treasury burn, 27 December 2025 | The burn transaction hash |
 | UNI airdrop reached ~250K addresses | Claim events on the Uniswap merkle distributor |
 | JST burned: 1.88B | JST balance of the burn address on Tron |

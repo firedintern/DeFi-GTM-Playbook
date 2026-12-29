@@ -8,6 +8,7 @@ The case for this protocol set has not changed: TVL and revenue are concentrated
 |---|---|---|---|---|---|---|---|
 | [Lido](protocols/lido.md) | Liquid staking | $16.0B | $14.8B | -8% | $42.5B (2025-08) | Liquidity-first + integrations | Subsidized Curve stETH/ETH pool |
 | [Aave](protocols/aave.md) | Lending | $12.8B | $13.9B | +9% | $45.8B (2025-10) | Product innovation + embedded distribution | Pivot from P2P; wallet/fintech integrations |
+| [Hyperliquid](protocols/hyperliquid.md) (b) | Perps exchange | $5.9B | $7.1B | +20% | $9.1B (2026-09) | Own venue, then opened to builders | Self-funded airdrop; HIP-3 markets |
 | [Morpho](protocols/morpho.md) | Lending infra | $7.0B | $8.8B | +25% | $11.6B (2026-11) | B2B "DeFi mullet" | Powering Coinbase loans; curator ecosystem |
 | [JustLend](protocols/justlend.md) | Lending (Tron) | $3.4B | $5.4B | +62% | $9.3B (2024-12) | Ecosystem-default status | Official Tron lender; energy rental |
 | [Ethena](protocols/ethena.md) | Synthetic dollar | $4.5B | $5.4B | +20% | $15.0B (2025-10) | Points + CEX distribution | Shards/Sats campaigns; native yield |
@@ -25,7 +26,8 @@ The case for this protocol set has not changed: TVL and revenue are concentrated
 
 **Some July figures were on a different basis.** The July edition showed Aave at $23.3B, Morpho at $10.8B and Maple at $4.1B. For Aave, that matches TVL plus borrowed funds ($12.8B + $10.3B). The other two look like the same issue. Use this table instead.
 
-- (a) DefiLlama's feed has no history for Ondo. This is [Bitquery's on-chain count](https://bitquery.io/investigations/ondo-finance-tokens-onchain) across 14 chains, from around the start of December.
+- (a) DefiLlama's feed has no history for Ondo. This is [Bitquery's on-chain count](https://bitquery.io/investigations/ondo-finance-tokens-onchain) across 14 chains, at the end of 19 November.
+- (b) Mostly trader collateral, so it is not comparable with lending or staking deposits. Fees and open interest are better measures.
 - Maple also reports $4.73B of AUM for Q3 2026, which is a different measure.
 
 **Raw data**

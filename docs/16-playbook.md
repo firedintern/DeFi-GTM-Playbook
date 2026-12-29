@@ -1,6 +1,6 @@
 # Condensed GTM Playbook for a New DeFi Protocol
 
-Distilled from the fourteen cases, in rough sequence. Each step names its exemplars.
+Distilled from the fifteen cases, in rough sequence. Each step names its exemplars.
 
 - **Wedge** ([Aave](protocols/aave.md), [Lido](protocols/lido.md), [Maple](protocols/maple-finance.md), [Ethena](protocols/ethena.md)): attack one balance-sheet pain point that becomes urgent during a market, chain, or regulatory transition.
 - **Cold start** (trust: [Morpho](protocols/morpho.md); capital: [Spark](protocols/spark.md); sponsorship: [JustLend](protocols/justlend.md); credible liquidity: [Lido](protocols/lido.md)): inherit trust by building on incumbents, inherit capital from a parent balance sheet, or make early liquidity unmistakably credible.
@@ -11,6 +11,7 @@ Distilled from the fourteen cases, in rough sequence. Each step names its exempl
 - **Be the venue for other protocols' incentive spend, if you can build it** ([Pendle](protocols/pendle.md)): tokenize the yield or the points loop other protocols are running, and let every campaign anywhere in DeFi become free demand for you. Build the cycle-agnostic revenue leg before the incentive cycle you ride turns, not after; a post-pivot uptick is one data point, not proof the pivot worked.
 - **Treat every collateral listing and bridge as your own risk** ([Aave](protocols/aave.md)): the 2026 Kelp exploit put a nine-figure hole in Aave without breaking an Aave contract. Cap new collateral, check the bridge behind it, and decide who pays before something fails.
 - **Embed** ([Morpho](protocols/morpho.md), [Aave](protocols/aave.md), [Ethena](protocols/ethena.md)): pursue one flagship B2B2C integration (exchange, wallet, fintech) with revenue share. It derisks every later enterprise deal.
+- **Open the edges once the core works** ([Hyperliquid](protocols/hyperliquid.md), [Morpho](protocols/morpho.md)): let partners own the front end or the listings and pay them from the flow they bring. Do it after the product is worth plugging into, and watch for one partner taking the whole channel.
 - **Institutionalize by removing workflow friction, not rebuilding the product** (Lido–Anchorage, Aave Horizon, [Ondo](protocols/ondo-finance.md), [Maple](protocols/maple-finance.md)): permissioned instances, custody integrations, governance exit rights, licensed entities. Treat custody stacks and compliance wrappers as distribution rails in their own right.
 - **If early TVL is narrative-driven, plan the platform pivot before incentives decay** ([EigenCloud](protocols/eigencloud.md), [ether.fi](protocols/etherfi.md)): ether.fi's card now out-earns its staking product. EigenCloud also moved early, but its platform found almost no paying demand and is being wound down. Moving early is not enough if the new product does not earn. Waiting until churn shows up in the data is too late.
 - **Re-platform from strength** ([Uniswap](protocols/uniswap.md), [Aave](protocols/aave.md)): once category-default, vertically integrate distribution (own chain, own app, own card) before the category commoditizes.

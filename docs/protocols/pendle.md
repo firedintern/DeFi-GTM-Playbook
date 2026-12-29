@@ -48,7 +48,7 @@ Where this section and the text above disagree, this section is newer. How each 
 - **The business shrank less than TVL.** Pendle says Q4 fees fell about 17%, less than half the market's drop, and buybacks ran at about 7x emissions ([BeInCrypto](https://beincrypto.com/pendle-shares-q4-2026-update/)). DefiLlama tracks about $0.5M of revenue over 30 days ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
 - **Boros is growing but does not carry the business.** Open interest hit a record $437.8M on 26 November, and Boros supplied 11% of Q4 fees (same source).
 - **Citadels has names attached.** Markets on funds from Janus Henderson, Franklin Templeton and Partners Group are live (same source).
-- **Lock-free staking raised participation.** Under vePENDLE about 20% of supply was engaged ([Cointelegraph](https://cointelegraph.com/news/pendle-replace-governance-token-after-lack-adoption)). About a third is now staked across both systems (Q4 update). The sPENDLE token itself has 27.6M in supply ([Appendix D](../appendix-d-onchain-proof.md)). The rest of the reported 92M should be converted vePENDLE, which is non-transferable. That split is not verified.
+- **Lock-free staking replaced a model Pendle said few people used.** It blamed long lock-ups and complexity for vePENDLE's low adoption ([Cointelegraph](https://cointelegraph.com/news/pendle-replace-governance-token-after-lack-adoption)). About a third of supply is now staked across both systems (Q4 update). The sPENDLE token itself has 27.6M in supply ([Appendix D](../appendix-d-onchain-proof.md)). The rest of the reported 92M should be converted vePENDLE, which is non-transferable. That split is not verified.
 
 ## GTM lessons (inference)
 

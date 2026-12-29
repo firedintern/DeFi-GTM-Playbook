@@ -258,6 +258,25 @@ const ARCHETYPES = {
       avoid: "Marketing yourself as \"the venue\" without a plan for when the campaigns you ride go quiet",
     },
   },
+  HYPER: {
+    name: "Owned venue, opened to builders",
+    exemplar: "Hyperliquid",
+    thesis: "Build the best venue on your own chain, then let others bring the users and the markets.",
+    wedge: "On-chain order book at exchange speed",
+    channels: "Own app; wallets via builder codes; market deployers",
+    incentiveStyle: "Points, one large airdrop, fee-funded buybacks",
+    llamaName: "Hyperliquid Perps", llamaCategory: "Derivatives",
+    benchNote: "TVL is a weak yardstick for an exchange, so judge this pattern on fees and open interest (see the case study).",
+    trap: "Opening your listings does not guarantee many winners: one deployer holds 98% of Hyperliquid's builder-made open interest. And if your validators can overrule the market to protect your vault, users will price that in.",
+    file: CS + "hyperliquid.md",
+    related: ["UNI", "MORPHO"],
+    next90: {
+      prove: "Traders stay for execution and depth after the points end",
+      delay: "Opening listings or front ends to partners before your own venue is worth plugging into",
+      watch: "Share of volume and open interest that comes through your largest single partner",
+      avoid: "Quoting TVL as traction: for an exchange it is mostly trader collateral, so report fees and open interest",
+    },
+  },
 };
 
 const QUESTIONS = [
@@ -290,6 +309,7 @@ const QUESTIONS = [
       { label: "DEX / incentive marketplace (gauge votes, ve-tokenomics, bribe market)", scores: { CURVE: 4, UNI: 1 } },
       { label: "Yield tokenization / meta-yield venue (splits yield into fixed + leveraged claims)", scores: { PENDLE: 4 } },
       { label: "An entirely new primitive, no existing category", scores: { EIGEN: 3, ETHENA: 1 } },
+      { label: "Perpetuals / order-book exchange", scores: { HYPER: 5 } },
     ],
   },
   {
@@ -307,7 +327,7 @@ const QUESTIONS = [
       {
         label: "None of the above, product + incentives, bootstrapped in the open",
         recommenderLabel: "None of these yet, I'd be bootstrapping",
-        scores: { UNI: 2, ETHENA: 1, ETHERFI: 1 },
+        scores: { UNI: 2, ETHENA: 1, ETHERFI: 1, HYPER: 2 },
       },
     ],
   },
@@ -317,7 +337,7 @@ const QUESTIONS = [
     subtitle: "Not who you hope to serve eventually. Who actually shows up first.",
     recommenderTitle: "Who would you target first?",
     options: [
-      { label: "Retail DeFi users, directly on my front end", scores: { UNI: 2, ETHERFI: 2, LIDO: 1, ETHENA: 1, PENDLE: 3 } },
+      { label: "Retail DeFi users, directly on my front end", scores: { UNI: 2, ETHERFI: 2, LIDO: 1, ETHENA: 1, PENDLE: 3, HYPER: 1 } },
       { label: "Developers / other protocols (B2B)", scores: { UNI: 3, MORPHO: 2, EIGEN: 2 } },
       { label: "Exchanges, wallets, fintechs who embed me (B2B2C)", scores: { AAVE: 3, MORPHO: 3, ETHENA: 2 } },
       { label: "Institutions (funds, DAO treasuries, TradFi)", scores: { ONDO: 3, MAPLE: 3, LIDO: 1 } },
@@ -332,7 +352,7 @@ const QUESTIONS = [
       { label: "Credit spreads / treasury yield / real cash flows", scores: { MAPLE: 3, MORPHO: 2, ONDO: 1 } },
       { label: "Market-cyclical funding, staking, or basis trades", scores: { ETHENA: 3, ETHERFI: 2, EIGEN: 1 } },
       { label: "Subsidy from a parent treasury, foundation, or ecosystem sponsor", scores: { SPARK: 4, JUSTLEND: 2 } },
-      { label: "Utility or workflow advantage, not yield", scores: { UNI: 2, EIGEN: 1 } },
+      { label: "Utility or workflow advantage, not yield", scores: { UNI: 2, EIGEN: 1, HYPER: 1 } },
       { label: "Habit / default-money status: monetary distribution, not yield", scores: { SKY: 4 } },
       { label: "A compliance or access wrapper around assets that already yield elsewhere", scores: { ONDO: 4, MAPLE: 1 } },
     ],
@@ -347,7 +367,7 @@ const QUESTIONS = [
       { label: "Ethereum-first, deep composability bet", scores: { LIDO: 2, SKY: 1, EIGEN: 1 } },
       { label: "We're the default financial layer for one specific ecosystem (chain/foundation sponsored)", scores: { JUSTLEND: 5 } },
       { label: "Deliberately single-ecosystem for product or composability reasons, not sponsorship", scores: { SPARK: 2, LIDO: 1 } },
-      { label: "Planning my own chain/L2 eventually", scores: { UNI: 2, ETHENA: 1 } },
+      { label: "Planning my own chain/L2 eventually", scores: { UNI: 2, ETHENA: 1, HYPER: 3 } },
     ],
   },
   {
@@ -358,7 +378,7 @@ const QUESTIONS = [
       { label: "Day one, it's the wedge, not a later feature", scores: { ONDO: 3, MAPLE: 3 } },
       { label: "After PMF: permissionless core first, permissioned instances once it works", scores: { AAVE: 2, LIDO: 2, MAPLE: 1, ETHENA: 1 } },
       { label: "Only for a specific institutional wrapper, not the core product", scores: { MAPLE: 2, LIDO: 1, ETHENA: 1 } },
-      { label: "Probably never core to this wedge", scores: { UNI: 1, AAVE: 1 } },
+      { label: "Probably never core to this wedge", scores: { UNI: 1, AAVE: 1, HYPER: 1 } },
     ],
   },
   {
@@ -366,7 +386,7 @@ const QUESTIONS = [
     title: "What's the state of your category?",
     subtitle: null,
     options: [
-      { label: "Crowded, I win on execution and distribution", scores: { AAVE: 1, MORPHO: 2, ETHERFI: 1 } },
+      { label: "Crowded, I win on execution and distribution", scores: { AAVE: 1, MORPHO: 2, ETHERFI: 1, HYPER: 1 } },
       { label: "Existing category with a structural twist (better rates, liquid wrapper, new collateral)", scores: { MORPHO: 2, ETHENA: 2, LIDO: 1, CURVE: 1, PENDLE: 1 } },
       { label: "I'm creating the category, it doesn't exist yet", scores: { EIGEN: 3, ETHENA: 1 } },
     ],
@@ -378,7 +398,7 @@ const QUESTIONS = [
     recommenderTitle: "Who would realistically own the relationship: do you have that partner conversation started, or is it aspirational?",
     recommenderSubtitle: "If none of these feel \"started, not aspirational,\" the honest answer is the same bootstrapped path as the cold-start question.",
     options: [
-      { label: "We do: our own app or front end is the primary touchpoint", scores: { UNI: 2, ETHERFI: 1, ETHENA: 1 } },
+      { label: "We do: our own app or front end is the primary touchpoint", scores: { UNI: 2, ETHERFI: 1, ETHENA: 1, HYPER: 2 } },
       { label: "Partners do: exchanges, wallets, custodians, fintechs embed us", scores: { AAVE: 5, MORPHO: 2, ETHENA: 2 } },
       { label: "A parent ecosystem does: DAO, chain, or foundation channels users to us", scores: { SPARK: 5, JUSTLEND: 3 } },
       { label: "Integrators/builders do: other protocols build on top of us", scores: { MORPHO: 5, EIGEN: 2, UNI: 1, CURVE: 3, PENDLE: 2 } },
@@ -391,7 +411,7 @@ const QUESTIONS = [
     subtitle: "The durable-loop test: the difference between renting TVL and owning it.",
     recommenderTitle: "Once you're live, what's your actual plan to pull users in without incentives? Not what would be nice, what will you build?",
     options: [
-      { label: "Deep liquidity, integrations, and composability", scores: { LIDO: 5, MORPHO: 1, CURVE: 3 } },
+      { label: "Deep liquidity, integrations, and composability", scores: { LIDO: 5, MORPHO: 1, CURVE: 3, HYPER: 3 } },
       { label: "Better rates or balance-sheet efficiency that we can actually honor", scores: { AAVE: 2, MORPHO: 2, SPARK: 1 } },
       { label: "Captive distribution from a sponsor or parent ecosystem", scores: { SPARK: 4, JUSTLEND: 3 } },
       { label: "A regulatory wrapper or institutional access path competitors don't have", scores: { ONDO: 4, MAPLE: 2 } },
