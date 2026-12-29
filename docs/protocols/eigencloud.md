@@ -15,9 +15,9 @@ EigenLayer invented "restaking": staked ETH re-pledged to secure additional serv
 
 ## GTM & growth levers
 
-- **Scarcity mechanics.** Deposits opened with caps that filled in hours. Each cap raise became an event: TVL accumulation as a recurring news cycle.
-- **Points before token.** Restaking points (2023) accrued by amount × duration and became a currency other protocols built on. The entire liquid restaking (LRT) industry (ether.fi, Renzo, Kelp, Swell) existed to farm and tokenize EigenLayer points. **Downstream protocols became EigenLayer's salesforce**, spending their own incentives to market restaking. TVL peaked near $19–20B (time-sensitive).
-- **Two-sided marketplace seeding**: Eigen Labs shipped the first AVS itself (EigenDA) to prove demand-side utility, then let 100+ AVSs pay operators and restakers in fees and airdrops. The EIGEN stakedrop (May 2024) rewarded the supply side: Season 1 allocated 5% to restakers, within a ~15% total community allocation across seasons. Geo-restrictions and initial non-transferability drew significant backlash.
+- **Scarcity mechanics.** Deposits opened on 14 June 2023 with a cap of 9,600 staking tokens, about $17M ([The Block](https://www.theblock.co/post/234627/eigenlayer-goes-live-on-ethereum-with-initial-17-million-deposit-limit)). TVL was at $16M the next day ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). Each cap raise became an event: TVL accumulation as a recurring news cycle.
+- **Points before token.** Restaking points (2023) accrued by amount × duration and became a currency other protocols built on. The entire liquid restaking (LRT) industry (ether.fi, Renzo, Kelp, Swell) existed to farm and tokenize EigenLayer points. **Downstream protocols became EigenLayer's salesforce**, spending their own incentives to market restaking. TVL peaked at $20.1B in June 2024 for the points era.
+- **Two-sided marketplace seeding**: Eigen Labs shipped the first AVS itself (EigenDA) to prove demand-side utility, then let other AVSs pay operators and restakers in fees and airdrops. The EIGEN stakedrop (May 2024) rewarded the supply side: Season 1 allocated 5% of supply, out of 15% set aside for all stakedrops. Geo-blocks and non-transferable tokens drew a backlash ([The Block](https://www.theblock.co/news/defi/2024-04-30-eigenlayer-airdrop-faces-backlash-over-inability-to-move-tokens-and-blocked-jurisdictions-291657)). Days later the team added at least 100 EIGEN for each of 280,000 wallets ([Cointelegraph](https://cointelegraph.com/news/eigenlayer-airdrop-additional-eigen-token-days-after-backlash)).
 
 ## Distribution channels
 
@@ -25,7 +25,7 @@ Supply side: **LRT issuers and LSTs**. That was the real acquisition surface; mo
 
 ## Current phase
 
-With the yield narrative fading (TVL $4.8B at the July 2026 snapshot, down roughly 75% from the points-era peak), Eigen Labs rebranded to **EigenCloud** (June 2025): a "verifiable cloud" spanning EigenDA, EigenCompute, and EigenVerify. This is a pivot from incentive-driven TVL to developer-platform GTM, selling verifiability to builders rather than yield to stakers.
+With the yield narrative fading, Eigen Labs rebranded to **EigenCloud** in June 2025, backed by a $70M token purchase from a16z crypto ([The Block](https://www.theblock.co/news/deals/2025-06-17-a16z-crypto-eigen-token-eigencloud-358511)): a "verifiable cloud" spanning EigenDA, EigenCompute, and EigenVerify. This is a pivot from incentive-driven TVL to developer-platform GTM, selling verifiability to builders rather than yield to stakers. By 10 July 2026 TVL was $4.7B, 77% below the points-era peak.
 
 ## Update: December 2026
 

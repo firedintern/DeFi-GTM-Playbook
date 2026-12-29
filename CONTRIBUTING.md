@@ -18,6 +18,8 @@ This project is an open-source playbook on DeFi go-to-market and growth strategy
 
 If a contract can settle it, add an [on-chain check](docs/appendix-d-onchain-proof.md#add-a-check) instead. That beats any article.
 
+If a claim is about a past TVL, supply or revenue figure, `python3 scripts/check_history.py` shows how to read it from DefiLlama's free API.
+
 ## How to cite
 
 - Put the link right after the claim, not in a list at the end.
@@ -26,6 +28,7 @@ If a contract can settle it, add an [on-chain check](docs/appendix-d-onchain-pro
 - If sources disagree, show both figures and say so. Do not pick one quietly.
 - Do not cite a page that got the claim from this playbook.
 - For TVL, name the DefiLlama product and say what is included.
+- Say which measure you mean: TVL, deposits or AUM; fees, revenue or holder revenue. See [reading the numbers](docs/appendix-b-glossary.md#b7-reading-the-numbers).
 
 ## Confidence classes: how to write claims
 

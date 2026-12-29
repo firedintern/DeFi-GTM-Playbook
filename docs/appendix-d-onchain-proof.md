@@ -95,9 +95,9 @@ These claims could be proven on-chain but have no verified transaction or contra
 |---|---|
 | Aave's ~29,835 WETH shortfall on Arbitrum | `getReserveDeficit` on the Aave V3 Arbitrum pool |
 | The KelpDAO bridge exploit, 18 April 2026 | The bridge transaction hash |
-| 100M UNI treasury burn, 27 December 2025 | The burn transaction hash |
-| UNI airdrop reached ~250K addresses | Claim events on the Uniswap merkle distributor |
+| 100M UNI treasury burn, 28 December 2025 | The burn transaction hash |
+| UNI airdrop reached 251,534 addresses | Claim events on the Uniswap merkle distributor |
 | JST burned: 1.88B | JST balance of the burn address on Tron |
 | First SKY burn: 2.86M, 13 September 2026 | The burn transaction hash |
 | Convex started locking CRV in May 2021 | The first Convex lock on the veCRV contract |
-| Spark has ~2,800 identifiable retail wallets | A public query with its wallet definition |
+| 2,824 retail wallets hold sUSDS directly | A public query with its wallet definition |

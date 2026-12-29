@@ -39,10 +39,23 @@ This is not a full DeFi glossary. It covers only the mechanics that drive the gr
 ## B.6 Governance, tokenomics, and bribes
 
 - **Governance token.** Voting rights over protocol parameters and treasury. Distribution of it (LM, points, airdrops) is both an incentive system and an alignment mechanism.
-- **veTokenomics, gauges, and bribes.** Vote-escrowed systems ([Curve](protocols/curve.md), [Pendle](protocols/pendle.md), Balancer): lock tokens for boosted voting power; gauges route emissions where votes direct them; bribes are side payments to voters. GTM angle: this is a market for distribution. Protocols without big treasuries can rent emission flows in established ecosystems, but it tips into mercenary GTM if not tied to lasting utility. The full case studies are [Curve](protocols/curve.md) (the CRV/CVX layer) and [Pendle](protocols/pendle.md) (vePENDLE and its own Convex-style aggregators, Penpie and Equilibria); note the model is in decline industry-wide as of 2026 (veBAL was phased out in 2026 after Balancer's Nov 2025 exploit; Pendle itself moved to lock-free sPENDLE in Jan 2026; see the [synthesis](15-synthesis.md#archetypes-not-fully-covered-here)).
+- **veTokenomics, gauges, and bribes.** Vote-escrowed systems ([Curve](protocols/curve.md), [Pendle](protocols/pendle.md), Balancer): lock tokens for boosted voting power; gauges route emissions where votes direct them; bribes are side payments to voters. GTM angle: this is a market for distribution. Protocols without big treasuries can rent emission flows in established ecosystems, but it tips into mercenary GTM if not tied to lasting utility. The full case studies are [Curve](protocols/curve.md) (the CRV/CVX layer) and [Pendle](protocols/pendle.md) (vePENDLE and its own Convex-style aggregators, Penpie and Equilibria); note the model is in decline as of 2026 (Balancer began phasing out veBAL in April and later voted to wind down; Pendle itself moved to lock-free sPENDLE in Jan 2026; see the [synthesis](15-synthesis.md#archetypes-not-fully-covered-here)).
 - **Buyback-and-burn / revenue buybacks.** Using protocol revenue to repurchase (and sometimes burn) the token. When real revenue funds it ([Maple](protocols/maple-finance.md)'s SYRUP program), the token becomes a credible claim on protocol economics, turning tokenomics into retention.
 
-## B.7 Ecosystem and GTM slang
+## B.7 Reading the numbers
+
+Most data disputes about DeFi are two people using one word for two things. This playbook uses DefiLlama's definitions. The checks below come from [DefiLlama's own analysis guides](https://github.com/DefiLlama/defillama-skills).
+
+- **TVL.** Assets sitting in a protocol, net of what has been borrowed out. It is a balance on a date, so never add TVL across dates. It also moves with token prices: compare in ETH or units before calling a rise "growth" ([EigenCloud](protocols/eigencloud.md)).
+- **Deposits (or supplied).** Usually includes funds that were then lent out, so it is larger than TVL. [Aave](protocols/aave.md) ended 2025 with $55B of deposits and $30.5B of TVL.
+- **AUM.** Whatever the issuer decides to count, often including off-chain loans ([Maple](protocols/maple-finance.md)). Not comparable with TVL.
+- **Fees, revenue, holder revenue.** Fees are everything users pay. Revenue is the part the protocol keeps after paying lenders, LPs and stakers. Holder revenue is the part that reaches token holders through buybacks, burns or payouts. [Morpho](protocols/morpho.md) has $37.8M of monthly fees and no revenue. [Sky](protocols/sky-maker.md) made $187M of revenue in a year and passed on $57M.
+- **Minted and circulating supply.** A stablecoin contract can hold tokens nobody has borrowed. crvUSD shows 2.02B minted and $187M circulating ([Curve](protocols/curve.md)).
+- **Volume and open interest.** Volume is a flow over a period. Open interest is a balance at a moment. For trading venues, both say more than TVL ([Hyperliquid](protocols/hyperliquid.md)).
+- **Estimates and blanks.** Some tracked revenue is modeled, not measured: [ether.fi](protocols/etherfi.md)'s card revenue is spending times a flat 1.38%. And a missing value means "not tracked", not zero.
+- **Incentives against revenue.** If a protocol pays out more in rewards than it earns, treat its TVL as rented until rewards fall and deposits stay.
+
+## B.8 Ecosystem and GTM slang
 
 - **DeFi mullet.** Fintech front end, DeFi back end (Coinbase loans powered by [Morpho](protocols/morpho.md)). Grow through embedded rails in existing brands without owning UX or acquisition.
 - **Ecosystem-default status.** Being a chain's official or founder-backed default ([JustLend](protocols/justlend.md) on Tron). Substitutes for years of open-market GTM, at the cost of single-chain dependence.

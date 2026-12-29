@@ -11,11 +11,11 @@ incentive_style: Seasonal points on composability loops
 
 ## Founding wedge
 
-Ethena launched USDe in February 2024: a "synthetic dollar" backed by staked ETH hedged with short perpetual futures, whose funding-rate income makes the dollar itself yield-bearing (sUSDe, the "Internet Bond"). The product's native yield **is** the acquisition hook. In a bull market, sUSDe paid double-digit APY with stablecoin UX.
+Ethena opened USDe to the public in early 2024: a "synthetic dollar" backed by staked ETH hedged with short perpetual futures, whose funding-rate income makes the dollar itself yield-bearing (sUSDe, the "Internet Bond"). The product's native yield **is** the acquisition hook. In a bull market, it paid far more than holding USDC, with stablecoin UX.
 
 ## GTM & growth levers
 
-- **Seasonal points campaigns.** "Shards" ran until USDe hit $1B supply (April 1, 2024, under two months). The ENA airdrop followed the next day, and "Sats" seasons continued through Season 5+. Points rewarded the highest-leverage behaviors: LPing, locking, and referring.
+- **Seasonal points campaigns.** "Shards" was built to end after three months or at $1B of USDe, whichever came first. Supply passed $1B in mid-March 2024 ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)) and the campaign closed on 1 April, after about five weeks ([CoinGecko](https://www.coingecko.com/learn/ethena-labs-airdrop-shard-campaign)). The next day 750M ENA, 5% of supply, was airdropped ([The Block](https://www.theblock.co/post/285212/ethena-labs-to-airdrop-750-million-ena-tokens-on-april-2)), and the "Sats" seasons began. Points rewarded the highest-leverage behaviors: LPing, locking, and referring.
 - **Composability loops manufactured demand.** Pendle (yield-splitting points leverage), Morpho and Aave (looping sUSDe collateral: borrow against a deposit, redeposit the proceeds, repeat) let farmers multiply exposure. Each integration compounded TVL far beyond one-wallet-one-deposit.
 - **Narrative timing**: positioned exactly at the intersection of real-yield demand and points-farming appetite. The timing was a lever, not luck.
 
@@ -26,7 +26,7 @@ Ethena growth loop: native yield, points, CEX rails
         -> 2. Points seasons (Shards, then Sats; rewards loops)
         -> 3. Composability loops (Pendle, Morpho, Aave looping)
         -> 4. CEX distribution (Binance, Bybit collateral + pairs)
-        -> 5. USDe supply grows (fastest stablecoin to $1B+)
+        -> 5. USDe supply grows ($1B by March 2024)
         -> 6. Deeper hedge capacity, more yield (scale improves the engine)
         -> loops back to 1
 
@@ -36,9 +36,9 @@ Ethena growth loop: native yield, points, CEX rails
 
 ## Distribution channels
 
-**Centralized exchanges are the moat.** Bybit and Binance listed USDe as margin collateral and spot pairs. The venues that host Ethena's hedges also distribute its product. The Binance embedding alone (reward-bearing collateral, Earn products) exposes USDe to a reported 280M+ registered users; USDe is listed as collateral or spot pairs across most major exchanges (a widely repeated ~60% CEX-market figure could not be independently corroborated). Chain expansion follows leverage demand: Hyperliquid, and Solana venues (Jupiter, Kamino).
+**Centralized exchanges are the moat.** [Bybit](https://www.theblock.co/post/292881/bybit-usde) added USDe as collateral and in spot pairs in 2024. [Binance](https://www.theblock.co/news/business/2025-09-09-binance-integrates-ethenas-usde-yield-bearing-collateral-binance-earn-370058) followed in September 2025 with reward-bearing collateral, Earn products and spot pairs, in front of a stated 280M users. The venues that host Ethena's hedges also distribute its product. Chain expansion follows leverage demand: Hyperliquid, and Solana venues (Jupiter, Kamino).
 
-TradFi wrappers extend the ladder: iUSDe for fixed-income portfolios, USDtb built with BlackRock's BUIDL, and **Converge**, an RWA-focused EVM chain announced with Securitize in 2025 that has not launched (see the December update). The wrappers are the hedge against funding-rate cyclicality. The chain is not.
+TradFi wrappers extend the ladder: iUSDe for fixed-income portfolios, USDtb, launched in December 2024 with BlackRock's BUIDL as 90% of reserves ([The Block](https://www.theblock.co/news/markets/2024-12-16-ethenas-much-anticipated-usdtb-stablecoin-backed-by-blackrocks-buidl-token-goes-live-331013)), and **Converge**, an RWA-focused EVM chain [announced with Securitize](https://www.theblock.co/news/business/2025-03-17-ethena-securitize-launch-converge-new-institutional-grade-evm-tokenization-346665) in March 2025 that has not launched (see the December update). The wrappers are the hedge against funding-rate cyclicality. The chain is not.
 
 ## Update: December 2026
 

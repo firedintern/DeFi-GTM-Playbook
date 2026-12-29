@@ -86,7 +86,7 @@ const ARCHETYPES = {
     channels: "Parent ecosystem; multichain savings",
     incentiveStyle: "Seeded liquidity; points seasons",
     llamaName: "Spark Liquidity Layer", llamaCategory: "Onchain Capital Allocator",
-    trap: "Parent-seeded TVL is mercenary at the margin, and check the retail-adoption story yourself. Spark's own '200K users' figure didn't survive onchain scrutiny (~2,800 real wallets found). The moat must migrate from rates to product before subsidies taper.",
+    trap: "Parent-seeded TVL is mercenary at the margin, and check the retail-adoption story yourself. Spark cites over 178,000 savings wallets, but one onchain count found 2,824 retail wallets holding sUSDS directly, with under 1% of the money. The moat must migrate from rates to product before subsidies taper.",
     file: CS + "spark.md",
     related: ["LIDO", "MORPHO"],
     next90: {
@@ -477,7 +477,7 @@ const FLAGS = [
     title: "Mercenary TVL risk",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[9] === 6 && (a[0] === 0 || a[0] === 1),
-    text: "Incentives without a real economic engine rent TVL, they don't buy it. See Spark's campaign-cycle swings (onchain analysis found only ~2,800 real retail wallets behind a widely reported '200K users' claim) and EigenLayer's ~84% drawdown from peak. If you run points or emissions, make sure each subsidy kills a specific adoption doubt.",
+    text: "Incentives without a real economic engine rent TVL, they don't buy it. See Spark's campaign-cycle swings (one onchain count found retail wallets holding under 1% of its savings token) and EigenLayer's ~84% drawdown from peak. If you run points or emissions, make sure each subsidy kills a specific adoption doubt.",
   },
   {
     title: "Sponsorship ceiling",

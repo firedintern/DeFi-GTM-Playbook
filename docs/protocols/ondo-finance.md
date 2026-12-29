@@ -11,24 +11,24 @@ incentive_style: Minimal; product yield
 
 ## Founding wedge
 
-Founded by Goldman Sachs alumni, Ondo pivoted from DeFi structured products to tokenized U.S. Treasuries in early 2023 (OUSG). The bet: when rates rose, the biggest onchain demand pool would be idle stablecoin treasuries seeking T-bill yield, held by funds and DAOs operating under accreditation regimes. Ondo chose regulatory clarity over permissionless composability, the opposite bet of most of DeFi.
+Founded in 2021 by Nathan Allman, formerly of Goldman Sachs ([The Block](https://www.theblock.co/post/411006/late-ondo-founders-mother-seeks-control-of-company-and-removal-of-de-bode-as-ceo)), Ondo pivoted from DeFi structured products to tokenized U.S. Treasuries in January 2023 ([The Block](https://www.theblock.co/amp/post/200611/ondo-finance-tokenized-treasuries-bonds)). The bet: when rates rose, the biggest onchain demand pool would be idle stablecoin treasuries seeking T-bill yield, held by funds and DAOs operating under accreditation regimes. Ondo chose regulatory clarity over permissionless composability, the opposite bet of most of DeFi.
 
 ## GTM & growth levers
 
-- **Jurisdictional product segmentation**: OUSG for U.S. qualified purchasers ($1.1B+ in that product line alone late 2025, backed in part by BlackRock's BUIDL; Ondo's total TVL is $3.5B); USDY, a yield-bearing dollar for non-U.S. retail with no minimums (~$2.1B AUM; time-sensitive, per rwa.xyz). Same engine, two compliant wrappers, near-total market coverage.
+- **Jurisdictional product segmentation**: OUSG for U.S. qualified purchasers, invested largely through BlackRock's BUIDL; USDY, a yield-bearing dollar for non-U.S. retail ($2.15B in August 2026, [Coinpaprika](https://coinpaprika.com/education/ondo-finance-ondo/)). Same engine, two compliant wrappers, near-total market coverage.
 - **Borrowed institutional trust**: association with BlackRock's ecosystem and top custodians compresses years of brand-building.
 - **Policy engagement and ecosystem investment** (summits, Washington presence, Ondo Foundation token distribution) built the "institutional RWA leader" position. Tokenized stocks (Global Markets) and an RWA-purpose chain extend the franchise.
 
 ## Distribution channels
 
-Custodians (Fireblocks, Zodia), exchanges, and multichain deployment (14 chains per DeFiLlama; independently verified only in part, and fewer for specific product lines like Global Markets) place Ondo assets inside existing institutional workflows. Known constraint (reported): a thin salesforce and limited marketing bottleneck USDY's reach. Compliance-first GTM eventually needs conventional enterprise sales capacity.
+Custodians (Fireblocks, Zodia), exchanges, and multichain deployment (tokens found on 14 chains, [Bitquery](https://bitquery.io/investigations/ondo-finance-tokens-onchain)) place Ondo assets inside existing institutional workflows. Compliance-first GTM eventually needs conventional enterprise sales capacity (inference).
 
 ## Update: December 2026
 
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
 - **The founder died and control is in court.** CEO Nathan Allman died in late May 2026, leaving no directors on the board. President Ian De Bode took over as CEO, and Allman's mother sued in Delaware ([The Block](https://www.theblock.co/post/411006/late-ondo-founders-mother-seeks-control-of-company-and-removal-of-de-bode-as-ceo), [Forklog](https://forklog.com/en/power-struggle-emerges-at-ondo-finance-following-founders-death/)). An 18 December ruling backed her position, while De Bode runs daily operations under an earlier order. The remaining claims go to trial in January ([Cointelegraph](https://cointelegraph.com/news/ondo-founder-mother-win-battle-control)). The July edition missed this.
-- **The mix moved from institutions to retail products.** OUSG, the U.S. institutional fund, was $316M on 1 December ([Zerion](https://zerion.io/blog/guide-to-ondo-finance-usdy-ousg-ondo-stocks-and-more/)), against the $1.1B+ cited above for late 2025. USDY was $2.15B in August ([Coinpaprika](https://coinpaprika.com/education/ondo-finance-ondo/)).
+- **The mix moved from institutions to retail products.** OUSG, the U.S. institutional fund, was $316M on 1 December ([Zerion](https://zerion.io/blog/guide-to-ondo-finance-usdy-ousg-ondo-stocks-and-more/)), against the $1.1B+ the July edition gave for late 2025, a figure with no source. USDY was $2.15B in August ([Coinpaprika](https://coinpaprika.com/education/ondo-finance-ondo/)).
 - **Tokenized stocks are the growth story, with an asterisk.** Global Markets passed $1B in under eight months ([Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/ondo-global-markets-tops-1b-103215556.html)). But Bitquery counted $963M of stock and portfolio tokens on 19 November, against the $1.39B Ondo reported. Most of the gap matches SHVon, a token that backs USDY ([Bitquery](https://bitquery.io/investigations/ondo-finance-tokens-onchain)).
 - **On-chain:** Ethereum token counts for OUSG and USDY are in [Appendix D](../appendix-d-onchain-proof.md).
 

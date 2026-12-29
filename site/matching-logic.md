@@ -245,7 +245,7 @@ Scoring is identical in both modes: same weights, same engine, same 14 archetype
 | LIDO | Subsidizing liquidity works only if integrations make it permanent before subsidies taper |
 | MORPHO | Building on incumbents caps you until you graduate to your own primitive. Plan the Blue moment |
 | SKY | Default-asset status is the moat; anything that breaks user habit (rebrand, migration) risks destroying rather than transferring it |
-| SPARK | Parent-seeded TVL is mercenary at the margin, and verify retail-adoption claims yourself. Spark's own "200K users" figure didn't survive onchain scrutiny (~2,800 real wallets found). The moat must migrate from rates to product before subsidies taper |
+| SPARK | Parent-seeded TVL is mercenary at the margin, and verify retail-adoption claims yourself. Spark cites over 178,000 savings wallets, but one onchain count found 2,824 retail wallets holding sUSDS directly, with under 1% of the money. The moat must migrate from rates to product before subsidies taper |
 | EIGEN | Narrative TVL is fast in, fast out. Plan the platform pivot **before** incentives decay |
 | ETHENA | Cyclical yield needs a structural hedge (TradFi wrappers) built while the cycle is still favorable |
 | MAPLE | In credit, underwriting failure is GTM failure. Risk management *is* the growth strategy. Separately: Maple's headline $4.73B (Q3 2026) is self-reported AUM including off-chain loan-book value, not netted TVL (~$1.8B on DeFiLlama, December 2026). Don't let a comparable's AUM-style reporting inflate your own targets |
@@ -287,7 +287,7 @@ All flags fire in both modes except where noted. A warning about a failure mode 
 
 | Flag | Modes | Trigger | Warning shown (source: [failure modes](../docs/15-synthesis.md#common-gtm-failure-modes-anti-playbook)) |
 |---|---|---|---|
-| Mercenary TVL | Both | Q10 = "not much yet, mid-narrative" (or its recommender equivalent, "we don't have this figured out yet") AND stage ≤ pre-liquidity (Q8) | "Incentives without a real economic engine rent TVL, they don't buy it. Spark's campaign swings (onchain analysis found only ~2,800 real retail wallets behind a widely reported '200K users' claim), EigenLayer's −84% drawdown." In recommender mode this is the single most common flag to fire, deliberately. It's the tool's way of saying "figure this out before you launch, not after." |
+| Mercenary TVL | Both | Q10 = "not much yet, mid-narrative" (or its recommender equivalent, "we don't have this figured out yet") AND stage ≤ pre-liquidity (Q8) | "Incentives without a real economic engine rent TVL, they don't buy it. Spark's campaign swings (one onchain count found retail wallets holding under 1% of its savings token), EigenLayer's −84% drawdown." In recommender mode this is the single most common flag to fire, deliberately. It's the tool's way of saying "figure this out before you launch, not after." |
 | Sponsorship ceiling | Both | Q5 = "default financial layer for one ecosystem" | "Ecosystem-default status works but doesn't travel. See JustLend's limits." |
 | Pivot timing | Both | Q7 = "creating the category" | "Category creators must plan the platform pivot before incentive decay. Then check that the new product earns: ether.fi's card found daily users, though its profit is unproven, while EigenCloud's platform found little paying demand and is being wound down." |
 | Underwriting risk | Both | Q1 = "private/onchain credit" | "Credit protocols sell underwriting. One default can kill the growth loop, not just the balance sheet. Maple 2022." |

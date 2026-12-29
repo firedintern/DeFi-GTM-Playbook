@@ -2,7 +2,7 @@
 
 **Global context.** DeFi TVL dropped to [$55.8B on 6 December 2026](https://api.llama.fi/v2/historicalChainTvl), the lowest since February 2024, from a peak of $166.8B on 7 October 2025. ETH's price fell hard over the same period, so much of the drop is repricing and not withdrawals. The latest reading on the same DefiLlama series is $59.7B. The July edition quoted $130-180B, which does not match that series ($71.5B in mid-July).
 
-The case for this protocol set has not changed: TVL and revenue are concentrated, and sustainable fees come from lending, liquid staking, and stablecoin/RWA rails rather than long-tail yield farms (reported: Yellow Research, iBuidl 2026 analyses).
+The case for this protocol set has not changed: TVL and revenue are concentrated, and sustainable fees come from lending, liquid staking, and stablecoin/RWA rails rather than long-tail yield farms (inference; fees by product are in the [raw data](../data/snapshots/2026-12-29-defillama.csv)).
 
 | Protocol | Category | TVL 10 Jul 2026 | TVL 29 Dec 2026 | Change | Peak | Primary GTM motion | Signature tactic |
 |---|---|---|---|---|---|---|---|
