@@ -1,7 +1,7 @@
 ---
 protocol: Lido
 category: Liquid staking
-tvl_snapshot: "$14.9B (29 Dec 2026, DefiLlama; was $16.0B in July 2026)"
+tvl_snapshot: "$14.8B (29 Dec 2026 DefiLlama; $16.0B on 10 July 2026, same method)"
 gtm_archetype: Liquidity-first
 main_channels: DeFi integrations; custody workflows
 incentive_style: Bridge subsidies (Curve LDO)

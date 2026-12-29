@@ -1,7 +1,7 @@
 ---
 protocol: Pendle
 category: Yield tokenization
-tvl_snapshot: "$0.47B (29 Dec 2026, DefiLlama; was $1.2B in July 2026)"
+tvl_snapshot: "$0.47B (29 Dec 2026 DefiLlama; $1.0B on 10 July 2026, same method)"
 gtm_archetype: Meta-yield venue
 main_channels: Collateral listings; issuer campaigns
 incentive_style: Rides others' points; vePENDLE to sPENDLE
@@ -26,7 +26,7 @@ The origin story matters for GTM. Pendle launched into the 2021-22 bear with alm
 
 This is Pendle's version of Curve's CRV/CVX story, and it is the reason Pendle appears in half the other case studies in this report. When points programs took over DeFi GTM ([Ethena](ethena.md)'s Sats, [ether.fi](etherfi.md)'s loyalty points, EigenLayer restaking points), Pendle's split became a points machine. Buy YT and you get all the yield and all the points of the underlying at leverage, for a fraction of the capital: farmers piled in. Buy PT and you get a fixed yield that the exuberance of those same farmers pays for: fixed-income buyers piled in on the other side. The issuers (Ethena, ether.fi) got amplified TVL and deeper campaigns without spending anything extra.
 
-Read that as GTM: Pendle monetized other protocols' incentive programs. Every new points campaign anywhere in DeFi was free demand for Pendle, which made Pendle the index on the incentive meta itself. The numbers followed the meta: TVL went from ~$265M in January 2024 to a reported 2024 points-season peak in the mid-single-digit billions (daily history confirms $3.65B at end-June 2024; the widely cited ~$6.7B intra-year peak is approximate and unverified), fell hard when airdrop seasons ended, then re-ran the same loop on stablecoin yield in 2025 (sUSDe PTs looping through Aave and Morpho as collateral) from ~$4.25B in May 2025 to a verified $13.39B peak on September 19, 2025. Same machine, new fuel.
+Read that as GTM: Pendle monetized other protocols' incentive programs. Every new points campaign anywhere in DeFi was free demand for Pendle, which made Pendle the index on the incentive meta itself. The numbers followed the meta: TVL went from ~$265M in January 2024 to a reported 2024 points-season peak in the mid-single-digit billions (DefiLlama daily history shows $6.72B on 10 June 2024 and $3.65B by the end of that month), fell hard when airdrop seasons ended, then re-ran the same loop on stablecoin yield in 2025 (sUSDe PTs looping through Aave and Morpho as collateral) from ~$4.25B in May 2025 to a verified $13.39B peak on September 19, 2025. Same machine, new fuel.
 
 The dependency cuts both ways. Pendle's TVL is effectively a derivative of everyone else's incentive cycles: when points enthusiasm or funding rates compress, Pendle drains with them. That is the structural risk the current phase is trying to engineer away.
 
@@ -44,11 +44,11 @@ The responses are visible but, and this is the honest part, not yet proven. Boro
 
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
-- **TVL is $470M, about 96% below the peak** ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). The July edition's 30-day uptick did not turn into a recovery.
+- **TVL is $474M, 96% below the peak** and less than half its 10 July level ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)). The July edition's 30-day uptick did not turn into a recovery.
 - **The business shrank less than TVL.** Pendle says Q4 fees fell about 17%, less than half the market's drop, and buybacks ran at about 7x emissions ([BeInCrypto](https://beincrypto.com/pendle-shares-q4-2026-update/)). DefiLlama tracks about $0.5M of revenue over 30 days ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
 - **Boros is growing but does not carry the business.** Open interest hit a record $437.8M on 26 November, and Boros supplied 11% of Q4 fees (same source).
 - **Citadels has names attached.** Markets on funds from Janus Henderson, Franklin Templeton and Partners Group are live (same source).
-- **Lock-free staking raised participation.** Under vePENDLE about 20% of supply was engaged ([Cointelegraph](https://cointelegraph.com/news/pendle-replace-governance-token-after-lack-adoption)). About a third is now staked across both systems (Q4 update). sPENDLE supply is in [Appendix D](../appendix-d-onchain-proof.md).
+- **Lock-free staking raised participation.** Under vePENDLE about 20% of supply was engaged ([Cointelegraph](https://cointelegraph.com/news/pendle-replace-governance-token-after-lack-adoption)). About a third is now staked across both systems (Q4 update). The sPENDLE token itself has 27.6M in supply ([Appendix D](../appendix-d-onchain-proof.md)). The rest of the reported 92M should be converted vePENDLE, which is non-transferable. That split is not verified.
 
 ## GTM lessons (inference)
 

@@ -30,7 +30,7 @@
       "unit": "GHO",
       "format": "amount",
       "address_source": "https://github.com/bgd-labs/aave-address-book/blob/main/src/GhoEthereum.sol",
-      "note": ""
+      "note": "Gross ERC-20 supply. DefiLlama counts about 267M as circulating."
     },
     {
       "id": "steth-pooled",
@@ -114,22 +114,6 @@
       "unit": "USDe",
       "format": "amount",
       "address_source": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/helper/coreAssets.json",
-      "note": "Gross ERC-20 supply; includes the pre-minted balance on the next line."
-    },
-    {
-      "id": "usde-premint",
-      "doc": "protocols/ethena.md",
-      "label": "USDe pre-minted, excluded by DefiLlama",
-      "to": "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3",
-      "signature": "balanceOf(address)",
-      "selector": "0x70a08231",
-      "args": [
-        "0xD7fCaDe52aFb60FbF0E1E5F72A683F43820f56A0"
-      ],
-      "decimals": 18,
-      "unit": "USDe",
-      "format": "amount",
-      "address_source": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/ethena/index.js",
       "note": ""
     },
     {
@@ -244,7 +228,7 @@
       "unit": "crvUSD",
       "format": "amount",
       "address_source": "https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/projects/helper/coreAssets.json",
-      "note": "Gross ERC-20 supply; includes crvUSD pre-minted to peg keepers and lending or Yield Basis contracts."
+      "note": "Gross ERC-20 supply, most of it pre-minted to Curve contracts. Circulating supply is far lower."
     },
     {
       "id": "vecrv-supply",

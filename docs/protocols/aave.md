@@ -1,7 +1,7 @@
 ---
 protocol: Aave
 category: Lending
-tvl_snapshot: "$14.0B (29 Dec 2026, DefiLlama; was $23.3B in July 2026)"
+tvl_snapshot: "$13.9B (29 Dec 2026 DefiLlama; $12.8B on 10 July 2026, same method)"
 gtm_archetype: Embedded B2B2C
 main_channels: Wallets, fintechs, white-labels, institutions
 incentive_style: Late liquidity mining; targeted Merit rewards
@@ -57,11 +57,14 @@ Horizon (Aug 2025, with VanEck, Circle, Ripple, WisdomTree, Securitize and other
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
 - **The KelpDAO exploit is the biggest omission in the July edition.** On 18 April 2026 an attacker minted about 116,500 unbacked rsETH (~$292M) through Kelp's LayerZero bridge and borrowed real assets against it on Aave ([The Block](https://theblock.co/post/398204/kelp-dao-shifts-blame-layerzero?amp=), [The Defiant](https://thedefiant.io/news/defi/aave-price-crash-kelpdao-exploit-whale-dump-rxi8o9)). Aave's own contracts were not reported as broken. The collateral it had listed was. Early bad-debt estimates ran from $177M to $236M.
-- **The debt is still being cleared.** On 26 December 2026 the DAO passed Proposal 565, committing up to 39,639 ETH (~$63M) from its treasury. Reported remaining shortfall: 52,964 WETH on Ethereum Core and about 29,835 WETH on Arbitrum. The spend would leave roughly $31M in the treasury ([Forklog](https://forklog.com/en/aave-dao-approves-up-to-63m-to-cover-debts-after-kelp-hack/), [Forex Crunch](https://www.forexcrunch.com/blog/2026/12/29/aave-dao-39639-eth-kelp-exploit-bad-debt/)). The Ethereum figure can be read from the pool itself: see `aave-weth-deficit` in [Appendix D](../appendix-d-onchain-proof.md).
+- **The debt is still being cleared.** On 26 December 2026 the DAO passed Proposal 565, committing up to 39,639 ETH (~$63M) from its treasury. Reported remaining shortfall: 52,964 WETH on Ethereum Core and about 29,835 WETH on Arbitrum. The spend would leave roughly $31M in the treasury ([Forklog](https://forklog.com/en/aave-dao-approves-up-to-63m-to-cover-debts-after-kelp-hack/), [Forex Crunch](https://www.forexcrunch.com/blog/2026/12/29/aave-dao-39639-eth-kelp-exploit-bad-debt/)). The Ethereum figure is confirmed on-chain: the pool itself records a deficit of 52,964 WETH ([Appendix D](../appendix-d-onchain-proof.md)).
+- **Almost half of TVL was gone in a week.** It went from $26.4B on 18 April to $14.3B on 24 April. It has been roughly flat since July: $12.8B on 10 July, $13.9B now ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)).
+- **The $23.3B in the July edition was not TVL.** On 10 July DefiLlama showed $12.8B of TVL and $10.3B borrowed. The published figure matches the two added together.
 - **Three core contributors left in one spring.** BGD Labs announced its exit in February, the Aave Chan Initiative in March ([The Block](https://www.theblock.co/news/defi/2026-03-03-aave-chan-initiative-marc-zeller-leave-governance-tensions-391872)), and risk manager Chaos Labs in April ([Tiger Research](https://reports.tiger-research.com/p/is-chaos-labs-exit-the-privatization-eng)).
 - **"Aave Will Win" passed in April.** All revenue from Aave-branded products now goes to the DAO treasury ([CoinDesk](https://www.coindesk.com/tech/2026/04/13/aave-passes-landmark-vote-ending-months-long-fight-over-who-controls-protocol-revenue)). Buybacks were reported paused from 19 April. Whether they have resumed is unconfirmed.
 - **V4 went live on Ethereum on 30 March 2026** ([contract walkthrough](https://jeancvllr.medium.com/anatomy-of-the-aave-v4-contracts-364fa3189d04)). It holds $1.03B against V3's $12.7B ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
-- **Horizon looks smaller than its headlines.** Aave reported $570M+ in deposits at end-2025 ([Aave](https://aave.com/blog/aave-2025-recap)). DefiLlama counts $212M of TVL on 29 December 2026 ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). Deposits and TVL net out borrows differently, so do not read this as a straight decline.
+- **GHO supply depends on what you count.** 710M GHO exist on Ethereum ([Appendix D](../appendix-d-onchain-proof.md)), while DefiLlama counts about 267M as circulating. Quote the basis with the number.
+- **Horizon looks smaller than its headlines.** Aave reported $570M+ in deposits at end-2025 ([Aave](https://aave.com/blog/aave-2025-recap)). DefiLlama counts $212M of TVL on 29 December 2026, down from a $421M peak in January ([DefiLlama](https://api.llama.fi/protocol/aave-horizon-rwa)). Deposits and TVL net out borrows differently, so do not read this as a straight decline.
 
 ## GTM lessons (inference)
 

@@ -1,7 +1,7 @@
 ---
 protocol: Curve
 category: DEX (stableswap)
-tvl_snapshot: "$1.0B (29 Dec 2026, DefiLlama; was $1.3B in July 2026)"
+tvl_snapshot: "$0.89B (29 Dec 2026 DefiLlama; $1.2B on 10 July 2026, same method)"
 gtm_archetype: Incentive marketplace (ve)
 main_channels: Pool integrations; bribe market
 incentive_style: Gauge-directed emissions
@@ -54,9 +54,9 @@ Structurally, the ve model itself is aging (see [synthesis](../15-synthesis.md#a
 
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
-- **TVL is about $1.0B, roughly 96% below the 2022 peak** ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). DefiLlama's own page read $896M on 16 December ([DefiLlama](https://defillama.com/protocol/curve-finance)).
-- **The crvUSD question is mostly answered.** Curve's docs list total supply of 186M on 16 December 2026, with 105M of it in Yield Basis and 60M minted to the sreUSD lending market ([Curve docs](https://docs.curve.finance/user/curve-tokens/crvusd)). Trackers conflict because most of the supply is minted to other protocols and not borrowed by users: ordinary crvUSD minting was only $37.7M in late August ([Curve, week 34](https://news.curve.finance/curve-best-yields-week-34-2026/)). Gross supply is in [Appendix D](../appendix-d-onchain-proof.md).
-- **Convex still holds about half of all veCRV.** That share is now read directly from the contract in [Appendix D](../appendix-d-onchain-proof.md), so it no longer depends on Convex's dashboard.
+- **TVL is $0.89B, 96% below the January 2022 peak** and down 28% since 10 July ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)).
+- **The crvUSD conflict is solved: people were counting different things.** The contract shows 2.02B crvUSD in existence ([Appendix D](../appendix-d-onchain-proof.md)), but most of that is pre-minted to Curve's own contracts and is not in use. Circulating supply is about $188M per [DefiLlama](https://stablecoins.llama.fi/stablecoin/110), in line with the 186M in [Curve's docs](https://docs.curve.finance/user/curve-tokens/crvusd). Of that, 105M is in Yield Basis and 60M is minted to the sreUSD lending market. Ordinary user minting was only $37.7M in late August ([Curve, week 34](https://news.curve.finance/curve-best-yields-week-34-2026/)).
+- **Convex holds 54.9% of all veCRV**, read from the contract ([Appendix D](../appendix-d-onchain-proof.md)). That is slightly above the 47-54% range given above.
 - **Bribe markets still run**, at a fraction of 2021 volume ([Levex](https://levex.com/en/blog/curve-wars), secondary).
 
 ## GTM lessons (inference)

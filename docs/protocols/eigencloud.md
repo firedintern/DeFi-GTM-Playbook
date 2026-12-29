@@ -1,7 +1,7 @@
 ---
 protocol: EigenCloud (EigenLayer)
 category: Restaking
-tvl_snapshot: "$3.2B (29 Dec 2026, DefiLlama; was $4.8B in July 2026)"
+tvl_snapshot: "$3.2B (29 Dec 2026 DefiLlama; $4.7B on 10 July 2026, same method)"
 gtm_archetype: Category creation
 main_channels: LRT issuers; AVS ecosystem
 incentive_style: Points-before-token; deposit caps
@@ -25,7 +25,7 @@ Supply side: **LRT issuers and LSTs**. That was the real acquisition surface; mo
 
 ## Current phase
 
-With the yield narrative fading (TVL $4.8B at snapshot, down roughly 75% from the points-era peak), Eigen Labs rebranded to **EigenCloud** (June 2025): a "verifiable cloud" spanning EigenDA, EigenCompute, and EigenVerify. This is a pivot from incentive-driven TVL to developer-platform GTM, selling verifiability to builders rather than yield to stakers.
+With the yield narrative fading (TVL $4.8B at the July 2026 snapshot, down roughly 75% from the points-era peak), Eigen Labs rebranded to **EigenCloud** (June 2025): a "verifiable cloud" spanning EigenDA, EigenCompute, and EigenVerify. This is a pivot from incentive-driven TVL to developer-platform GTM, selling verifiability to builders rather than yield to stakers.
 
 ## Update: December 2026
 
@@ -34,12 +34,12 @@ Where this section and the text above disagree, this section is newer. How each 
 - **The cloud pivot is being unwound.** On 17 December 2026 Eigen Labs proposed focusing on AI, winding EigenDA down by Q1 2027, and leaving EigenLayer in security-and-maintenance mode ([The Block](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)). EigenVerify and EigenAI are reported as already closed ([crypto.news](https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/)). EigenDA and EigenVerify were two of the three products named in "Current phase" above.
 - **Emissions may end too.** ELIP-21 would cut EIGEN issuance from about 122.9M a year to zero and burn nearly 60M tokens. It still needed Protocol Council approval ([CoinMarketCap Academy](https://coinmarketcap.com/academy/article/eigenlayer-end-eigen-inflation-ai-pivot)).
 - **Demand never caught up with supply.** DefiLlama records about $0.1M in fees over 30 days on $3.2B restaked ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
-- **Drawdown is now about 84%** from the $19-20B peak cited above. That peak was not re-verified in this pass.
+- **The dollar chart hid the decline.** TVL peaked at $20.1B in June 2024, then set a higher record of $22.1B in August 2025, after the rebrand. That second peak was ETH's price. In ETH terms, restaked assets topped out at 5.4M in June 2024 and are now 2.3M, a 58% drop. In dollars it is down 85% ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv); ETH amounts from DefiLlama's [EigenCloud data](https://api.llama.fi/protocol/eigencloud)).
 
 ## GTM lessons (inference)
 
 - Creating the category means owning its vocabulary. Every "restaking" conversation marketed EigenLayer.
 - Points that other protocols can build products on turn your incentive program into an economy.
 - Narrative-driven TVL is fast in and fast out. The platform pivot is the tell that incentives bought attention, not retention.
-- A pivot announced after the drawdown is not a pivot from strength. The rebrand came with TVL already falling, and it lasted about 18 months.
+- Track deposits in the asset, not in dollars. A rising ETH price made restaking look healthy a year after deposits had peaked.
 - Supply-side growth is not a market. $3.2B of security with almost no fee-paying demand is the clearest two-sided failure in this set.

@@ -1,7 +1,7 @@
 ---
 protocol: Uniswap
 category: DEX
-tvl_snapshot: "$2.7B (29 Dec 2026, DefiLlama; was $3.0B in July 2026)"
+tvl_snapshot: "$2.6B (29 Dec 2026 DefiLlama; $3.0B on 10 July 2026, same method)"
 gtm_archetype: Developer platform
 main_channels: Aggregators, API, hooks, own chain/L2
 incentive_style: One retroactive airdrop; grants
@@ -30,7 +30,7 @@ V4 (January 2025) reframes GTM around developers: hooks turn pools into programm
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
 - **UNIfication passed and executed in December 2025.** The July edition still called it a proposal. It turned on protocol fees and burned 100M UNI from the treasury on 27 December 2025 ([governance](https://gov.uniswap.org/t/unification-proposal/25881), [burn coverage](https://bitcoinethereumnews.com/tech/uniswap-executes-100-million-uni-token-burn-after-governance-approval/)).
-- **How it works:** fees collect in a contract called TokenJar and can leave only when someone burns UNI through Firepit ([contracts](https://github.com/Uniswap/protocol-fees#ethereum-mainnet-chain-id-1)). Both the burn total and that restriction are checked in [Appendix D](../appendix-d-onchain-proof.md).
+- **How it works:** fees collect in a contract called TokenJar and can leave only when someone burns UNI through Firepit ([contracts](https://github.com/Uniswap/protocol-fees#ethereum-mainnet-chain-id-1)). On-chain, 116.4M UNI sits at the burn address, so about 16.4M has been burned on top of the one-time 100M ([Appendix D](../appendix-d-onchain-proof.md)).
 - **It earns real money now.** DefiLlama tracks $6.3M of protocol revenue in the past 30 days, mostly from V3 ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
 - **Fees expanded in stages**: eight more networks in February 2026 and many V4 pools in July, per secondary coverage. No official post was found, though the V4 fee contracts are listed in the repo above.
 - **V4 is close to V3.** V4 holds $0.92B and V3 $1.13B ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).

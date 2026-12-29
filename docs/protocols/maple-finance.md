@@ -1,7 +1,7 @@
 ---
 protocol: Maple Finance
 category: Institutional credit
-tvl_snapshot: "$1.8B (29 Dec 2026, DefiLlama; self-reported AUM $4.73B at Q3 2026)"
+tvl_snapshot: "$1.8B (29 Dec 2026 DefiLlama; $2.0B on 10 July 2026, same method)"
 gtm_archetype: Institution-first + retail wrapper
 main_channels: Delegates' networks; Syrup integrations
 incentive_style: Points retired; revenue-funded buybacks
@@ -39,7 +39,7 @@ Where this section and the text above disagree, this section is newer. How each 
 
 - **The ~25% buyback is out of date.** MIP-021, live since 13 July 2026, pays 10%, 20% or 30% of monthly net revenue depending on whether it is under $1.5M, up to $2M, or above ([Maple forum](https://community.maple.finance/t/mip-021-a-rules-based-buyback-that-scales-with-revenue/1153)). Q3 buybacks came to 13.6% of revenue ([Alea](https://alearesearch.io/reports/benchmark/maple-q3-2026)), and the November round was $132,832, or 10% ([Phemex](https://phemex.com/news/article/maple-finance-buys-back-132k-worth-of-syrup-with-10-of-november-revenue-106121)). The rate also drops when revenue does, so support weakens in the months it is most needed.
 - **AUM and TVL are now 2.7x apart.** Maple reported $4.73B AUM and $4.4M of revenue for Q3 ([Maple](https://maple.finance/insights/maple-q3-ecosystem-update)). DefiLlama shows $1.78B on 29 December ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). Dates and scope both differ.
-- **Lending shrank in the fall.** Quarter-end loans were $1.67B, down 9% from Q2. syrupUSDC assets fell about 12% between 19 October and early November ([CryptoNews](https://cryptonews.net/news/altcoins/33729125/)).
+- **Lending shrank in the fall.** Quarter-end loans were $1.67B, down 9% from Q2. syrupUSDC assets fell about 12% between 19 October and early November to $2.36B ([CryptoNews](https://cryptonews.net/news/altcoins/33729125/)). The Ethereum syrupUSDC pool contract holds $641M ([Appendix D](../appendix-d-onchain-proof.md)). We could not reconcile the two.
 
 ## GTM lessons (inference)
 

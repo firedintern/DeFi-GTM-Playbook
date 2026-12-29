@@ -1,7 +1,7 @@
 ---
 protocol: Ethena
 category: Synthetic dollar
-tvl_snapshot: "$5.5B (29 Dec 2026, DefiLlama; was $4.7B in July 2026)"
+tvl_snapshot: "$5.4B (29 Dec 2026 DefiLlama; $4.5B on 10 July 2026, same method)"
 gtm_archetype: Points meta + CEX rails
 main_channels: CEX collateral/pairs; loop venues
 incentive_style: Seasonal points on composability loops
@@ -45,8 +45,8 @@ TradFi wrappers extend the ladder: iUSDe for fixed-income portfolios, USDtb buil
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
 - **Converge never launched.** It was due in Q2 2025. Terminal Finance, the DEX built for it, gave up in November 2025 after drawing over $280M in pre-launch deposits ([The Block](https://www.theblock.co/post/380815/ethena-incubated-dex-terminal-finance-abandons-launch-after-converge-chain-fails-to-materialize)). No mainnet date was found for 2026. The July edition presented it as a live hedge, which was wrong.
-- **A fee switch passed but is not switched on.** The vote closed on 2 September 2026. It sends 95% of the Foundation's net revenue to ENA buybacks once USDe supply reaches $7.5B ([governance forum](https://gov.ethenafoundation.com/t/ena-fee-switch-activation/830), [Tokenomist](https://tokenomist.ai/research/ethena-bought-out-its-sellers-and-deleted-the-investor-unlock-calendar-the-buyback-replacing-it-arms-at-7-5b-usde)). USDe TVL is $5.08B ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)), so it needs to grow by roughly half. Supply is checked in [Appendix D](../appendix-d-onchain-proof.md).
-- **It grew while most of the set shrank**, but it is far below its reported ~$14B peak ([TokenIntel](https://tokenintel.org/research/ethena)).
+- **A fee switch passed but is not switched on.** The vote closed on 2 September 2026. It sends 95% of the Foundation's net revenue to ENA buybacks once USDe supply reaches $7.5B ([governance forum](https://gov.ethenafoundation.com/t/ena-fee-switch-activation/830), [Tokenomist](https://tokenomist.ai/research/ethena-bought-out-its-sellers-and-deleted-the-investor-unlock-calendar-the-buyback-replacing-it-arms-at-7-5b-usde)). On-chain supply is 5.08B ([Appendix D](../appendix-d-onchain-proof.md)), so it needs to grow by about 48%.
+- **It grew while much of the set shrank.** TVL rose 20% from 10 July to $5.4B, but it is 64% below the $15.0B peak of 3 October 2025 ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)).
 - **USDtb is a small hedge.** It holds $336M, about 6% of Ethena's total ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
 
 ## GTM lessons (inference)

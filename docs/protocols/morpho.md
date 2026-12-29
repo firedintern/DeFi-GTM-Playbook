@@ -1,7 +1,7 @@
 ---
 protocol: Morpho
 category: Lending infrastructure
-tvl_snapshot: "$8.8B (29 Dec 2026, DefiLlama; was $10.8B in July 2026)"
+tvl_snapshot: "$8.8B (29 Dec 2026 DefiLlama; $7.0B on 10 July 2026, same method)"
 gtm_archetype: Embedded B2B (infrastructure)
 main_channels: Exchanges, custodians, curators
 incentive_style: Surgical Merkl campaigns
@@ -33,9 +33,9 @@ New products reuse the same channel instead of building a new one: Midnight laun
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
 - **Coinbase did adopt Midnight.** Fixed-rate, bitcoin-backed USDC loans launched on 22 September 2026 ([The Block](https://www.theblock.co/news/defi/2026-09-22-coinbase-fixed-rate-bitcoin-loans-morpho-midnight-416050), [Morpho](https://morpho.org/blog/coinbase-launches-fixed-rate-crypto-backed-loans-powered-by-morpho-midnight)). That settles the open question above: the existing embed carried the new product two months after launch.
-- **Midnight is real but small.** It reportedly passed $100M in deposits about three months in ([Crypto Briefing](https://cryptobriefing.com/morpho-midnight-100-million-deposits/)). DefiLlama counts $85.5M ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)), about 1% of Morpho.
-- **The protocol still earns nothing.** DefiLlama shows $37.8M in fees over 30 days and $0 of protocol revenue ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). As of June 2026 no fee switch was on ([Blockworks filing](https://blockworks.com/token-transparency/filing/morpho/a08ba54d-322b-4b42-afa1-d6f2ed08ee3f)). In December the Morpho Association signaled a debate on turning one on, with proceeds going to growth and not to holders ([crypto.news](https://crypto.news/morpho-protocol-fee-switch-debate/)). Whether a fee recipient is set is checked in [Appendix D](../appendix-d-onchain-proof.md).
-- **It held up better than Aave in the same market.** Since July, Morpho is down about 18% and Aave about 40%, both on DefiLlama. The July figures came from a leaderboard view, so treat the gap as directional.
+- **Midnight is real, small and already volatile.** DefiLlama shows it peaking at $229M on 18 November 2026 and falling to $85.5M by 29 December, about 1% of Morpho ([snapshot](../../data/snapshots/2026-12-29-defillama.csv), [DefiLlama](https://api.llama.fi/protocol/morpho-midnight)).
+- **The protocol still earns nothing.** DefiLlama shows $37.8M in fees over 30 days and $0 of protocol revenue ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). As of June 2026 no fee switch was on ([Blockworks filing](https://blockworks.com/token-transparency/filing/morpho/a08ba54d-322b-4b42-afa1-d6f2ed08ee3f)). In December the Morpho Association signaled a debate on turning one on, with proceeds going to growth and not to holders ([crypto.news](https://crypto.news/morpho-protocol-fee-switch-debate/)). On-chain, Morpho Blue's fee recipient is still the zero address, so no fee can be collected ([Appendix D](../appendix-d-onchain-proof.md)).
+- **It is growing in a shrinking market.** TVL rose 25% from 10 July to 29 December, from $7.0B to $8.8B, and hit a record $11.6B on 5 November ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)). The July edition's $10.8B appears to include borrowed funds, as Aave's did.
 
 ## GTM lessons (inference)
 

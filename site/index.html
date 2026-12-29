@@ -533,7 +533,7 @@
         _llamaCache = await res.json();
       }
       const all = _llamaCache;
-      const exemplar = all.find((p) => p.name === a.llamaName);
+      const exemplar = all.find((p) => p.name === a.llamaName && p.tvl > 0);
       const catProtos = all.filter((p) => p.category === a.llamaCategory && typeof p.tvl === "number" && p.tvl > 0);
       const catTvls = catProtos.map((p) => p.tvl);
       const med = median(catTvls);
@@ -553,6 +553,7 @@
           ? "the exemplar is a category leader, which is the pattern you'd be measured against."
           : "a reminder that the exemplar's playbook worked even from outside the top of its category."} `;
       }
+      if (!exemplar) read = `DeFiLlama's feed has no TVL for ${esc(a.exemplar)} right now. `;
       read += `Category economics concentrate: the ${esc(a.llamaCategory)} category holds ${fmtUsd(total)} across ${catProtos.length} tracked protocols.`;
 
       slot.innerHTML = `

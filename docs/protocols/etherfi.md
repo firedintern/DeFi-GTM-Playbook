@@ -1,7 +1,7 @@
 ---
 protocol: ether.fi
 category: Restaking / neobank
-tvl_snapshot: "$3.1B staking product (29 Dec 2026, DefiLlama; was $3.2B in July 2026)"
+tvl_snapshot: "$3.5B (29 Dec 2026 DefiLlama; $3.1B on 10 July 2026, same method)"
 gtm_archetype: Narrative surfing + points
 main_channels: Points economy -> consumer fintech
 incentive_style: Stacked/seasonal points
@@ -31,6 +31,7 @@ Where this section and the text above disagree, this section is newer. How each 
 
 - **The card is now a real business.** PaymentScan shows $149M of card volume in November 2026, about $5M a day, up from about $54M in January ([PaymentScan](https://paymentscan.xyz/cards/etherfi)). The July correction held for early 2026 and no longer does. A $10M+ day has been recorded by one tracker ([Chainspect](https://chainspect.app/cards/ether-fi)), but it is not the average.
 - **Cash out-earns staking.** DefiLlama tracks $16.2M of revenue over the past year from Cash and $7.6M from Stake ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). This is the best evidence in the set that a second act worked.
+- **TVL is $3.5B across all products**, up 12% since 10 July and 73% below the August 2025 peak ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)).
 - **Cash moved to OP Mainnet.** The February 2026 announcement covered about 70,000 active cards, 300,000 accounts and $160M+ in TVL ([Yahoo Finance](https://finance.yahoo.com/news/ether-fi-moves-crypto-card-171000238.html)).
 - **Token holders have not shared in it.** Holder revenue reportedly fell from $2.95M in November 2025 to zero by May 2026 ([KuCoin](https://www.kucoin.com/news/flash/ether-fi-posts-3-8m-monthly-revenue-as-ethfi-holders-see-no-payouts)). Buybacks restarted in September, but purchased tokens fund user cashback ([BlockPinned](https://terminal.blockpinned.com/en/ethfi/)).
 
@@ -39,4 +40,4 @@ Where this section and the text above disagree, this section is newer. How each 
 - Attach early to a rising narrative and out-execute on incentives, but recognize you are renting the category's growth, not owning it.
 - Stacked points (yours plus the platform beneath you) outcompete single-layer rewards.
 - The endgame for yield protocols is owning a daily-use relationship. Spending products convert TVL into retention.
-- The pivot worked because it began while deposits were still high. Compare [EigenCloud](eigencloud.md), which rebranded after the fall.
+- The second act has to earn revenue, not attention. ether.fi's card brings in more than its staking product. [EigenCloud](eigencloud.md)'s platform brought in almost nothing and is being wound down.

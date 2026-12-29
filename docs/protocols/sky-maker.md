@@ -1,7 +1,7 @@
 ---
 protocol: Sky (MakerDAO)
 category: Stablecoin (CDP)
-tvl_snapshot: "$4.7B (29 Dec 2026, DefiLlama; was $6.6B in July 2026)"
+tvl_snapshot: "$4.6B (29 Dec 2026 DefiLlama; $6.1B on 10 July 2026, same method)"
 gtm_archetype: Monetary distribution
 main_channels: Collateral status; Stars; savings rates
 incentive_style: Revenue-funded yield (DSR)
@@ -31,9 +31,9 @@ Results are mixed (time-sensitive). The transition was slow at first: combined D
 
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
-- **USDS lost over 30% of its supply around 19 November 2026.** Inca Digital linked about $518M of swaps through Sky's Peg Stability Module to flagged wallets, and roughly $1.5B to $2B was redeemed ([Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/sky-usds-supply-drops-2-111506819.html), [Crypto Briefing](https://cryptobriefing.com/sky-usds-stablecoin-shrinks-reserves-exit/)). Sky disputes the framing and puts the flagged share at about 0.03% of all-time PSM volume ([BigGo Finance](https://finance.biggo.com/news/3a21f7b0-e86a-416a-aba1-6e6fff25ecde)). The peg held.
-- **Combined DAI and USDS fell to $7.71B, 43% below the April peak** ([Crypto Briefing](https://cryptobriefing.com/sky-dai-usds-supply-falls-43-percent/)). Current supplies are in [Appendix D](../appendix-d-onchain-proof.md).
-- **The quarter before was strong.** Q3 net revenue was $37.19M, the sixth positive quarter in a row, with reported USDS supply of $9.70B ([Sky Q3 report](https://insights.skyeco.com/insights/sky-ecosystem-q3-2026-quarterly-report)). News coverage of the November drop starts from a much lower USDS base (about $5B), so the two are not measuring the same thing.
+- **USDS lost 39% of its supply in a day, then won back most of the loss.** Supply went from $5.24B on 19 November 2026 to $3.21B on 20 November, and was back at $4.76B on 29 December ([DefiLlama](https://stablecoins.llama.fi/stablecoin/209), confirmed in [Appendix D](../appendix-d-onchain-proof.md)). It followed an Inca Digital report linking about $518M of swaps through Sky's Peg Stability Module to flagged wallets ([Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/sky-usds-supply-drops-2-111506819.html)). Sky disputes the framing and puts the flagged share at about 0.03% of all-time PSM volume ([BigGo Finance](https://finance.biggo.com/news/3a21f7b0-e86a-416a-aba1-6e6fff25ecde)). The peg held.
+- **It is still well below its peak.** USDS topped out at $8.95B on 1 April 2026. On Ethereum, 71% of USDS now sits in sUSDS earning the savings rate ([Appendix D](../appendix-d-onchain-proof.md)), so most demand is for yield.
+- **The quarter before was strong.** Q3 net revenue was $37.19M, the sixth positive quarter in a row ([Sky Q3 report](https://insights.skyeco.com/insights/sky-ecosystem-q3-2026-quarterly-report)). The report gives USDS supply as $9.70B, while DefiLlama shows $6.67B on 30 September. That gap is unexplained.
 - **Holders now get a direct share.** Stage 2 of the buyback framework was approved on 13 August, and the first burn removed 2.86M SKY on 13 September (same report).
 - **No results found for Keel's Tokenization Regatta.** Everything located describes the December 2025 launch. Treat the $500M as announced, not deployed.
 
@@ -42,4 +42,4 @@ Where this section and the text above disagree, this section is newer. How each 
 - Being the default asset is one of the strongest moats in DeFi, and a rebrand puts it at risk. Adoption lives in habit, collateral conventions and mental models, and those migrate slowly and expensively, not by contract.
 - Stablecoin GTM is monetary distribution: compete by shaping circulation, not brand perception.
 - Governance complexity is a GTM tax. Every layer users must understand narrows the funnel.
-- A stablecoin's distribution can reverse in a day. Redeemability kept the peg, and it also let a third of supply walk out.
+- A stablecoin's distribution can reverse in a day. Honoring every redemption at $1 is what let most of it come back.
