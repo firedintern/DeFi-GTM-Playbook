@@ -1,7 +1,7 @@
 ---
 protocol: Maple Finance
 category: Institutional credit
-tvl_snapshot: "$4.1B leaderboard view (July 2026); netted TVL ~$2.3B, self-reported AUM $4.1-4.6B; see Scale section"
+tvl_snapshot: "$1.8B (29 Dec 2026, DefiLlama; self-reported AUM $4.73B at Q3 2026)"
 gtm_archetype: Institution-first + retail wrapper
 main_channels: Delegates' networks; Syrup integrations
 incentive_style: Points retired; revenue-funded buybacks
@@ -33,8 +33,17 @@ The rebuild shows up in the numbers, but label them carefully. The $4.1–4.6B f
 
 Direct institutional BD (borrower and lender relationships; the closest thing to a classic sales motion in this report). **Pool delegates as GTM nodes, beyond underwriting**: each delegate brings its own borrower network and LP base, so Maple grows through delegates' franchises rather than only through the core team. And syrupUSDC/syrupUSDT integrations across DeFi (Pendle markets, money-market collateral listings) for retail reach.
 
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **The ~25% buyback is out of date.** MIP-021, live since 13 July 2026, pays 10%, 20% or 30% of monthly net revenue depending on whether it is under $1.5M, up to $2M, or above ([Maple forum](https://community.maple.finance/t/mip-021-a-rules-based-buyback-that-scales-with-revenue/1153)). Q3 buybacks came to 13.6% of revenue ([Alea](https://alearesearch.io/reports/benchmark/maple-q3-2026)), and the November round was $132,832, or 10% ([Phemex](https://phemex.com/news/article/maple-finance-buys-back-132k-worth-of-syrup-with-10-of-november-revenue-106121)). The rate also drops when revenue does, so support weakens in the months it is most needed.
+- **AUM and TVL are now 2.7x apart.** Maple reported $4.73B AUM and $4.4M of revenue for Q3 ([Maple](https://maple.finance/insights/maple-q3-ecosystem-update)). DefiLlama shows $1.78B on 29 December ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). Dates and scope both differ.
+- **Lending shrank in the fall.** Quarter-end loans were $1.67B, down 9% from Q2. syrupUSDC assets fell about 12% between 19 October and early November ([CryptoNews](https://cryptonews.net/news/altcoins/33729125/)).
+
 ## GTM lessons (inference)
 
 - Credit protocols sell underwriting, and underwriting failures are GTM catastrophes. Risk management is the growth strategy.
 - An institution-first protocol can add retail distribution later via a wrapped product (Syrup). The mullet works in both directions.
 - Revenue-funded buybacks are the credible version of "token value accrual," and therefore a retention tool. Maple is the clearest quantitative example in this set of the shift from points to revenue-backed incentives.
+- A rules-based buyback is more credible than a promised percentage, because holders can predict it. It is also procyclical, so do not sell it as a floor.

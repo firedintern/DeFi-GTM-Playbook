@@ -1,7 +1,7 @@
 ---
 protocol: Lido
 category: Liquid staking
-tvl_snapshot: "$16.0B (July 2026 DeFiLlama)"
+tvl_snapshot: "$14.9B (29 Dec 2026, DefiLlama; was $16.0B in July 2026)"
 gtm_archetype: Liquidity-first
 main_channels: DeFi integrations; custody workflows
 incentive_style: Bridge subsidies (Curve LDO)
@@ -42,8 +42,19 @@ Two tracks. **Track 1, DeFi-native composability**: money markets, DEX pools, yi
 
 The Anchorage pathway shows the product didn't change; the access path did. The channel is the custody workflow itself, which makes Lido the leading example of the "institutionalization = distribution upgrade" pattern (see [synthesis](../15-synthesis.md)). The regulatory clarity was itself a GTM enabler: the SEC's LST guidance did more than remove a constraint. It created the ETP/ETF/stVaults channel Lido then productized.
 
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **Share of staked ETH keeps falling.** Lido's H1 report shows 21.18% on 30 June 2026, down from 23.93% in January ([Lido](https://lido.fi/ldo-hub/reports/h1-2026)). A tracker read 21.7% (9.61M of 44.26M ETH) on 26 December ([ETHBEAT](https://ethbeat.org/defi/liquid-staking)). The ~32% above is a historical peak. Lido's pooled ETH is checked in [Appendix D](../appendix-d-onchain-proof.md).
+- **stVaults are early, not yet a second engine.** They held 11.5k ETH on 31 July 2026 ([Lido, August update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-august-2026/)) against a goal of 1M ETH by end-2026.
+- **Kelp exposure was absorbed.** Lido says EarnETH depositors took no losses, and the DAO gave 2,500 stETH (~$5.7M) to the industry recovery effort ([Lido, May update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-may-2026/)).
+- **Buybacks started.** The LDO accumulation program used 2,320 stETH to buy back 14.8M LDO, and the automated version (NEST) was enacted in August ([Lido, August update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-august-2026/)).
+- **The 2027 plan moves beyond staking.** Proposals from 17 December target 17% of net revenue from non-staking products, up from about 3% in 2026 ([Cryptonomist](https://en.cryptonomist.ch/2026/12/17/lido-dao-2027-proposals/)). The vote result was not found.
+
 ## GTM lessons (inference)
 
 - Liquidity begets liquidity. Spend incentives where doubt lives (exit liquidity), not where the pitch is already strong.
 - Make your receipt token the ecosystem standard. Integrations are distribution.
 - When the retail S-curve flattens, productize trust (governance safeguards, custody adjacency, decentralization work) to open the institutional S-curve.
+- Being the default does not hold share by itself. Lido kept its integrations and still lost about a third of its peak share of staked ETH.

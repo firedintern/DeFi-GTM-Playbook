@@ -1,0 +1,41 @@
+protocol,product,defillama_slug,defillama_category,tvl_usd,chains,fees_30d_usd,revenue_30d_usd,revenue_1y_usd
+Aave,Aave V3,aave-v3,Lending,12716525815,21,72700081,20568329,102464695
+Aave,Aave V4,aave-v4,Lending,1032431627,4,3743323,360993,1071234
+Aave,Aave Horizon RWA,aave-horizon-rwa,Lending,211560406,1,,,
+Aave,Aave V2,aave-v2,Lending,72933556,3,116513,108154,2130444
+Aave,Aave V1,aave-v1,Lending,5447958,1,,,
+Curve,Curve DEX,curve-dex,Dexs,853546358,32,4904749,1268878,21711438
+Curve,Curve LlamaLend,curve-llamalend,Lending,82416518,4,74467,0,0
+Curve,crvUSD,crvusd,CDP,30756593,1,170178,85091,1367590
+Curve,Curve LlamaLend V2,curve-llamalend-v2,Lending,23026469,2,76802,6779,37021
+Curve,Curve Stellar,curve-stellar,Dexs,1499192,1,13,7,7
+EigenCloud,EigenCloud,eigencloud,Restaking,3244932578,1,53261,0,0
+Ethena,Ethena USDe,ethena-usde,Basis Trading,5076209054,1,18106591,275733,4115478
+Ethena,Ethena USDtb,ethena-usdtb,RWA,335925865,2,,,
+Ethena,Ethena Pay,ethena-pay,Crypto Card Issuer,45162667,1,,,
+Ethena,Ethena tsUSDe,ethena-tsusde,Yield,1519711,1,,,
+JustLend,JustLend sTRX,justlend-strx,Liquid Staking,2839185868,1,11621157,2324229,37451012
+JustLend,JustLend V1,justlend-v1,Lending,2588922978,1,579001,63323,1270533
+JustLend,JustLend V2,justlend-v2,Lending,2053485,1,,,
+Lido,Lido Liquid Staking,lido-liquid-staking,Liquid Staking,14904002170,5,36464043,2346621,31411459
+Lido,Lido Lend,lido-lend,Lending,2742381,1,2034,204,204
+Maple Finance,Maple,maple,Lending,1784343386,5,4564587,678034,14353128
+Morpho,Morpho Blue,morpho-blue,Lending,8734877667,46,37568186,0,0
+Morpho,Morpho Midnight,morpho-midnight,Lending,85513443,6,265925,0,0
+Pendle,Pendle V2,pendle-v2,Yield,462265189,14,501955,498388,9561109
+Pendle,Boros,boros,Interest Rate Derivatives,4548378,1,36415,36380,618010
+Pendle,Pendle Loop,pendle-loop,Leveraged Farming,2900323,7,,,
+Sky,Sky Lending,sky-lending,CDP,4539518561,1,27071255,15449212,186749255
+Sky,Sky RWA,sky-rwa,RWA,78855218,1,,,
+Sky,Sky Money,sky-money,Risk Curators,60286480,1,117015,0,0
+Spark,SparkLend,sparklend,Lending,2904463467,2,4306675,689871,4731037
+Spark,Spark Savings,spark-savings,Yield,1584312518,8,,,
+Spark,Spark Liquidity Layer,spark-liquidity-layer,Onchain Capital Allocator,1292872083,8,8200755,-67562,5417963
+Uniswap,Uniswap V3,uniswap-v3,Dexs,1134271490,45,26733366,5202459,56939740
+Uniswap,Uniswap V4,uniswap-v4,Dexs,922899699,23,21667261,777423,10790811
+Uniswap,Uniswap V2,uniswap-v2,Dexs,601664629,18,2071106,353936,5875916
+Uniswap,Uniswap V1,uniswap-v1,Dexs,2427210,1,5313,0,0
+ether.fi,ether.fi Stake,ether.fi-stake,Liquid Staking,3091643919,6,8411664,320243,7562851
+ether.fi,EtherFi Borrowing Market,etherfi-borrowing-market,Lending,328505063,2,179038,47973,718791
+ether.fi,EtherFi Cash Liquid,etherfi-cash-liquid,Crypto Card Issuer,261729706,2,4191834,2140457,16200421
+ether.fi,ether.fi Liquid,ether.fi-liquid,Onchain Capital Allocator,242410911,1,827171,165441,1778617

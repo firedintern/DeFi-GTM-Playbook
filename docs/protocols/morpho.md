@@ -1,7 +1,7 @@
 ---
 protocol: Morpho
 category: Lending infrastructure
-tvl_snapshot: "$10.8B (July 2026 DeFiLlama)"
+tvl_snapshot: "$8.8B (29 Dec 2026, DefiLlama; was $10.8B in July 2026)"
 gtm_archetype: Embedded B2B (infrastructure)
 main_channels: Exchanges, custodians, curators
 incentive_style: Surgical Merkl campaigns
@@ -26,10 +26,20 @@ The **"DeFi mullet"** (fintech front end, DeFi back end) at scale. Coinbase laun
 
 Validation followed the channel: in June 2026 the Morpho Association raised $175M co-led by Paradigm, a16z crypto, and Ribbit Capital at up to $2B valuation, with Apollo Funds, Circle Ventures, VanEck and Ledger Cathay participating (verified: Fortune, Unchained). The investor mix mirrors the B2B thesis. TVL stands at $10.8B at snapshot; Morpho reported $11B+ in deposits around the raise (time-sensitive).
 
-New products reuse the same channel instead of building a new one: Midnight launched by tapping the existing network of 30+ vault curators (Steakhouse, Gauntlet, and others) for day-one liquidity, rather than bootstrapping fixed-rate demand from scratch. CEO Paul Frambot noted "many platforms, institutions, and partners" were already interested pre-launch; Coinbase's integration status was unconfirmed at launch, despite Coinbase already running on Morpho Blue for its BTC-backed and USDC loans (reported: The Block).
+New products reuse the same channel instead of building a new one: Midnight launched by tapping the existing network of 30+ vault curators (Steakhouse, Gauntlet, and others) for day-one liquidity, rather than bootstrapping fixed-rate demand from scratch. CEO Paul Frambot noted "many platforms, institutions, and partners" were already interested pre-launch; Coinbase's integration was unconfirmed at launch and went live two months later (see the December update).
+
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **Coinbase did adopt Midnight.** Fixed-rate, bitcoin-backed USDC loans launched on 22 September 2026 ([The Block](https://www.theblock.co/news/defi/2026-09-22-coinbase-fixed-rate-bitcoin-loans-morpho-midnight-416050), [Morpho](https://morpho.org/blog/coinbase-launches-fixed-rate-crypto-backed-loans-powered-by-morpho-midnight)). That settles the open question above: the existing embed carried the new product two months after launch.
+- **Midnight is real but small.** It reportedly passed $100M in deposits about three months in ([Crypto Briefing](https://cryptobriefing.com/morpho-midnight-100-million-deposits/)). DefiLlama counts $85.5M ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)), about 1% of Morpho.
+- **The protocol still earns nothing.** DefiLlama shows $37.8M in fees over 30 days and $0 of protocol revenue ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). As of June 2026 no fee switch was on ([Blockworks filing](https://blockworks.com/token-transparency/filing/morpho/a08ba54d-322b-4b42-afa1-d6f2ed08ee3f)). In December the Morpho Association signaled a debate on turning one on, with proceeds going to growth and not to holders ([crypto.news](https://crypto.news/morpho-protocol-fee-switch-debate/)). Whether a fee recipient is set is checked in [Appendix D](../appendix-d-onchain-proof.md).
+- **It held up better than Aave in the same market.** Since July, Morpho is down about 18% and Aave about 40%, both on DefiLlama. The July figures came from a leaderboard view, so treat the gap as directional.
 
 ## GTM lessons (inference)
 
 - If incumbents own trust, build on top of them first and capture the spread.
 - Turn your riskiest function (risk management) into a partner channel with aligned fees.
 - The lesson is not "embed into Coinbase." It is "become low-friction infrastructure that makes major brands comfortable outsourcing the onchain layer." One flagship embed derisks the category for every subsequent enterprise buyer.
+- Free infrastructure wins distribution first and leaves pricing for later. Morpho has not yet shown that its partners stay once it charges.

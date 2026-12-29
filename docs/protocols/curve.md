@@ -1,7 +1,7 @@
 ---
 protocol: Curve
 category: DEX (stableswap)
-tvl_snapshot: "$1.3B (July 2026 DeFiLlama, aggregate curve-finance entry)"
+tvl_snapshot: "$1.0B (29 Dec 2026, DefiLlama; was $1.3B in July 2026)"
 gtm_archetype: Incentive marketplace (ve)
 main_channels: Pool integrations; bribe market
 incentive_style: Gauge-directed emissions
@@ -48,7 +48,16 @@ Almost entirely DeFi-native: pool integrations (every stablecoin or LST launch n
 
 TVL is ~$1.3B per DeFiLlama's aggregate curve-finance entry (the DEX-only sub-protocol reads ~$1.4-1.8B depending on inclusion settings), down from a verified peak of $24.3B on January 5, 2022. That is roughly a 95% drawdown, the deepest of any protocol in this set. Contributing factors, and they are two distinct trust lessons, not one: (1) the July 2023 Vyper reentrancy exploit (~$70M), a security failure; (2) the founder's personal CRV-collateralized loans, a key-person financial failure. The mechanism on the second one matters: the founder had borrowed heavily across lending markets against his own CRV stack, so a falling CRV price threatened forced liquidations that would cascade through the very pools Curve depended on, and the resolution required discounted OTC sales to dozens of buyers. Personal balance-sheet risk bled directly into protocol credibility.
 
-Structurally, the ve model itself is aging (see [synthesis](../15-synthesis.md#archetypes-not-fully-covered-here)): emissions-priced liquidity is losing to revenue-backed and embedded models. crvUSD (2023, with LLAMMA soft liquidations) and lending products diversified revenue beyond swap fees, but late relative to the emissions cycle. On crvUSD supply, trackers conflict badly (figures from ~$120M to $2B+ circulate for peaks, and low points near $23M): treat all crvUSD supply figures as unverified pending a check against Curve's own weekly reporting at news.curve.finance. The direction (deep decline from peak) is corroborated; the exact numbers are not. Curve remains systemically important for stable pairs, but it is now a case study in both the power and the decay of incentive-market GTM.
+Structurally, the ve model itself is aging (see [synthesis](../15-synthesis.md#archetypes-not-fully-covered-here)): emissions-priced liquidity is losing to revenue-backed and embedded models. crvUSD (2023, with LLAMMA soft liquidations) and lending products diversified revenue beyond swap fees, but late relative to the emissions cycle. On crvUSD supply, trackers conflict badly (figures from ~$120M to $2B+ circulate for peaks, and low points near $23M): treat older crvUSD supply figures as unverified; the December update has a current one from Curve's docs. The direction (deep decline from peak) is corroborated; the exact numbers are not. Curve remains systemically important for stable pairs, but it is now a case study in both the power and the decay of incentive-market GTM.
+
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **TVL is about $1.0B, roughly 96% below the 2022 peak** ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). DefiLlama's own page read $896M on 16 December ([DefiLlama](https://defillama.com/protocol/curve-finance)).
+- **The crvUSD question is mostly answered.** Curve's docs list total supply of 186M on 16 December 2026, with 105M of it in Yield Basis and 60M minted to the sreUSD lending market ([Curve docs](https://docs.curve.finance/user/curve-tokens/crvusd)). Trackers conflict because most of the supply is minted to other protocols and not borrowed by users: ordinary crvUSD minting was only $37.7M in late August ([Curve, week 34](https://news.curve.finance/curve-best-yields-week-34-2026/)). Gross supply is in [Appendix D](../appendix-d-onchain-proof.md).
+- **Convex still holds about half of all veCRV.** That share is now read directly from the contract in [Appendix D](../appendix-d-onchain-proof.md), so it no longer depends on Convex's dashboard.
+- **Bribe markets still run**, at a fraction of 2021 volume ([Levex](https://levex.com/en/blog/curve-wars), secondary).
 
 ## GTM lessons (inference)
 

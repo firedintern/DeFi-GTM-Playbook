@@ -1,7 +1,7 @@
 ---
 protocol: Spark
 category: Capital allocator
-tvl_snapshot: "$6.3B (July 2026 DeFiLlama)"
+tvl_snapshot: "~$4.0B (26 Dec 2026, DefiLlama protocol page; was $6.3B in July 2026)"
 gtm_archetype: Capital seeding
 main_channels: Parent ecosystem; multichain savings
 incentive_style: Seeded liquidity; points seasons
@@ -22,6 +22,15 @@ Spark launched in 2023 as SparkLend, an Aave-v3-fork money market incubated by M
 ## Distribution channels
 
 Primarily intra-ecosystem: Sky's user base and reserves, plus the venues SLL allocates into (which are both channels and yield sources). Multichain deployment (Ethereum, Arbitrum, Base, Optimism, Unichain, Gnosis) distributes the savings product where stablecoin users already sit.
+
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **TVL is about $4.0B**, down 8.5% over 30 days ([DefiLlama](https://defillama.com/protocol/spark)). Adding up its products gives $5.8B: SparkLend $2.9B, Savings $1.6B, Liquidity Layer $1.3B ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). The products overlap, so use the lower figure.
+- **It gained when Aave was hit.** Coverage tied a jump in Spark deposits to more than $1B leaving Aave after the Kelp exploit ([CCN](https://www.ccn.com/analysis/crypto/spk-hits-6-month-high-as-spark-absorbs-over-1b-in-aave-capital/)).
+- **It did not keep the peak.** Savings TVL was reported at $6.4B at end-May ([Crypto Briefing](https://cryptobriefing.com/spark-may-savings-sparklend-tvl/)). DefiLlama's Spark Savings line now reads $1.6B. The two may not cover the same products.
+- **Gross supply and TVL are far apart.** Spark's Q3 report cites $8.51B supplied to SparkLend at quarter-end and credits part of the rise to ETH's price ([Spark Q3 report](https://paragraph.com/@spark-11/spark-q3-2026-financial-report)). DefiLlama nets out borrows and showed about $3B in December.
 
 ## GTM lessons (inference)
 

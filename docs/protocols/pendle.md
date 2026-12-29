@@ -1,7 +1,7 @@
 ---
 protocol: Pendle
 category: Yield tokenization
-tvl_snapshot: "$1.2B (July 2026, DeFiLlama daily history at final revision)"
+tvl_snapshot: "$0.47B (29 Dec 2026, DefiLlama; was $1.2B in July 2026)"
 gtm_archetype: Meta-yield venue
 main_channels: Collateral listings; issuer campaigns
 incentive_style: Rides others' points; vePENDLE to sPENDLE
@@ -40,9 +40,20 @@ The drawdown is ongoing, and the numbers deserve precision because they are the 
 
 The responses are visible but, and this is the honest part, not yet proven. Boros diversifies the underlying from points and staking yield toward perp funding rates, a market that exists in every regime. Citadels courts institutional fixed-income demand, which is cycle-agnostic. And in January 2026 Pendle replaced vePENDLE with sPENDLE, a lock-free staking model, part of the industry-wide retreat from rigid multi-year ve-locks (see [synthesis](../15-synthesis.md#archetypes-not-fully-covered-here)). But the decline continued for months after all three moves shipped, so the cycle-agnostic leg cannot yet be called load-bearing; the recent 30-day uptick is the first data point in its favor, not a trend. Pendle remains the default venue for fixed rates and yield trading onchain. Whether fixed income becomes the durable base under a business built on incentive surf is an open question, and readers should re-pull the live figure before relying on this section.
 
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **TVL is $470M, about 96% below the peak** ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). The July edition's 30-day uptick did not turn into a recovery.
+- **The business shrank less than TVL.** Pendle says Q4 fees fell about 17%, less than half the market's drop, and buybacks ran at about 7x emissions ([BeInCrypto](https://beincrypto.com/pendle-shares-q4-2026-update/)). DefiLlama tracks about $0.5M of revenue over 30 days ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
+- **Boros is growing but does not carry the business.** Open interest hit a record $437.8M on 26 November, and Boros supplied 11% of Q4 fees (same source).
+- **Citadels has names attached.** Markets on funds from Janus Henderson, Franklin Templeton and Partners Group are live (same source).
+- **Lock-free staking raised participation.** Under vePENDLE about 20% of supply was engaged ([Cointelegraph](https://cointelegraph.com/news/pendle-replace-governance-token-after-lack-adoption)). About a third is now staked across both systems (Q4 update). sPENDLE supply is in [Appendix D](../appendix-d-onchain-proof.md).
+
 ## GTM lessons (inference)
 
 - Position as the venue for other protocols' growth spend. The strongest version of composability-as-distribution after Curve's: let everyone else's marketing budget be your order flow.
 - Survive until the market produces your use case. Two years of near-zero traction preceded the breakout; shipping through the bear was the moat.
 - For complex products, education is the funnel. Pendle Academy did what ads could not.
 - If your TVL is a derivative of someone else's incentives, build the cycle-agnostic leg (Boros, Citadels) before the cycle turns, not after, and treat a post-launch uptick as one data point, not proof. Same lesson as Curve's crvUSD, attempted earlier in the decay curve.
+- TVL is the wrong scoreboard for a venue. Judge Pendle on fees and open interest, which fell far less than deposits.

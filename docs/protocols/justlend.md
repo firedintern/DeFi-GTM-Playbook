@@ -1,7 +1,7 @@
 ---
 protocol: JustLend
 category: Lending (Tron)
-tvl_snapshot: "$3.5B (July 2026 DeFiLlama)"
+tvl_snapshot: "$5.4B (29 Dec 2026, DefiLlama, may double-count sTRX; was $3.5B in July 2026)"
 gtm_archetype: Ecosystem-sponsored default
 main_channels: Tron wallets; founder promotion
 incentive_style: Ecosystem subsidy
@@ -24,6 +24,14 @@ JustLend launched in 2020 as the first official lending platform on Tron, part o
 Effectively single-ecosystem: Tron wallets, exchange integrations of TRX/USDT flows, and founder-led promotion. TVL $3.5B at snapshot, dominated by staked TRX (time-sensitive, reported; primarily DeFiLlama and JustLend's own documentation).
 
 **Analytical caution (inference)**: metrics are concentrated in TRX staking rather than diversified lending demand; independent third-party analysis is the thinnest of any protocol in this set; and much of the growth story is inseparable from Tron ecosystem sponsorship and founder-driven promotion. Treat JustLend as a case study in platform-default GTM, not replicable stand-alone protocol growth. Key-person and single-ecosystem dependence mean its lessons do not generalize cleanly to neutral protocols, and credibility transfer beyond Tron is limited.
+
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **TVL rose to $5.4B**: $2.84B of staked TRX and $2.59B in lending ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). sTRX can also be used as collateral, so some of this may be counted twice. The July figure's basis is unknown, so the growth rate is not reliable.
+- **Staking earns the money.** Over the past year sTRX produced $37.5M of DefiLlama-tracked revenue and the lending market $1.3M ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). This is the strongest support yet for reading JustLend as a chain utility and not a money market.
+- **Buybacks are large.** JUST reports 1.88B JST burned, 19.01% of initial supply, at a cost of $118.15M over five rounds, with a $50M reserve floor from Q4 ([TokenPost](https://www.tokenpost.com/news/business/40121), [KuCoin](https://www.kucoin.com/news/flash/just-upgrades-jst-buyback-burn-mechanism-with-20-34m-surplus-funds)). These are first-party claims. Tron is not covered by the [on-chain checks](../appendix-d-onchain-proof.md) yet.
 
 ## GTM lessons (inference)
 

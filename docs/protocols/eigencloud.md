@@ -1,7 +1,7 @@
 ---
 protocol: EigenCloud (EigenLayer)
 category: Restaking
-tvl_snapshot: "$4.8B (July 2026 DeFiLlama)"
+tvl_snapshot: "$3.2B (29 Dec 2026, DefiLlama; was $4.8B in July 2026)"
 gtm_archetype: Category creation
 main_channels: LRT issuers; AVS ecosystem
 incentive_style: Points-before-token; deposit caps
@@ -11,7 +11,7 @@ incentive_style: Points-before-token; deposit caps
 
 ## Founding wedge
 
-EigenLayer invented "restaking": staked ETH re-pledged to secure additional services (AVSs), letting new networks rent Ethereum's security. The GTM began as an academic artifact. Sreeram Kannan's whitepaper and university credibility created a narrative category before a single deposit, backed by a16z's $100M (verified).
+EigenLayer invented "restaking": staked ETH re-pledged to secure additional services (AVSs), letting new networks rent Ethereum's security. The GTM began as an academic artifact. Sreeram Kannan's whitepaper and university credibility created a narrative category before a single deposit. a16z's $100M came later, in [February 2024](https://www.coindesk.com/business/2024/02/22/eigen-labs-developer-behind-restaking-protocol-eigenlayer-raises-100m-from-a16z-crypto), about eight months after deposits first opened.
 
 ## GTM & growth levers
 
@@ -27,8 +27,19 @@ Supply side: **LRT issuers and LSTs**. That was the real acquisition surface; mo
 
 With the yield narrative fading (TVL $4.8B at snapshot, down roughly 75% from the points-era peak), Eigen Labs rebranded to **EigenCloud** (June 2025): a "verifiable cloud" spanning EigenDA, EigenCompute, and EigenVerify. This is a pivot from incentive-driven TVL to developer-platform GTM, selling verifiability to builders rather than yield to stakers.
 
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **The cloud pivot is being unwound.** On 17 December 2026 Eigen Labs proposed focusing on AI, winding EigenDA down by Q1 2027, and leaving EigenLayer in security-and-maintenance mode ([The Block](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)). EigenVerify and EigenAI are reported as already closed ([crypto.news](https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/)). EigenDA and EigenVerify were two of the three products named in "Current phase" above.
+- **Emissions may end too.** ELIP-21 would cut EIGEN issuance from about 122.9M a year to zero and burn nearly 60M tokens. It still needed Protocol Council approval ([CoinMarketCap Academy](https://coinmarketcap.com/academy/article/eigenlayer-end-eigen-inflation-ai-pivot)).
+- **Demand never caught up with supply.** DefiLlama records about $0.1M in fees over 30 days on $3.2B restaked ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
+- **Drawdown is now about 84%** from the $19-20B peak cited above. That peak was not re-verified in this pass.
+
 ## GTM lessons (inference)
 
 - Creating the category means owning its vocabulary. Every "restaking" conversation marketed EigenLayer.
 - Points that other protocols can build products on turn your incentive program into an economy.
 - Narrative-driven TVL is fast in and fast out. The platform pivot is the tell that incentives bought attention, not retention.
+- A pivot announced after the drawdown is not a pivot from strength. The rebrand came with TVL already falling, and it lasted about 18 months.
+- Supply-side growth is not a market. $3.2B of security with almost no fee-paying demand is the clearest two-sided failure in this set.

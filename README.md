@@ -1,6 +1,6 @@
 # DeFi GTM Playbook
 
-**GTM & Growth Strategies of the Leading DeFi Protocols**: fourteen protocol case studies, a cross-protocol synthesis, and a condensed playbook for builders. Fact-checked edition (v13), July 2026.
+**GTM & Growth Strategies of the Leading DeFi Protocols**: fourteen protocol case studies, a cross-protocol synthesis, and a condensed playbook for builders. Edition v14, December 2026.
 
 This project looks at how the most successful DeFi protocols went to market and grew, and distills a repeatable playbook from the patterns. It is open source: corrections, updates as protocols evolve, and new case studies are welcome via PR; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
@@ -12,6 +12,15 @@ This project looks at how the most successful DeFi protocols went to market and 
 
 All three are static, self-contained pages (no tracking, no external calls beyond the optional live DeFiLlama lookup) that read directly from the case studies below.
 
+## What's new in v14 (December 2026)
+
+- **Every case study has a December 2026 update** with claims linked to their sources.
+- **[Claim audit](docs/appendix-e-claim-audit.md)**: what the July edition got wrong, what is still open, and how each claim was checked.
+- **[On-chain proof](docs/appendix-d-onchain-proof.md)**: claims you can re-check against Ethereum with one command.
+- **[Raw data](data/snapshots/)**: the dataset behind the TVL table.
+
+**Want to help?** Most new sources were read through search extracts, not opened. Pick a link, read it, and [confirm or correct the claim](CONTRIBUTING.md#verify-a-claim).
+
 ## Contents
 
 - **[Market snapshot](docs/01-market-snapshot.md)**: the fourteen-protocol set, TVL, and primary GTM motion at a glance.
@@ -22,6 +31,8 @@ All three are static, self-contained pages (no tracking, no external calls beyon
 - **[Appendix A: methodology](docs/appendix-a-methodology.md)**: protocol selection rationale and full source list.
 - **[Appendix B: GTM grammar](docs/appendix-b-glossary.md)**: the mechanics behind the growth loops (LP tokens, looping, LSTs/LRTs, points, veTokenomics, and more), each explained by why it matters for GTM. Skim this first if you're new to DeFi.
 - **[Appendix C: the risk ladder](docs/appendix-c-risk-ladder.md)**: why APY alone is not a GTM metric, an eight-rung risk taxonomy (adapted from Re7 Capital) from native staking to basis trading, and which case studies sit on which rung.
+- **[Appendix D: on-chain proof](docs/appendix-d-onchain-proof.md)**: contract reads that back specific claims, and a script to repeat them.
+- **[Appendix E: claim audit](docs/appendix-e-claim-audit.md)**: corrections, confirmations and open questions.
 
 ## Methodology and how to read claims
 
@@ -29,15 +40,15 @@ The protocol set is fixed: Aave, Lido, Morpho, Sky (MakerDAO), Spark, EigenCloud
 
 Three types of statement appear in this document, and they carry different confidence:
 
-1. **Verified facts**: events corroborated by primary protocol announcements or multiple independent reports (launches, fundraises, partnerships). Stated plainly, with the source named for the important ones.
-2. **Time-sensitive metrics**: TVL, supply, revenue, user counts. Accurate at the July 2026 DeFiLlama snapshot or at the cited report date, and will drift. Treat all figures as point-in-time.
+1. **Verified facts**: events described as corroborated by primary protocol announcements or multiple independent reports (launches, fundraises, partnerships). Stated plainly, with the source named for the important ones. Claims carried over from before v14 were not all re-checked; see the [claim audit](docs/appendix-e-claim-audit.md).
+2. **Time-sensitive metrics**: TVL, supply, revenue, user counts. Accurate at the stated snapshot (29 December 2026 in the market table and updates, July 2026 in older text) or at the cited report date, and will drift. Treat all figures as point-in-time.
 3. **Analytical inference**: interpretation of why a tactic worked. These sit in "GTM lessons" subsections and in the synthesis, and should be read as argued judgment, not fact. Figures that could only be sourced to secondary summaries are marked "reported."
 
 DeFi GTM rarely looks like SaaS GTM. There is usually no sales team at launch. GTM runs through token incentive design, liquidity bootstrapping, integrations (composability as distribution), narrative and category creation, and increasingly B2B2C embedding into exchanges, wallets, and fintech apps. A useful framing: **DeFi GTM is the system a protocol uses to acquire three scarce resources at the same time: users, liquidity, and credibility.**
 
 ### Limitations and scope
 
-This report is TVL-anchored, so three categories fall outside the case-study set: perpetual DEXs (GMX, dYdX, Hyperliquid), cross-chain routers and aggregators (1inch, LiFi), and most Solana-native apps (Jupiter, Kamino). They follow related GTM patterns (trader flywheels, execution-quality selling, chain-native UX plus ecosystem incentives) and are sketched in the [synthesis](docs/15-synthesis.md#archetypes-not-fully-covered-here), but they are not covered in depth here. Metrics are point-in-time snapshots and the analysis reflects the July 2026 market; re-verify figures before external use.
+This report is TVL-anchored, so three categories fall outside the case-study set: perpetual DEXs (GMX, dYdX, Hyperliquid), cross-chain routers and aggregators (1inch, LiFi), and most Solana-native apps (Jupiter, Kamino). They follow related GTM patterns (trader flywheels, execution-quality selling, chain-native UX plus ecosystem incentives) and are sketched in the [synthesis](docs/15-synthesis.md#archetypes-not-fully-covered-here), but they are not covered in depth here. Metrics are point-in-time snapshots and the analysis reflects the market as of December 2026; re-verify figures before external use.
 
 ## License
 

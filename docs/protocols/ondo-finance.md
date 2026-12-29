@@ -1,7 +1,7 @@
 ---
 protocol: Ondo Finance
 category: RWA / treasuries
-tvl_snapshot: "$3.5B (July 2026 DeFiLlama)"
+tvl_snapshot: "~$3.6B (about Dec 2026, Bitquery on-chain count; was $3.5B in July 2026)"
 gtm_archetype: Compliance-first institutional
 main_channels: Custodians, exchanges, 14 chains
 incentive_style: Minimal; product yield
@@ -23,8 +23,18 @@ Founded by Goldman Sachs alumni, Ondo pivoted from DeFi structured products to t
 
 Custodians (Fireblocks, Zodia), exchanges, and multichain deployment (14 chains per DeFiLlama; independently verified only in part, and fewer for specific product lines like Global Markets) place Ondo assets inside existing institutional workflows. Known constraint (reported): a thin salesforce and limited marketing bottleneck USDY's reach. Compliance-first GTM eventually needs conventional enterprise sales capacity.
 
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **The founder died and control is in court.** CEO Nathan Allman died in late May 2026 without a succession plan. President Ian De Bode took over on 1 June, and Allman's mother sued in Delaware ([CoinDesk](https://www.coindesk.com/policy/2026/08/06/power-struggle-erupts-at-ondo-finance-after-founder-s-death)). An 18 December ruling backed her position, while De Bode runs daily operations under an earlier order. The remaining claims go to trial in late January ([Cointelegraph](https://cointelegraph.com/news/ondo-founder-mother-win-battle-control)). The July edition missed this.
+- **The mix moved from institutions to retail products.** OUSG, the U.S. institutional fund, was $316M on 1 December ([Zerion](https://zerion.io/blog/guide-to-ondo-finance-usdy-ousg-ondo-stocks-and-more/)), against the $1.1B+ cited above for late 2025. USDY was $2.15B in August ([Coinpaprika](https://coinpaprika.com/education/ondo-finance-ondo/)).
+- **Tokenized stocks are the growth story, with an asterisk.** Global Markets passed $1B in under eight months ([Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/ondo-global-markets-tops-1b-103215556.html)). Bitquery's on-chain breakdown found that most of the stock TVL sits in a token that backs USDY ([Bitquery](https://bitquery.io/investigations/ondo-finance-tokens-onchain)).
+- **On-chain:** Ethereum token counts for OUSG and USDY are in [Appendix D](../appendix-d-onchain-proof.md).
+
 ## GTM lessons (inference)
 
 - In regulated categories, compliance is not overhead. It is the moat and the pitch.
 - Segment by jurisdiction, not persona: one asset, multiple wrappers.
 - Institutional GTM through familiar rails works, but it scales with sales headcount, not with points.
+- When compliance and trust are the product, corporate governance is part of the product too. A succession plan is GTM infrastructure.

@@ -5,9 +5,27 @@ This project is an open-source playbook on DeFi go-to-market and growth strategy
 ## Ways to contribute
 
 - **Correct a claim.** If a fact is wrong, outdated, or the source doesn't support it, open a PR with the fix and cite your source.
-- **Refresh a metric.** TVL, revenue, and user-count figures are point-in-time snapshots (July 2026) and will drift. PRs that update a metric should note the new snapshot date and source.
+- **Verify a claim.** The easiest way to start. See [below](#verify-a-claim).
+- **Refresh a metric.** TVL, revenue, and user-count figures are point-in-time snapshots and will drift. PRs that update a metric should note the new snapshot date and source.
 - **Add a case study.** Propose a new protocol using the structure below. Explain in the PR description why it adds a distinct GTM pattern not already covered (see the [GTM archetype map](docs/15-synthesis.md#gtm-archetype-map)). This project favors pattern coverage over exhaustiveness.
 - **Extend the synthesis.** If a new cross-protocol pattern emerges from the case studies, propose an addition to [docs/15-synthesis.md](docs/15-synthesis.md).
+
+## Verify a claim
+
+1. Pick a row marked **Search** or an open question in the [claim audit](docs/appendix-e-claim-audit.md), or any linked claim in a case study.
+2. Open the source and check that it supports the number, the date and the wording.
+3. Open a PR. If it holds, change the evidence label to **Opened**. If it does not, fix the claim and add a row under Corrections.
+
+If a contract can settle it, add an [on-chain check](docs/appendix-d-onchain-proof.md#add-a-check) instead. That beats any article.
+
+## How to cite
+
+- Put the link right after the claim, not in a list at the end.
+- Give every number an as-of date.
+- Link the original (protocol post, governance vote, court filing, contract) over coverage of it.
+- If sources disagree, show both figures and say so. Do not pick one quietly.
+- Do not cite a page that got the claim from this playbook.
+- For TVL, name the DefiLlama product and say what is included.
 
 ## Confidence classes: how to write claims
 
@@ -51,7 +69,7 @@ After adding a case study, update:
 
 ## Sourcing bar
 
-Prefer protocol-primary sources (blog posts, governance forums, official docs) and named outlets (The Block, CoinDesk, Fortune, Blockworks) over aggregator/explainer summaries. If a claim's only source is an explainer-grade summary, mark it "reported" rather than stating it plainly. List your sources for a new or edited case study in [docs/appendix-a-methodology.md](docs/appendix-a-methodology.md).
+Prefer protocol-primary sources (blog posts, governance forums, official docs) and named outlets (The Block, CoinDesk, Fortune, Blockworks) over aggregator/explainer summaries. If a claim's only source is an explainer-grade summary, mark it "reported" rather than stating it plainly. Link sources inline, next to the claim.
 
 ## Style
 

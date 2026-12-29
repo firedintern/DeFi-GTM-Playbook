@@ -1,7 +1,7 @@
 ---
 protocol: Aave
 category: Lending
-tvl_snapshot: "$23.3B (July 2026 DeFiLlama)"
+tvl_snapshot: "$14.0B (29 Dec 2026, DefiLlama; was $23.3B in July 2026)"
 gtm_archetype: Embedded B2B2C
 main_channels: Wallets, fintechs, white-labels, institutions
 incentive_style: Late liquidity mining; targeted Merit rewards
@@ -17,7 +17,7 @@ Aave started as ETHLend, a 2017 ICO ($16.2M raise) doing peer-to-peer crypto loa
 
 - **Product innovation as marketing.** Flash loans, aTokens (interest-bearing receipts), and rate switching earned developer attention and press no ad budget could buy. They made Aave the protocol builders had to understand. That is category-level developer marketing, before any explicit B2B motion.
 - **Token migration + safety brand.** The LEND to AAVE migration (100:1, Oct 2020) introduced the Safety Module: staked AAVE as a backstop. Safety became the brand, structurally rather than rhetorically.
-- **Liquidity mining, late and deliberate (April 2021).** stkAAVE rewards coincided with Aave overtaking Compound as the #1 lending protocol; the causal link is plausible but not directly documented (inference). Aave was a fast follower on incentives. It spent to convert leadership, not to buy discovery. The modern successor is the **Merit program**: periodic merkle-based reward distributions targeting specific behaviors and markets, a surgical replacement for blanket emissions.
+- **Liquidity mining, late and deliberate (April 2021).** stkAAVE rewards coincided with Aave overtaking Compound as the #1 lending protocol; the causal link is plausible but not directly documented (inference). Aave was a fast follower on incentives. It spent to convert leadership, not to buy discovery. The modern successor is the **Merit program**: periodic merkle-based reward distributions targeting specific behaviors and markets, a surgical replacement for blanket emissions. Merit appears to have been retired in September 2026, though the only source found is a [third-party developer's note](https://github.com/0xPabloLI/aaveapy/pull/819).
 - **Aggressive multichain expansion** (Polygon 2021 onward; 22 chains per DeFiLlama protocol data), capturing each new ecosystem's incentive programs as free customer acquisition.
 
 ```
@@ -50,7 +50,18 @@ The strategic read: Aave is competing to become the default credit substrate for
 
 2025 was Aave's best year (per Aave's 2025 Year in Review): peak deposits of $75B, ending the year at $55B. TVL stands at $23.3B on the July 2026 leaderboard view (time-sensitive; deposit and TVL methodologies differ). GHO, the native stablecoin (~$600M supply at snapshot), changes the economics of distribution: one GHO minted earns the DAO roughly what $10 of borrow does, and sGHO savings (4.25% APR) holds roughly a quarter of supply (~$148M) as sticky deposits. Owning the monetary asset lets Aave fund incentives and retention from margin instead of treasury.
 
-Horizon (Aug 2025, with VanEck, Circle, Ripple, WisdomTree, Securitize and others) pairs permissioned RWA collateral with permissionless stablecoin supply: $570M+ deposits, the largest RWA lending market. Read Horizon as a permissioned-wrapper GTM move: the point is unlocking institutional allocation channels, not adding asset types. V4 (approved March 2026) makes GHO the settlement asset of a hub-and-spoke architecture.
+Horizon (Aug 2025, with VanEck, Circle, Ripple, WisdomTree, Securitize and others) pairs permissioned RWA collateral with permissionless stablecoin supply: $570M+ deposits at end-2025 (see the December update for a lower TVL reading). Read Horizon as a permissioned-wrapper GTM move: the point is unlocking institutional allocation channels, not adding asset types. V4 (live on Ethereum since 30 March 2026) makes GHO the settlement asset of a hub-and-spoke architecture.
+
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **The KelpDAO exploit is the biggest omission in the July edition.** On 18 April 2026 an attacker minted about 116,500 unbacked rsETH (~$292M) through Kelp's LayerZero bridge and borrowed real assets against it on Aave ([The Block](https://theblock.co/post/398204/kelp-dao-shifts-blame-layerzero?amp=), [The Defiant](https://thedefiant.io/news/defi/aave-price-crash-kelpdao-exploit-whale-dump-rxi8o9)). Aave's own contracts were not reported as broken. The collateral it had listed was. Early bad-debt estimates ran from $177M to $236M.
+- **The debt is still being cleared.** On 26 December 2026 the DAO passed Proposal 565, committing up to 39,639 ETH (~$63M) from its treasury. Reported remaining shortfall: 52,964 WETH on Ethereum Core and about 29,835 WETH on Arbitrum. The spend would leave roughly $31M in the treasury ([Forklog](https://forklog.com/en/aave-dao-approves-up-to-63m-to-cover-debts-after-kelp-hack/), [Forex Crunch](https://www.forexcrunch.com/blog/2026/12/29/aave-dao-39639-eth-kelp-exploit-bad-debt/)). The Ethereum figure can be read from the pool itself: see `aave-weth-deficit` in [Appendix D](../appendix-d-onchain-proof.md).
+- **Three core contributors left in one spring.** BGD Labs announced its exit in February, the Aave Chan Initiative in March ([The Block](https://www.theblock.co/news/defi/2026-03-03-aave-chan-initiative-marc-zeller-leave-governance-tensions-391872)), and risk manager Chaos Labs in April ([Tiger Research](https://reports.tiger-research.com/p/is-chaos-labs-exit-the-privatization-eng)).
+- **"Aave Will Win" passed in April.** All revenue from Aave-branded products now goes to the DAO treasury ([CoinDesk](https://www.coindesk.com/tech/2026/04/13/aave-passes-landmark-vote-ending-months-long-fight-over-who-controls-protocol-revenue)). Buybacks were reported paused from 19 April. Whether they have resumed is unconfirmed.
+- **V4 went live on Ethereum on 30 March 2026** ([contract walkthrough](https://jeancvllr.medium.com/anatomy-of-the-aave-v4-contracts-364fa3189d04)). It holds $1.03B against V3's $12.7B ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
+- **Horizon looks smaller than its headlines.** Aave reported $570M+ in deposits at end-2025 ([Aave](https://aave.com/blog/aave-2025-recap)). DefiLlama counts $212M of TVL on 29 December 2026 ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). Deposits and TVL net out borrows differently, so do not read this as a straight decline.
 
 ## GTM lessons (inference)
 
@@ -58,3 +69,4 @@ Horizon (Aug 2025, with VanEck, Circle, Ripple, WisdomTree, Securitize and other
 - In financial products, safety is a brand. Invest in it structurally (Safety Module), not rhetorically.
 - Grow margin by owning the money leg (GHO) once you own the flow.
 - The largest growth channel in 2025–2026 DeFi is other people's front ends.
+- Listing collateral is a partnership, and you inherit the partner's weakest link. Aave's safety brand took its worst hit from someone else's bridge configuration.

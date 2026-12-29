@@ -1,7 +1,7 @@
 ---
 protocol: ether.fi
 category: Restaking / neobank
-tvl_snapshot: "$3.2B (July 2026 DeFiLlama)"
+tvl_snapshot: "$3.1B staking product (29 Dec 2026, DefiLlama; was $3.2B in July 2026)"
 gtm_archetype: Narrative surfing + points
 main_channels: Points economy -> consumer fintech
 incentive_style: Stacked/seasonal points
@@ -21,12 +21,22 @@ ether.fi rose by attaching itself to the hottest narrative of 2023–24, EigenLa
 
 ## Distribution channels & the neobank pivot
 
-Initially: the EigenLayer points economy and DeFi integrations. Then: **consumer fintech rails**. The Visa "Cash" card launched in September 2024 (spending against staked collateral: no selling, no tax event); April 2025 marked the expansion into a full neobank framing with U.S. rollout, bill pay and payroll, and membership tiers with cashback (verified: CoinDesk). On volume, be careful: a widely repeated $10M+/day figure looks overstated by roughly an order of magnitude; independent reporting clusters around $0.65–2M/day through Q1 2026.
+Initially: the EigenLayer points economy and DeFi integrations. Then: **consumer fintech rails**. The Visa "Cash" card launched in September 2024 (spending against staked collateral: no selling, no tax event); April 2025 marked the expansion into a full neobank framing with U.S. rollout, bill pay and payroll, and membership tiers with cashback (verified: CoinDesk). On volume, be careful: a widely repeated $10M+/day figure looks overstated by roughly an order of magnitude; independent reporting clusters around $0.65–2M/day through Q1 2026 (it has since grown, see the December update).
 
 The pivot targets the 30–50M-user CeFi/neobank market rather than a shrinking pool of restaking TVL. The aim: convert a farmed, mercenary user base into daily-active fintech customers while the position was still strong.
+
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **The card is now a real business.** PaymentScan shows $149M of card volume in November 2026, about $5M a day, up from about $54M in January ([PaymentScan](https://paymentscan.xyz/cards/etherfi)). The July correction held for early 2026 and no longer does. A $10M+ day has been recorded by one tracker ([Chainspect](https://chainspect.app/cards/ether-fi)), but it is not the average.
+- **Cash out-earns staking.** DefiLlama tracks $16.2M of revenue over the past year from Cash and $7.6M from Stake ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). This is the best evidence in the set that a second act worked.
+- **Cash moved to OP Mainnet.** The February 2026 announcement covered about 70,000 active cards, 300,000 accounts and $160M+ in TVL ([Yahoo Finance](https://finance.yahoo.com/news/ether-fi-moves-crypto-card-171000238.html)).
+- **Token holders have not shared in it.** Holder revenue reportedly fell from $2.95M in November 2025 to zero by May 2026 ([KuCoin](https://www.kucoin.com/news/flash/ether-fi-posts-3-8m-monthly-revenue-as-ethfi-holders-see-no-payouts)). Buybacks restarted in September, but purchased tokens fund user cashback ([BlockPinned](https://terminal.blockpinned.com/en/ethfi/)).
 
 ## GTM lessons (inference)
 
 - Attach early to a rising narrative and out-execute on incentives, but recognize you are renting the category's growth, not owning it.
 - Stacked points (yours plus the platform beneath you) outcompete single-layer rewards.
 - The endgame for yield protocols is owning a daily-use relationship. Spending products convert TVL into retention.
+- The pivot worked because it began while deposits were still high. Compare [EigenCloud](eigencloud.md), which rebranded after the fall.

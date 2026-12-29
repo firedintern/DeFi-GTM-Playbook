@@ -8,6 +8,8 @@ For terms like "looping" or "veTokenomics," see [Appendix B: GTM grammar](append
 
 ## Key sources
 
+This list covers the July 2026 edition by outlet name. The December 2026 updates link each claim to its source inline, and [Appendix E](appendix-e-claim-audit.md) records what was corrected and how it was checked.
+
 Rankings and market data: DeFiLlama (defillama.com), July 2026 leaderboard view. Figures are point-in-time and will drift; verify before external use. This document is research for strategy purposes, not investment advice.
 
 Reading the source list against the confidence classes (see [README](../README.md)): protocol blogs, governance forums, and named news outlets (The Block, CoinDesk, Fortune, Blockworks, HBS) anchor the verified facts; DeFiLlama and rwa.xyz anchor the time-sensitive metrics; explainer-grade sources (exchange academies, aggregator summaries) support background only, and no load-bearing claim rests on them alone. The thinnest evidentiary bases in this report, in order: JustLend (largely first-party documentation), Spark's revenue figures (single research house), and macro TVL/revenue concentration claims (secondary research).

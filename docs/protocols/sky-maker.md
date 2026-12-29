@@ -1,7 +1,7 @@
 ---
 protocol: Sky (MakerDAO)
 category: Stablecoin (CDP)
-tvl_snapshot: "$6.6B (July 2026 DeFiLlama)"
+tvl_snapshot: "$4.7B (29 Dec 2026, DefiLlama; was $6.6B in July 2026)"
 gtm_archetype: Monetary distribution
 main_channels: Collateral status; Stars; savings rates
 incentive_style: Revenue-funded yield (DSR)
@@ -25,10 +25,21 @@ Historically: every DeFi venue that accepted DAI. In the Sky era: the Sky.money 
 
 ## Current phase & honest assessment
 
-Results are mixed (time-sensitive). The transition was slow at first: combined DAI+USDS supply was roughly flat through mid-2025 and DAI demand briefly resurged, showing how slowly preference migrates even when tokens do. Momentum then shifted: USDS grew strongly (~86% YTD by the 2026 reporting) while DAI declined as the migration completed in April 2026, the largest stablecoin conversion in crypto history. On revenue, be precise about the metric: trailing-12-month total protocol revenue is ~$240M, but the share paid out to token holders is ~$85M, roughly 2.8x lower. Sky remains top-5 ($6.6B TVL), but Endgame's complexity is widely cited as a drag on adoption (Blockworks).
+Results are mixed (time-sensitive). The transition was slow at first: combined DAI+USDS supply was roughly flat through mid-2025 and DAI demand briefly resurged, showing how slowly preference migrates even when tokens do. Momentum then shifted: USDS grew strongly (~86% YTD by the 2026 reporting) while DAI declined as exchanges converted balances: [Binance in April 2026](https://www.chaincatcher.com/en/article/2257589), [Coinbase on 4 to 6 May](https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/token-migrations). DAI itself still exists and does not expire. On revenue, be precise about the metric: trailing-12-month total protocol revenue is ~$240M, but the share paid out to token holders is ~$85M, roughly 2.8x lower. Sky remains top-5 ($6.6B TVL), but Endgame's complexity is widely cited as a drag on adoption (Blockworks).
+
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **USDS lost over 30% of its supply around 19 November 2026.** Inca Digital linked about $518M of swaps through Sky's Peg Stability Module to flagged wallets, and roughly $1.5B to $2B was redeemed ([Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/sky-usds-supply-drops-2-111506819.html), [Crypto Briefing](https://cryptobriefing.com/sky-usds-stablecoin-shrinks-reserves-exit/)). Sky disputes the framing and puts the flagged share at about 0.03% of all-time PSM volume ([BigGo Finance](https://finance.biggo.com/news/3a21f7b0-e86a-416a-aba1-6e6fff25ecde)). The peg held.
+- **Combined DAI and USDS fell to $7.71B, 43% below the April peak** ([Crypto Briefing](https://cryptobriefing.com/sky-dai-usds-supply-falls-43-percent/)). Current supplies are in [Appendix D](../appendix-d-onchain-proof.md).
+- **The quarter before was strong.** Q3 net revenue was $37.19M, the sixth positive quarter in a row, with reported USDS supply of $9.70B ([Sky Q3 report](https://insights.skyeco.com/insights/sky-ecosystem-q3-2026-quarterly-report)). News coverage of the November drop starts from a much lower USDS base (about $5B), so the two are not measuring the same thing.
+- **Holders now get a direct share.** Stage 2 of the buyback framework was approved on 13 August, and the first burn removed 2.86M SKY on 13 September (same report).
+- **No results found for Keel's Tokenization Regatta.** Everything located describes the December 2025 launch. Treat the $500M as announced, not deployed.
 
 ## GTM lessons (inference)
 
 - Being the default asset is one of the strongest moats in DeFi, and a rebrand puts it at risk. Adoption lives in habit, collateral conventions and mental models, and those migrate slowly and expensively, not by contract.
 - Stablecoin GTM is monetary distribution: compete by shaping circulation, not brand perception.
 - Governance complexity is a GTM tax. Every layer users must understand narrows the funnel.
+- A stablecoin's distribution can reverse in a day. Redeemability kept the peg, and it also let a third of supply walk out.
