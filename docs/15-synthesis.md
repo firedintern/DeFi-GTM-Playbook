@@ -10,9 +10,9 @@ Three eras are visible across these fifteen stories.
 
 ## What changed by December 2026
 
-DeFi TVL fell to about [$56.4B on 6 December 2026](https://cryptobriefing.com/defi-tvl-falls-lowest-since-2024/), its lowest since early 2024, from roughly $167-172B in October 2025. Much of that is falling token prices, not withdrawals. It is still the first real stress test of the patterns below (inference from the updated case studies).
+DeFi TVL fell to [$55.8B on 6 December 2026](https://api.llama.fi/v2/historicalChainTvl), its lowest since February 2024, from $166.8B in October 2025. Much of that is falling token prices, not withdrawals. It is still the first real stress test of the patterns below (inference from the updated case studies).
 
-- **Held up: embedded distribution.** [Morpho](protocols/morpho.md)'s TVL grew 25% between July and December and hit a record in November, and Coinbase adopted its new product within two months. [ether.fi](protocols/etherfi.md)'s card now out-earns its staking product.
+- **Held up: embedded distribution.** [Morpho](protocols/morpho.md)'s TVL grew 25% between July and December and hit a record in November, and Coinbase adopted its new product within two months. [ether.fi](protocols/etherfi.md)'s card volume nearly tripled between January and November, though its profit after cashback is unproven.
 - **Held up: revenue sharing by rule.** [Uniswap](protocols/uniswap.md), [Sky](protocols/sky-maker.md), [Maple](protocols/maple-finance.md) and [Pendle](protocols/pendle.md) all run rules-based burns or buybacks. The rules are procyclical, so they shrink in bad months.
 - **Broke: composability as a free lunch.** The April Kelp exploit turned an integration into bad debt at [Aave](protocols/aave.md), and almost half of Aave's TVL left within a week. Every listed collateral is also a risk channel.
 - **Broke: category creation without demand.** [EigenCloud](protocols/eigencloud.md) is winding down the platform it pivoted to, with almost no fee revenue to show for it.

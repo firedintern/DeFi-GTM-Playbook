@@ -11,7 +11,7 @@ incentive_style: Points-before-token; deposit caps
 
 ## Founding wedge
 
-EigenLayer invented "restaking": staked ETH re-pledged to secure additional services (AVSs), letting new networks rent Ethereum's security. The GTM began as an academic artifact. Sreeram Kannan's whitepaper and university credibility created a narrative category before a single deposit. a16z's $100M came later, in [February 2024](https://www.coindesk.com/business/2024/02/22/eigen-labs-developer-behind-restaking-protocol-eigenlayer-raises-100m-from-a16z-crypto), about eight months after deposits first opened.
+EigenLayer invented "restaking": staked ETH re-pledged to secure additional services (AVSs), letting new networks rent Ethereum's security. The GTM began as an academic artifact. Sreeram Kannan's whitepaper and university credibility created a narrative category before a single deposit. a16z's $100M came later, in [February 2024](https://www.theblock.co/news/deals/2024-02-22-andreessen-horowitz-invests-100-million-in-restaking-project-eigenlayer-bloomberg-278575), about eight months after deposits first opened.
 
 ## GTM & growth levers
 
@@ -32,7 +32,7 @@ With the yield narrative fading (TVL $4.8B at the July 2026 snapshot, down rough
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
 - **The cloud pivot is being unwound.** On 17 December 2026 Eigen Labs proposed focusing on AI, winding EigenDA down by Q1 2027, and leaving EigenLayer in security-and-maintenance mode ([The Block](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)). EigenVerify and EigenAI are reported as already closed ([crypto.news](https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/)). EigenDA and EigenVerify were two of the three products named in "Current phase" above.
-- **Emissions may end too.** ELIP-21 would cut EIGEN issuance from about 122.9M a year to zero and burn nearly 60M tokens. It still needed Protocol Council approval ([CoinMarketCap Academy](https://coinmarketcap.com/academy/article/eigenlayer-end-eigen-inflation-ai-pivot)).
+- **Emissions may end too.** ELIP-21 would cut EIGEN issuance from about 122.9M a year to zero and burn nearly 60M tokens. Eigen Labs is targeting 1 February ([The Block](https://www.theblock.co/news/markets/2026-12-17-eigen-labs-proposes-ending-token-inflation-scaling-back-crypto-operations-focus-on-ai-455974)). It still needed Protocol Council approval ([crypto.news](https://crypto.news/eigenlayer-end-eigen-issuance-ai-pivot/)).
 - **Demand never caught up with supply.** DefiLlama records about $0.1M in fees over 30 days on $3.2B restaked ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
 - **The dollar chart hid the decline.** TVL peaked at $20.1B in June 2024, then set a higher record of $22.1B in August 2025, after the rebrand. That second peak was ETH's price. In ETH terms, restaked assets topped out at 5.4M in June 2024 and are now 2.3M, a 58% drop. In dollars it is down 85% ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv); ETH amounts from DefiLlama's [EigenCloud data](https://api.llama.fi/protocol/eigencloud)).
 

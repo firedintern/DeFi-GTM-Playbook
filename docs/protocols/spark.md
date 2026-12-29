@@ -28,8 +28,8 @@ Primarily intra-ecosystem: Sky's user base and reserves, plus the venues SLL all
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
 - **TVL is $3.9B**, down 16% since 10 July on the same method ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)). Adding up its products gives $5.8B ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)), because they lend to each other.
-- **It gained when Aave was hit.** Coverage tied a jump in Spark deposits to more than $1B leaving Aave after the Kelp exploit ([CCN](https://www.ccn.com/analysis/crypto/spk-hits-6-month-high-as-spark-absorbs-over-1b-in-aave-capital/)).
-- **Savings figures conflict.** One report gave $6.4B in Savings TVL at end-May ([Crypto Briefing](https://cryptobriefing.com/spark-may-savings-sparklend-tvl/)). DefiLlama's Spark Savings line never went above $3.0B and now reads $1.6B. The report may include sUSDS held elsewhere.
+- **It gained when Aave was hit.** SparkLend's TVL rose by $1.3B after the Kelp exploit as it absorbed some of the money leaving Aave ([Cointelegraph](https://cointelegraph.com/news/aave-deposits-drop-15b-kelp-dao-exploit)).
+- **Savings figures conflict.** One report gave $6.4B in Savings TVL at end-May ([Crypto Briefing](https://cryptobriefing.com/spark-may-savings-sparklend-tvl/), read only as a search extract). DefiLlama's Spark Savings line never went above $3.0B and now reads $1.6B. The report may include sUSDS held elsewhere.
 - **Gross supply and TVL are far apart.** Spark's Q3 report cites $8.51B supplied to SparkLend at quarter-end and credits part of the rise to ETH's price ([Spark Q3 report](https://paragraph.com/@spark-11/spark-q3-2026-financial-report)). DefiLlama nets out borrows and showed about $3B in December.
 
 ## GTM lessons (inference)

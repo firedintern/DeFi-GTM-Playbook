@@ -20,7 +20,7 @@ All three are static, self-contained pages (no tracking, no external calls beyon
 - **[On-chain proof](docs/appendix-d-onchain-proof.md)**: claims you can re-check against Ethereum with one command.
 - **[Raw data](data/snapshots/)**: the dataset behind the TVL table.
 
-**Want to help?** Some new sources have been opened and checked, but many were only read through search extracts. Pick a link, read it, and [confirm or correct the claim](CONTRIBUTING.md#verify-a-claim).
+**Want to help?** Most of the sources added in December have been opened and checked, but older claims often have no source yet. Pick one, find a source, and [confirm or correct the claim](CONTRIBUTING.md#verify-a-claim).
 
 ## Contents
 

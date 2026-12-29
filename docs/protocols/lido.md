@@ -46,11 +46,11 @@ The Anchorage pathway shows the product didn't change; the access path did. The 
 
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
-- **Share of staked ETH keeps falling.** Lido's H1 report shows 21.18% on 30 June 2026, down from 23.93% in January ([Lido](https://lido.fi/ldo-hub/reports/h1-2026)). A tracker read 21.7% (9.61M of 44.26M ETH) on 26 December ([ETHBEAT](https://ethbeat.org/defi/liquid-staking)). The ~32% above is a historical peak. Lido's pooled ETH is checked in [Appendix D](../appendix-d-onchain-proof.md).
+- **Share of staked ETH keeps falling.** Lido's H1 report shows 21.18% on 30 June 2026, down from 23.93% in January ([Lido](https://lido.fi/ldo-hub/reports/h1-2026)). A tracker read 21.7% (9.61M of 44.26M ETH) on 24 December ([ETHBEAT](https://ethbeat.org/defi/liquid-staking)). The ~32% above is a historical peak. Lido's pooled ETH is checked in [Appendix D](../appendix-d-onchain-proof.md).
 - **stVaults are early, not yet a second engine.** They held 11.5k ETH on 31 July 2026 ([Lido, August update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-august-2026/)) against a 2026 target of 1.05M ETH. In May, Lido said its 2026 targets were no longer achievable ([Lido, May update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-may-2026/)).
 - **Kelp exposure was absorbed.** Lido says EarnETH depositors took no losses, and the DAO gave 2,500 stETH (~$5.7M) to the industry recovery effort ([Lido, May update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-may-2026/)).
 - **Buybacks started.** The LDO accumulation program used 2,320 stETH to buy back 14.8M LDO, and the automated version (NEST) was enacted in August ([Lido, August update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-august-2026/)).
-- **The 2027 plan moves beyond staking.** Proposals from 17 December target 17% of net revenue from non-staking products, up from about 3% in 2026 ([Cryptonomist](https://en.cryptonomist.ch/2026/12/17/lido-dao-2027-proposals/)). The vote result was not found.
+- **The 2027 plan moves beyond staking.** Proposals from 17 December target 17% of net revenue from non-staking products, up from about 3% in 2026 ([Cryptonomist](https://en.cryptonomist.ch/2026/12/17/lido-dao-2027-proposals/)). Voting ran to 21 December. The result was not found.
 
 ## GTM lessons (inference)
 

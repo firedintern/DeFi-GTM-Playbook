@@ -489,7 +489,7 @@ const FLAGS = [
     title: "Plan the pivot now",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[7] === 2,
-    text: "Category creators must plan the platform pivot before incentive decay. Then check that the new product earns: ether.fi's card now out-earns its staking, while EigenCloud's platform found little paying demand and is being wound down.",
+    text: "Category creators must plan the platform pivot before incentive decay. Then check that the new product earns: ether.fi's card found daily users, though its profit is unproven, while EigenCloud's platform found little paying demand and is being wound down.",
   },
   {
     title: "Underwriting is your GTM",
