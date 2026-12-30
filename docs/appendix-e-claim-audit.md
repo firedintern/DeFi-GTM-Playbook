@@ -6,7 +6,7 @@ What was wrong, missing or out of date in the July 2026 edition (v13), and what 
 
 **The first pass could not open most web sources.** Those claims rested on search-engine extracts. Two later passes on 29 December opened every source linked from a December update that would load, and [found 13 errors or unsupported claims](#errors-found-by-opening-the-sources). Where a page refused automated visits, the link was swapped for one that opened, or the claim was narrowed.
 
-**Among links in the December updates, two are still read only through search extracts**, because the sites refuse automated visits: BeInCrypto on Pendle's Q4 fees and buybacks, and Crypto Briefing on Spark's Savings TVL. If you can open either one, please [check it](../CONTRIBUTING.md#verify-a-claim). Links added to the older text have [their own list](#older-claims-checked-in-the-final-review).
+**A maintainer opened the last two links in the December updates by hand on 30 December**, because the sites refuse automated visits. They confirmed that Pendle's Q4 fees fell about 17% (BeInCrypto) and that Spark reported $6.4B in Savings TVL at end-May (Crypto Briefing). Pendle's buybacks at about 7x emissions still rests on search extracts, which agree with each other. Links added to the older text have [their own list](#older-claims-checked-in-the-final-review).
 
 | Label | Meaning |
 |---|---|
