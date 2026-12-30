@@ -401,7 +401,7 @@ const QUESTIONS = [
       { label: "We do: our own app or front end is the primary touchpoint", scores: { UNI: 2, ETHERFI: 1, ETHENA: 1, HYPER: 2 } },
       { label: "Partners do: exchanges, wallets, custodians, fintechs embed us", scores: { AAVE: 5, MORPHO: 2, ETHENA: 2 } },
       { label: "A parent ecosystem does: DAO, chain, or foundation channels users to us", scores: { SPARK: 5, JUSTLEND: 3 } },
-      { label: "Integrators/builders do: other protocols build on top of us", scores: { MORPHO: 5, EIGEN: 2, UNI: 1, CURVE: 3, PENDLE: 2 } },
+      { label: "Integrators/builders do: other protocols build on top of us", scores: { MORPHO: 5, EIGEN: 2, UNI: 1, CURVE: 3, PENDLE: 2, SKY: 2 } },
       { label: "Institutional sales/distribution partners do: brokers, allocators, custodians", scores: { ONDO: 4, MAPLE: 3 } },
     ],
   },
@@ -411,7 +411,7 @@ const QUESTIONS = [
     subtitle: "The durable-loop test: the difference between renting TVL and owning it.",
     recommenderTitle: "Once you're live, what's your actual plan to pull users in without incentives? Not what would be nice, what will you build?",
     options: [
-      { label: "Deep liquidity, integrations, and composability", scores: { LIDO: 5, MORPHO: 1, CURVE: 3, HYPER: 3 } },
+      { label: "Deep liquidity, integrations, and composability", scores: { LIDO: 5, MORPHO: 1, CURVE: 3, HYPER: 3, SKY: 3 } },
       { label: "Better rates or balance-sheet efficiency that we can actually honor", scores: { AAVE: 2, MORPHO: 2, SPARK: 1 } },
       { label: "Captive distribution from a sponsor or parent ecosystem", scores: { SPARK: 4, JUSTLEND: 3 } },
       { label: "A regulatory wrapper or institutional access path competitors don't have", scores: { ONDO: 4, MAPLE: 2 } },

@@ -21,7 +21,7 @@ Founded in 2021 by Nathan Allman, formerly of Goldman Sachs ([The Block](https:/
 
 ## Distribution channels
 
-Custodians (Fireblocks, Zodia), exchanges, and multichain deployment (tokens found on 14 chains, [Bitquery](https://bitquery.io/investigations/ondo-finance-tokens-onchain)) place Ondo assets inside existing institutional workflows. Compliance-first GTM eventually needs conventional enterprise sales capacity (inference).
+Custodians ([BitGo](https://ondo.finance/blog/bitgo-extends-custody-support-for-ousg-usdy), [Komainu](https://ondo.finance/blog/komainu-now-supports-ousg-and-usdy), and [Zodia](https://ondo.finance/blog/zodia-custody-now-supports-usdy-with-ousg-support-coming-soon-enabling-institutions-to-access-secure-yield-bearing-digital-assets) for USDY), exchanges, and multichain deployment (tokens found on 14 chains, [Bitquery](https://bitquery.io/investigations/ondo-finance-tokens-onchain)) place Ondo assets inside existing institutional workflows. Compliance-first GTM eventually needs conventional enterprise sales capacity (inference).
 
 ## Update: December 2026
 

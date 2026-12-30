@@ -91,7 +91,7 @@ The July text had almost no links. On 29 December each data claim in it was test
 
 **Removed, because no source was found:** ETHLend's ~$3M volume, Bitget's 80M users, GHO's $10-to-$1 economics and sGHO figures (Aave); a ~60% share of the exchange market (Ethena); "100+ AVSs" (EigenCloud); a 30-50M user target market and the $0.65-2M a day range (ether.fi); "30+ curators" providing Midnight's launch liquidity and a CEO quote (Morpho); a thin salesforce (Ondo); $2.5B earmarked and a 60% rise in Solana RWAs (Sky); Boros driving most onchain yield trading (Pendle); API speed and chain counts (Uniswap).
 
-**Kept without a source, and marked in the text:** Aave's and Morpho's lists of wallet and fintech partners. Ondo's custodian names (Fireblocks, Zodia) also have none.
+**Partner lists, sourced on 30 December:** Aave's wallets and fintechs, Morpho's partners and Ondo's custodians now link to announcements, mostly the protocols' own. Every linked page was opened except Bitget Wallet's (Yahoo Finance, **Search**). Fireblocks was removed from Ondo's custodians: its [Ondo page](https://www.fireblocks.com/?p=31446) covers wallet tools, not custody. Gemini, Kraken and World appear on Morpho's customer list with no detail. Morpho's post is unclear on whether Ledger Enterprise is live.
 
 **Links that still need someone to open them**
 
