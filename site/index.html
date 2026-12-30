@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DeFi GTM Archetype Finder: DeFi GTM Playbook</title>
-<meta name="description" content="A ten-question diagnostic that maps your protocol to the closest go-to-market archetype from fourteen case studies of DeFi's largest winners, the trap that comes with it, and what to do next.">
+<meta name="description" content="A ten-question diagnostic that maps your protocol to the closest go-to-market archetype from fifteen case studies of DeFi's largest winners, the trap that comes with it, and what to do next.">
 <meta property="og:title" content="DeFi GTM Archetype Finder">
-<meta property="og:description" content="Map your protocol to the closest GTM archetype from fourteen DeFi case studies. Transparent scoring, the trap that comes with each pattern, and your next moves.">
+<meta property="og:description" content="Map your protocol to the closest GTM archetype from fifteen DeFi case studies. Transparent scoring, the trap that comes with each pattern, and your next moves.">
 <meta property="og:type" content="website">
 <style>
   @font-face {
@@ -302,7 +302,7 @@
   <header class="masthead">
     <div class="kicker">DeFi GTM Playbook</div>
     <h1>The Archetype Finder</h1>
-    <div class="dateline" id="dateline">July 2026 edition · 14 protocol case studies · <a id="repoLink" href="#" target="_blank" rel="noopener">source</a></div>
+    <div class="dateline" id="dateline">December 2026 edition · 15 protocol case studies · <a id="repoLink" href="#" target="_blank" rel="noopener">source</a></div>
     <div class="dateline print-only" id="printDateline"></div>
     <p class="lede" id="lede">A ten-question diagnostic. If you are already building, it names the
     go-to-market pattern you are already in, its characteristic failure mode, and your next moves.
@@ -375,7 +375,7 @@
   function optionLabel(o, mode) {
     return mode === "recommender" && o.recommenderLabel ? o.recommenderLabel : o.label;
   }
-  const MARKERS = "ABCDEFGHIJ";
+  const MARKERS = "ABCDEFGHIJKL";
 
   function render() {
     const i = answers.length;
@@ -533,7 +533,7 @@
         _llamaCache = await res.json();
       }
       const all = _llamaCache;
-      const exemplar = all.find((p) => p.name === a.llamaName);
+      const exemplar = all.find((p) => p.name === a.llamaName && p.tvl > 0);
       const catProtos = all.filter((p) => p.category === a.llamaCategory && typeof p.tvl === "number" && p.tvl > 0);
       const catTvls = catProtos.map((p) => p.tvl);
       const med = median(catTvls);
@@ -553,6 +553,8 @@
           ? "the exemplar is a category leader, which is the pattern you'd be measured against."
           : "a reminder that the exemplar's playbook worked even from outside the top of its category."} `;
       }
+      if (!exemplar) read = `DeFiLlama's feed has no TVL for ${esc(a.exemplar)} right now. `;
+      if (a.benchNote) read += `${esc(a.benchNote)} `;
       read += `Category economics concentrate: the ${esc(a.llamaCategory)} category holds ${fmtUsd(total)} across ${catProtos.length} tracked protocols.`;
 
       slot.innerHTML = `
@@ -572,7 +574,7 @@
         <p class="bench-note">Live from <a href="https://defillama.com" target="_blank" rel="noopener">DeFiLlama</a>, ${today}. Figures drift constantly, treat as point-in-time.</p>`;
     } catch (e) {
       slot.innerHTML = `
-        <p class="bench-read" style="color:var(--muted)">Live data unavailable right now${e && e.name === "AbortError" ? " (request timed out)" : ""}. The published July 2026 snapshot still applies: see the
+        <p class="bench-read" style="color:var(--muted)">Live data unavailable right now${e && e.name === "AbortError" ? " (request timed out)" : ""}. The published December 2026 snapshot still applies: see the
         <a class="links" href="${LINKS.repo}/blob/main/docs/01-market-snapshot.md" target="_blank" rel="noopener">market snapshot</a> for TVL by protocol.</p>`;
     }
   }
@@ -633,7 +635,8 @@
 
     app.innerHTML = html;
     window.scrollTo(0, 0);
-    location.hash = answers.join("");
+    // One base-36 character per answer, so option 11 and up still fit. Old all-digit links keep working.
+    location.hash = answers.map((v) => v.toString(36)).join("");
     // Live benchmark: fires after the core result is on screen, so a slow or
     // failed DeFiLlama call never blocks the diagnostic (only a primary match
     // has a benchSlot; low-confidence results don't).
@@ -672,8 +675,8 @@
 
   // Restore from shared link
   const hash = location.hash.slice(1);
-  if (hash && /^\d+$/.test(hash) && hash.length === QUESTIONS.length) {
-    const restored = hash.split("").map(Number);
+  if (hash && /^[0-9a-z]+$/.test(hash) && hash.length === QUESTIONS.length) {
+    const restored = hash.split("").map((c) => parseInt(c, 36));
     if (restored.every((v, i) => v < QUESTIONS[i].options.length)) answers = restored;
   }
   render();

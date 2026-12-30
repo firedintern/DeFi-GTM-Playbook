@@ -1,7 +1,7 @@
 ---
 protocol: Lido
 category: Liquid staking
-tvl_snapshot: "$16.0B (July 2026 DeFiLlama)"
+tvl_snapshot: "$14.8B (29 Dec 2026 DefiLlama; $16.0B on 10 July 2026, same method)"
 gtm_archetype: Liquidity-first
 main_channels: DeFi integrations; custody workflows
 incentive_style: Bridge subsidies (Curve LDO)
@@ -11,14 +11,14 @@ incentive_style: Bridge subsidies (Curve LDO)
 
 ## Founding wedge
 
-Lido launched in December 2020, days after Ethereum's Beacon Chain went live. Staking then required 32 ETH, validator operations, and locked capital indefinitely (withdrawals only arrived in 2023). Lido removed all three constraints at once: pooled staking of any amount, professional node operators, and a liquid receipt token, stETH, accruing rewards daily. The deeper point: Lido did not sell staking access. It sold **a liquid wrapper other protocols could treat as productive collateral**, which turned every downstream integration into an acquisition channel.
+Lido launched on 20 December 2020 ([Lido](https://blog.lido.fi/lido-development-update-one-month-of-lido/)), weeks after Ethereum's Beacon Chain went live. Staking then required 32 ETH, validator operations, and locked capital indefinitely (withdrawals only arrived in 2023). Lido removed all three constraints at once: pooled staking of any amount, professional node operators, and a liquid receipt token, stETH, accruing rewards daily. The deeper point: Lido did not sell staking access. It sold **a liquid wrapper other protocols could treat as productive collateral**, which turned every downstream integration into an acquisition channel.
 
 ## GTM & growth levers
 
-- **Subsidize the bridge, not the product.** Lido funded deep stETH/ETH liquidity on Curve with LDO incentives from early 2021 (an initial program on the order of 1M LDO, reported). The DAO's Liquidity Observation Lab formalized and continued this incentive management from around 2023; the two are distinct eras of the same strategy. Deep liquidity made stETH credibly redeemable years before withdrawals existed.
+- **Subsidize the bridge, not the product.** Lido funded deep stETH/ETH liquidity on Curve with LDO incentives from January 2021. The first round paid 5M LDO, 0.5% of supply, over a month ([Lido forum](https://research.lido.fi/t/incentivizing-curve-steth-liquidity-with-ldo-tech-details/139/7), [Yahoo Finance](https://finance.yahoo.com/news/lido-protocol-does-eth-2-232651262.html)). The DAO's Liquidity Observation Lab formalized and continued this incentive management from around 2023; the two are distinct eras of the same strategy. Deep liquidity made stETH credibly redeemable years before withdrawals existed.
 - **Integration-first BD.** stETH was pushed as collateral into Aave, Maker, and Terra's Anchor. Every integration turned another protocol's users into a Lido channel and hardened stETH as DeFi's default yield-bearing asset.
-- **Referral program (July 2021)** paying LDO for referred stake (reported: ~15 LDO per referred staker), plus network effects: deepest liquidity attracted the most integrations, which attracted the most stake. The flywheel took Lido to ~32% of staked ETH at peak.
-- **Credibility capital.** LDO launched January 2021 with only a small airdrop to early stakers (reported: ~0.4% of supply) plus liquidity mining (including SushiSwap Onsen for LDO-ETH). No large retroactive airdrop. Paradigm-led VC backing (2021), joined by Dragonfly, Coinbase Ventures and others, supplied credibility during the trust-scarce early phase.
+- **Referral program (July 2021)** paying LDO for referred stake. The proposal set 15 LDO per ETH staked, not per staker, from a 15M LDO pool ([Lido forum](https://research.lido.fi/t/lido-referral-program/715)). It worked alongside network effects: deepest liquidity attracted the most integrations, which attracted the most stake. The flywheel took Lido to about 32% of staked ETH in October 2023 ([GSR](https://www.gsr.io/wp-content/uploads/2023/11/Lido-DAOs-Staking-Dominance-2.pdf)).
+- **Credibility capital.** LDO launched January 2021 with only a small airdrop to early stakers, 0.4% of supply ([Lido](https://blog.lido.fi/introducing-ldo/)), plus liquidity mining. No large retroactive airdrop. Paradigm-led VC backing (2021), joined by Dragonfly, Coinbase Ventures and others, supplied credibility during the trust-scarce early phase.
 - **Decentralization as a growth asset.** The Community Staking Module and Distributed Validator Technology (Obol, SSV) were funded proactively to defuse the "Lido too big" critique before it capped institutional adoption.
 
 ```
@@ -38,12 +38,23 @@ Lido growth loop: liquidity as the product
 
 ## Distribution channels
 
-Two tracks. **Track 1, DeFi-native composability**: money markets, DEX pools, yield aggregators and structured products holding stETH/wstETH as inventory. **Track 2, regulated custody workflows**: Lido V3 "stVaults" (mainnet early 2026) for institutions, ETFs and custodians (day-one users included Linea and Nansen; WisdomTree launched an ETP; VanEck/Northstake are building regulated ETF infrastructure after the SEC's 2025 staff statement that liquid staking tokens are not securities, staff guidance rather than a formal Commission ruling), and the July 2026 Anchorage Digital integration letting institutions mint and redeem wstETH without leaving regulated custody (verified: Lido blog, The Block).
+Two tracks. **Track 1, DeFi-native composability**: money markets, DEX pools, yield aggregators and structured products holding stETH/wstETH as inventory. **Track 2, regulated custody workflows**: Lido V3 "stVaults" (mainnet 30 January 2026) for institutions, ETFs and custodians. Day-one users included Linea and Nansen ([The Block](https://www.theblock.co/news/defi/2026-01-30-lido-stvaults-mainnet-387769)). WisdomTree launched an ETP that holds only stETH ([Lido](https://lido.fi/ldo-hub/reports/h1-2026)). In August 2025 [SEC staff said](https://www.sec.gov/newsroom/press-releases/2025-104-securities-exchange-commission-division-corporation-finance-issues-staff-statement-certain-liquid) that certain liquid staking activities are not securities offerings, which is staff guidance and not a Commission ruling. In July 2026 Anchorage Digital let institutions mint and burn wstETH from regulated custody ([The Block](https://www.theblock.co/news/ecosystems/2026-07-02-anchorage-digital-adds-lido-support-giving-institutions-access-to-wsteth-406587)).
 
 The Anchorage pathway shows the product didn't change; the access path did. The channel is the custody workflow itself, which makes Lido the leading example of the "institutionalization = distribution upgrade" pattern (see [synthesis](../15-synthesis.md)). The regulatory clarity was itself a GTM enabler: the SEC's LST guidance did more than remove a constraint. It created the ETP/ETF/stVaults channel Lido then productized.
+
+## Update: December 2026
+
+Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+
+- **Share of staked ETH keeps falling.** Lido's H1 report shows 21.18% on 30 June 2026, down from 23.93% in January ([Lido](https://lido.fi/ldo-hub/reports/h1-2026)). A tracker read 21.7% (9.61M of 44.26M ETH) on 24 December ([ETHBEAT](https://ethbeat.org/defi/liquid-staking)). The ~32% above is a historical peak. Lido's pooled ETH is checked in [Appendix D](../appendix-d-onchain-proof.md).
+- **stVaults are early, not yet a second engine.** They held 11.5k ETH on 31 July 2026 ([Lido, August update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-august-2026/)) against a 2026 target of 1.05M ETH. In May, Lido said its 2026 targets were no longer achievable ([Lido, May update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-may-2026/)).
+- **Kelp exposure was absorbed.** Lido says EarnETH depositors took no losses, and the DAO gave 2,500 stETH (~$5.7M) to the industry recovery effort ([Lido, May update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-may-2026/)).
+- **Buybacks started.** The LDO accumulation program used 2,320 stETH to buy back 14.8M LDO, and the automated version (NEST) was enacted in August ([Lido, August update](https://blog.lido.fi/lido-poolside-recap-tokenholder-update-august-2026/)).
+- **The 2027 plan moves beyond staking.** Proposals from 17 December target 17% of net revenue from non-staking products, up from about 3% in 2026 ([Cryptonomist](https://en.cryptonomist.ch/2026/12/17/lido-dao-2027-proposals/)). Voting ran to 21 December. The result was not found.
 
 ## GTM lessons (inference)
 
 - Liquidity begets liquidity. Spend incentives where doubt lives (exit liquidity), not where the pitch is already strong.
 - Make your receipt token the ecosystem standard. Integrations are distribution.
 - When the retail S-curve flattens, productize trust (governance safeguards, custody adjacency, decentralization work) to open the institutional S-curve.
+- Being the default does not hold share by itself. Lido kept its integrations and still lost about a third of its peak share of staked ETH.

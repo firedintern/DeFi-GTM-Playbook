@@ -1,0 +1,157 @@
+# Appendix E: Claim Audit, December 2026
+
+What was wrong, missing or out of date in the July 2026 edition (v13), and what replaced it. The evidence links sit next to each claim in the linked case studies.
+
+## How this pass was done, and its limits
+
+**The first pass could not open most web sources.** Those claims rested on search-engine extracts. Two later passes on 29 December opened every source linked from a December update that would load, and [found 13 errors or unsupported claims](#errors-found-by-opening-the-sources). Where a page refused automated visits, the link was swapped for one that opened, or the claim was narrowed.
+
+**Among links in the December updates, two are still read only through search extracts**, because the sites refuse automated visits: BeInCrypto on Pendle's Q4 fees and buybacks, and Crypto Briefing on Spark's Savings TVL. If you can open either one, please [check it](../CONTRIBUTING.md#verify-a-claim). Links added to the older text have [their own list](#older-claims-checked-in-the-final-review).
+
+| Label | Meaning |
+|---|---|
+| **On-chain** | Read from a contract at a stated block. See [Appendix D](appendix-d-onchain-proof.md) |
+| **Data** | Taken from a saved dataset in [data/](../data/) |
+| **Opened** | Someone read the linked page and it supports the claim |
+| **Search** | Only a search extract of the page was read |
+| **Unchecked** | Carried over from an earlier edition |
+
+A claim with no link beside it and no row here is **Unchecked**. The [final review](#older-claims-checked-in-the-final-review) linked or removed the older data claims it could, but most of its links have only been read as search extracts.
+
+## Corrections
+
+| Where | July 2026 claim | Problem | Now | Evidence |
+|---|---|---|---|---|
+| Aave | No mention of the April 2026 KelpDAO exploit or Aave's bad debt | Missing | Added, with the December treasury vote | Opened |
+| Aave, Morpho, Maple | July TVL of $23.3B, $10.8B and $4.1B | Wrong basis | Aave's figure included borrowed funds; the others appear to. Restated as $12.8B, $7.0B and $2.0B on 10 July | Data |
+| Market | DeFi TVL was $130-180B in July 2026 | Wrong | $71.5B in mid-July on DefiLlama's daily series | Data |
+| Aave | V4 was "approved March 2026" | Outdated | Live on Ethereum since 30 March 2026 | Opened |
+| Aave | Merit is the current incentive program | Outdated | Reported retired September 2026, on one developer's note | Search, weak |
+| EigenCloud | a16z's $100M backed the narrative "before a single deposit" | Wrong | The raise was February 2024. Deposits opened in June 2023 | Opened (raise), Search (deposits) |
+| EigenCloud | The cloud platform is the successful second act | Outdated | EigenDA is being wound down; EigenVerify is closed | Opened |
+| Ethena | Converge is an L1 hedging Ethena's cyclicality | Wrong | It never launched | Opened |
+| Maple | About 25% of revenue goes to buybacks | Outdated | 10%, 20% or 30% by revenue tier since July 2026 | Opened |
+| Morpho | Coinbase's use of Midnight is unconfirmed | Outdated | Live since 22 September 2026 | Opened |
+| Ondo | No mention of the founder's death or control dispute | Missing | Added, with the December ruling | Opened |
+| Ondo | OUSG holds $1.1B+ | Outdated | $316M on 1 December 2026 | Opened |
+| Pendle | A 30-day uptick may signal recovery | Outdated | TVL fell another 54% from 10 July | Data |
+| Sky | The migration "completed in April 2026" and was the largest in crypto history | Unsupported | Exchanges converted from April to May. The superlative traces to one blog | Opened (dates), Search (superlative) |
+| Curve | crvUSD supply cannot be verified (~$120M to $2B+) | Resolved | 2.02B minted, about 188M circulating on DefiLlama. Sources mixed the two | On-chain, Data |
+| Uniswap | UNIfication is a proposal, after "eight years" of free growth | Wrong | Passed December 2025, seven years after launch | Opened |
+| ether.fi | Card volume is $0.65-2M a day | Outdated | About $5M a day in November 2026 | Opened |
+| Synthesis | veBAL ended with a "November 2025 exploit-driven shutdown" | Wrong | The exploit was November 2025. The Labs shutdown was March 2026 | Opened |
+| Website | Live benchmark for Lido, Pendle and ether.fi | Broken | DefiLlama renamed or recategorized them. Lookups fixed | Data |
+| Website | Live benchmark called Ondo "below the median" | Broken | DefiLlama no longer returns a TVL for it. The page now says so | Data |
+| Website | Shared result links | Broken | Links failed if the answer to "What are you building?" was "An entirely new primitive". Fixed | Tested |
+
+## Errors found by opening the sources
+
+These were in the first December draft, written from search extracts.
+
+| Where | Draft said | The page says |
+|---|---|---|
+| Aave | Kelp's attacker minted unbacked rsETH, and bad-debt estimates were $177M to $236M | A forged message drained 116,500 rsETH from the bridge. Aave modeled $123.7M or $230.1M |
+| Lido | stVaults had "a goal of 1M ETH by end-2026" | The target was 1.05M, and in May Lido called its 2026 targets no longer achievable |
+| Ondo | "Most" of the stock TVL is a token that backs USDY | About $423M of a reported $1.39B |
+| Ondo | Bitquery's $3.6B count was from around the start of December | End of 19 November |
+| Pendle | About 20% of supply was engaged under vePENDLE | The cited page gives no such figure. Removed |
+| Uniswap | The 100M UNI burn was on 27 December 2025 | Cointelegraph gives 28 December, 4:30 UTC. The forum gives 29 December for execution |
+| ether.fi | The card "out-earns" staking | DefiLlama's card revenue is an estimate: spending times 1.38%, before cashback. BlockPinned found the card near breakeven after cashback. Also corrected in the synthesis, playbook and website |
+| ether.fi | A tracker recorded a $10M+ day of card volume | The cited page gives no such figure. Removed |
+| ether.fi | The February move covered $160M+ in TVL | The cited page gives no figure. Now $220M at the April launch, from Optimism |
+| Curve | Curve's docs give 186M crvUSD, split 105M and 60M between two products | The pages give none of these. Removed, and DIA's $229M added |
+| JustLend | Buybacks cost $118.15M over five rounds | Neither cited page gives a total cost. Removed |
+| Sky | The flagged share of PSM volume was 0.03% | Sky did say 0.03%, but its risk adviser said under 0.06%, and $518M of $968B is 0.054% |
+| Aave | A vote sent all Aave-branded revenue to the DAO | That is the framework. The binding April vote approved the funding for Aave Labs |
+
+## Older claims, checked in the final review
+
+The July text had almost no links. On 29 December each data claim in it was tested against DefiLlama's history, a primary source or news coverage, then linked, corrected or removed. The past values are saved in [history checks](../data/snapshots/2026-12-29-history-checks.csv), and `python3 scripts/check_history.py` rebuilds them.
+
+**What was wrong**
+
+| Where | July 2026 claim | What the source shows | Evidence |
+|---|---|---|---|
+| Sky | DAI plus USDS supply was flat through mid-2025, and DAI "resurged" | Up 55% in the first half of 2025, all from USDS. DAI slipped 2%. Also corrected in the synthesis | Data |
+| Sky | USDS grew ~86% in 2026 | Up 53% from 1 January to the April peak. Now shown as supply on dates | Data |
+| Spark | Over $170M of annualized revenue | $15.8M in 2025 | Data |
+| Spark | Liquidity Layer peaked near $2.8B | $4.55B on 27 July 2025 | Data |
+| Spark | "200K users" did not survive on-chain scrutiny | The two counts measure different things. Reworded, also on the website | Search |
+| Uniswap | Liquidity grew ~15,000% in 2020 | About 80 times, from $27M to $2.2B | Data |
+| Uniswap | SushiSwap took "billions", and daily volume passed $1B shortly after the airdrop | SushiSwap got about $810M. Volume stayed under $1B until 26 October 2020 | Opened, Data |
+| Ethena | Shards ended when USDe reached $1B on 1 April 2024 | $1B came in mid-March. The campaign closed on 1 April | Data, Search |
+| Lido | 15 LDO per referred staker | 15 LDO per ETH staked, in the proposal | Opened |
+| Lido | First Curve program was about 1M LDO | 5M LDO over a month | Opened |
+| Aave | Blockdaemon uses Aave exclusively | True of the 2025 announcement. Morpho vaults were added in March 2026 | Opened |
+| Curve | crvUSD is in "deep decline" from its peak, with a low near $23M | Peaked at $376M in December 2025, now $187M | Data |
+| Curve | The deepest drawdown in the set | Pendle has fallen as far | Data |
+| Morpho | Coinbase originated $2B+ | Coverage found supports $1B in 2025 and $1.4B outstanding in September 2026 | Search |
+| Maple | Revenue grew 50-150% a year | $2.8M in 2024 to $12.4M in 2025, about 4.4 times | Data |
+| Synthesis | Balancer voted to phase out veBAL, and the wind-down was open | The wind-down vote passed in September 2026 | Search |
+
+**Removed, because no source was found:** ETHLend's ~$3M volume, Bitget's 80M users, GHO's $10-to-$1 economics and sGHO figures (Aave); a ~60% share of the exchange market (Ethena); "100+ AVSs" (EigenCloud); a 30-50M user target market and the $0.65-2M a day range (ether.fi); "30+ curators" providing Midnight's launch liquidity and a CEO quote (Morpho); a thin salesforce (Ondo); $2.5B earmarked and a 60% rise in Solana RWAs (Sky); Boros driving most on-chain yield trading (Pendle); API speed and chain counts (Uniswap).
+
+**Kept without a source, and marked in the text:** Aave's and Morpho's lists of wallet and fintech partners. Ondo's custodian names (Fireblocks, Zodia) also have none.
+
+**Links that still need someone to open them**
+
+These support older claims, but only a search extract of the page was read. Treat them as **Search**. Every other link added in the final review was opened or is DefiLlama data.
+
+| Case study | Claim |
+|---|---|
+| Aave | LEND to AAVE migration date (Bankless) |
+| Lido | 32% share in October 2023 (GSR), SEC staff statement |
+| Sky | 40+ institutions interested in Keel (Invezz), Endgame and slow adoption (Blockworks) |
+| Spark | Launch and D3M (Cointelegraph, CoinDesk), SPK supply (Spark docs, DL News), wallet counts (Binance Research, Crystal) |
+| Curve | CRV launch (The Block, Cointelegraph), veCRV terms (Curve docs), Convex launch (Curve), bribes (GSR), founder's sales (The Block) |
+| Pendle | Launch (Binance Research), Boros (OAK Research), sPENDLE withdrawal period (The Block) |
+| Ethena | Shards (CoinGecko), ENA airdrop, Bybit, Binance, USDtb and Converge announcements (The Block) |
+| EigenCloud | Deposit cap, stakedrop and a16z purchase (The Block), extra EIGEN (Cointelegraph) |
+| ether.fi | 10x points (docs), card launch (Cointelegraph), neobank move (The Paypers) |
+| Morpho | Vault design, USDC lending, Midnight launch (Morpho, Cointelegraph), Coinbase loans and the $175M raise (The Block, Fortune) |
+| Maple | Orthogonal default (The Block), Syrup and Drips (Maple), MIP-019 (forum, crypto.news) |
+| Ondo | January 2023 fund launch (The Block) |
+| JustLend | Launch date (DappRadar), sTRX and energy rental (press release) |
+| Hyperliquid | 6.63% of global perp volume (The Block) |
+| Synthesis | Jupuary (The Block), Rain.fi (Crypto Briefing), Balancer votes (Forklog) |
+| Appendix C | Re7's risk ladder (Re7) |
+
+## Hyperliquid sources
+
+The case study is new in this edition. **Opened:** every linked page, including Hyperliquid's docs. **On-chain:** everything in [Appendix D](appendix-d-onchain-proof.md#hyperliquid).
+
+| Claim | Finding | Evidence |
+|---|---|---|
+| 31% of HYPE was airdropped | 27.1% reached users at genesis (270.9M to 94,019 addresses) | On-chain. The labels on non-user balances are inferred from their size |
+| HIP-3 opened listing to anyone | True, but one deployer holds 98% of its open interest | On-chain |
+
+## Confirmed
+
+| Where | Claim | Evidence |
+|---|---|---|
+| Aave | 52,964 WETH of bad debt remains on Ethereum Core | On-chain |
+| Morpho | No protocol fee can be collected on Morpho Blue: the fee recipient is unset | On-chain |
+| Uniswap | More than 100M UNI has been burned (116.4M) | On-chain |
+| Curve | Convex controls about half of veCRV (54.9%) | On-chain |
+| Curve | TVL peaked at $24.3B on 5 January 2022 | Data |
+| Pendle | TVL peaked at $13.39B on 19 September 2025, and at $6.7B in June 2024 | Data |
+| EigenCloud | The points-era peak was $20.1B, on 6 June 2024 | Data |
+| Morpho | $175M raise in June 2026, co-led by Paradigm, a16z crypto and Ribbit, at up to $2B | Search |
+| Pendle | sPENDLE replaced vePENDLE in January 2026 | Opened |
+| Lido | LDO launched with a 0.4% airdrop to early stakers | Opened |
+
+## Still open
+
+| Where | Question |
+|---|---|
+| Aave | Have AAVE buybacks resumed since the April pause? |
+| Aave | Is there an official Merit retirement post? |
+| EigenCloud | Did the Protocol Council approve ELIP-21? |
+| Sky | How much of Keel's $500M was actually deployed? |
+| Maple | Why does the syrupUSDC contract show $641M when coverage says $2.36B? |
+| Sky | Why does Sky report $9.70B USDS at Q3 when DefiLlama shows $6.67B? |
+| Lido | Did the December 2026 vote on the 2027 plan pass? |
+| Hyperliquid | Why is trade[XYZ] open interest $4.5B on Hyperliquid's API and $2.3B on DefiLlama? |
+| Spark | Is the $170M revenue figure gross income before Sky's share? |
+
+**Watch for circular sources.** One search for Lido's early incentives returned this repository as the evidence. If a page cites this playbook, or repeats its wording, it does not count as a source.

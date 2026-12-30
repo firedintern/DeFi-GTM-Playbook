@@ -1,0 +1,58 @@
+case_study,measure,date_or_period,value_usd,source_url
+aave,Aave TVL,2020-08-15,942538769,https://api.llama.fi/protocol/aave
+aave,Aave TVL,2020-08-16,1017388129,https://api.llama.fi/protocol/aave
+aave,Aave TVL,2021-05-02,8972705037,https://api.llama.fi/protocol/aave
+aave,Aave TVL,2021-05-03,9293411462,https://api.llama.fi/protocol/aave
+aave,Aave TVL,2021-05-12,11047318171,https://api.llama.fi/protocol/aave
+aave,Aave TVL,2021-05-13,12011259965,https://api.llama.fi/protocol/aave
+aave,Aave TVL,2025-12-31,30513541788,https://api.llama.fi/protocol/aave
+aave,Compound TVL,2021-05-02,9309044352,https://api.llama.fi/protocol/compound-finance
+aave,Compound TVL,2021-05-03,9179526922,https://api.llama.fi/protocol/compound-finance
+aave,Compound TVL,2021-05-12,11600900063,https://api.llama.fi/protocol/compound-finance
+aave,Compound TVL,2021-05-13,11086529312,https://api.llama.fi/protocol/compound-finance
+uniswap,Uniswap TVL,2020-01-01,27036432,https://api.llama.fi/protocol/uniswap
+uniswap,Uniswap TVL,2020-09-05,1975709861,https://api.llama.fi/protocol/uniswap
+uniswap,Uniswap TVL,2020-09-09,1583259625,https://api.llama.fi/protocol/uniswap
+uniswap,Uniswap TVL,2020-09-10,529810001,https://api.llama.fi/protocol/uniswap
+uniswap,Uniswap TVL,2020-09-16,961943393,https://api.llama.fi/protocol/uniswap
+uniswap,Uniswap TVL,2020-09-20,2146161095,https://api.llama.fi/protocol/uniswap
+uniswap,Uniswap TVL,2021-01-01,2245933891,https://api.llama.fi/protocol/uniswap
+sky-maker,DAI circulating,2023-08-01,4167676257,https://stablecoins.llama.fi/stablecoin/5
+sky-maker,DAI circulating,2023-09-01,5214991213,https://stablecoins.llama.fi/stablecoin/5
+sky-maker,DAI circulating,2025-01-01,3977957523,https://stablecoins.llama.fi/stablecoin/5
+sky-maker,DAI circulating,2025-06-30,3893596111,https://stablecoins.llama.fi/stablecoin/5
+sky-maker,DAI circulating,2026-12-29,3651831146,https://stablecoins.llama.fi/stablecoin/5
+sky-maker,USDS circulating,2025-01-01,1278350026,https://stablecoins.llama.fi/stablecoin/209
+sky-maker,USDS circulating,2025-06-30,4247804751,https://stablecoins.llama.fi/stablecoin/209
+sky-maker,USDS circulating,2026-12-29,4758070585,https://stablecoins.llama.fi/stablecoin/209
+sky-maker,USDS circulating (peak),2026-04-01,8949855998,https://stablecoins.llama.fi/stablecoin/209
+curve,crvUSD circulating,2026-12-29,186997905,https://stablecoins.llama.fi/stablecoin/110
+curve,crvUSD circulating (peak),2025-12-14,375585286,https://stablecoins.llama.fi/stablecoin/110
+ethena,USDe circulating,2024-03-13,956057609,https://stablecoins.llama.fi/stablecoin/146
+ethena,USDe circulating,2024-03-14,1003030679,https://stablecoins.llama.fi/stablecoin/146
+ethena,USDe circulating,2024-04-01,1537922390,https://stablecoins.llama.fi/stablecoin/146
+ethena,USDe circulating (peak),2025-10-04,14819842076,https://stablecoins.llama.fi/stablecoin/146
+eigencloud,EigenCloud TVL,2023-06-14,13300350,https://api.llama.fi/protocol/eigencloud
+eigencloud,EigenCloud TVL,2023-06-15,16484319,https://api.llama.fi/protocol/eigencloud
+maple-finance,Maple TVL,2022-12-01,21858061,https://api.llama.fi/protocol/maple-finance
+maple-finance,Maple TVL,2025-01-01,265129421,https://api.llama.fi/protocol/maple-finance
+maple-finance,Maple TVL,2025-12-31,2481268608,https://api.llama.fi/protocol/maple-finance
+pendle,Pendle TVL,2022-06-01,4175141,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL,2023-05-31,80490197,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL,2024-01-01,233674555,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL,2024-06-10,6720554254,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL,2024-06-30,3654689772,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL,2025-05-01,4252798404,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL,2026-01-15,3786989401,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL,2026-06-01,1456048921,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL,2026-07-10,1021053080,https://api.llama.fi/protocol/pendle
+pendle,Pendle TVL (peak),2025-09-19,13390777660,https://api.llama.fi/protocol/pendle
+spark,Spark TVL,2025-06-17,6272959830,https://api.llama.fi/protocol/spark
+spark,Spark TVL (peak),2025-10-28,8682194026,https://api.llama.fi/protocol/spark
+spark,Spark Liquidity Layer TVL,2026-12-29,1311987852,https://api.llama.fi/protocol/spark-liquidity-layer
+spark,Spark Liquidity Layer TVL (peak),2025-07-27,4550786698,https://api.llama.fi/protocol/spark-liquidity-layer
+sky-maker,Sky revenue (sum),2022-10,852967,https://api.llama.fi/summary/fees/sky?dataType=dailyRevenue
+sky-maker,Sky revenue (sum),2023-12,11376563,https://api.llama.fi/summary/fees/sky?dataType=dailyRevenue
+spark,Spark revenue (sum),2025,15805795,https://api.llama.fi/summary/fees/spark?dataType=dailyRevenue
+maple-finance,Maple revenue (sum),2024,2826169,https://api.llama.fi/summary/fees/maple-finance?dataType=dailyRevenue
+maple-finance,Maple revenue (sum),2025,12381249,https://api.llama.fi/summary/fees/maple-finance?dataType=dailyRevenue
