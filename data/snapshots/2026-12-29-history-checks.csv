@@ -20,10 +20,14 @@ uniswap,Uniswap TVL,2021-01-01,2245933891,https://api.llama.fi/protocol/uniswap
 sky-maker,DAI circulating,2023-08-01,4167676257,https://stablecoins.llama.fi/stablecoin/5
 sky-maker,DAI circulating,2023-09-01,5214991213,https://stablecoins.llama.fi/stablecoin/5
 sky-maker,DAI circulating,2025-01-01,3977957523,https://stablecoins.llama.fi/stablecoin/5
+sky-maker,DAI circulating,2025-03-31,3755791843,https://stablecoins.llama.fi/stablecoin/5
 sky-maker,DAI circulating,2025-06-30,3893596111,https://stablecoins.llama.fi/stablecoin/5
+sky-maker,DAI circulating,2025-08-27,4717020121,https://stablecoins.llama.fi/stablecoin/5
 sky-maker,DAI circulating,2026-12-29,3651831146,https://stablecoins.llama.fi/stablecoin/5
 sky-maker,USDS circulating,2025-01-01,1278350026,https://stablecoins.llama.fi/stablecoin/209
+sky-maker,USDS circulating,2025-03-31,4353041310,https://stablecoins.llama.fi/stablecoin/209
 sky-maker,USDS circulating,2025-06-30,4247804751,https://stablecoins.llama.fi/stablecoin/209
+sky-maker,USDS circulating,2025-08-27,4584296431,https://stablecoins.llama.fi/stablecoin/209
 sky-maker,USDS circulating,2026-12-29,4758070585,https://stablecoins.llama.fi/stablecoin/209
 sky-maker,USDS circulating (peak),2026-04-01,8949855998,https://stablecoins.llama.fi/stablecoin/209
 curve,crvUSD circulating,2026-12-29,186997905,https://stablecoins.llama.fi/stablecoin/110
@@ -49,7 +53,7 @@ pendle,Pendle TVL,2026-07-10,1021053080,https://api.llama.fi/protocol/pendle
 pendle,Pendle TVL (peak),2025-09-19,13390777660,https://api.llama.fi/protocol/pendle
 spark,Spark TVL,2025-06-17,6272959830,https://api.llama.fi/protocol/spark
 spark,Spark TVL (peak),2025-10-28,8682194026,https://api.llama.fi/protocol/spark
-spark,Spark Liquidity Layer TVL,2026-12-29,1311987852,https://api.llama.fi/protocol/spark-liquidity-layer
+spark,Spark Liquidity Layer TVL,2026-12-29,1297500347,https://api.llama.fi/protocol/spark-liquidity-layer
 spark,Spark Liquidity Layer TVL (peak),2025-07-27,4550786698,https://api.llama.fi/protocol/spark-liquidity-layer
 sky-maker,Sky revenue (sum),2022-10,852967,https://api.llama.fi/summary/fees/sky?dataType=dailyRevenue
 sky-maker,Sky revenue (sum),2023-12,11376563,https://api.llama.fi/summary/fees/sky?dataType=dailyRevenue
