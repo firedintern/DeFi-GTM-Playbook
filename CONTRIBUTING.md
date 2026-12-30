@@ -7,6 +7,7 @@ This project is an open-source playbook on DeFi go-to-market and growth strategy
 - **Correct a claim.** If a fact is wrong, outdated, or the source doesn't support it, open a PR with the fix and cite your source.
 - **Verify a claim.** The easiest way to start. See [below](#verify-a-claim).
 - **Refresh a metric.** TVL, revenue, and user-count figures are point-in-time snapshots and will drift. PRs that update a metric should note the new snapshot date and source.
+- **Check for launches.** When you refresh a case study, also search for new products, apps, partnerships and investors since the last edition, and look for rows in the [data snapshot](data/snapshots/) that the case study never mentions. Updating old numbers is not enough.
 - **Add a case study.** Propose a new protocol using the structure below. Explain in the PR description why it adds a distinct GTM pattern not already covered (see the [GTM archetype map](docs/15-synthesis.md#gtm-archetype-map)). This project would rather cover more patterns than more protocols.
 - **Extend the synthesis.** If a new cross-protocol pattern emerges from the case studies, propose an addition to [docs/15-synthesis.md](docs/15-synthesis.md).
 
