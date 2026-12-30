@@ -1,4 +1,7 @@
 *.pdf
 .DS_Store
-.claude/
+.claude/*
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/humanizer/
 DeFi_GTM_Perplexity.md

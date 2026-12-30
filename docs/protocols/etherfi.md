@@ -15,19 +15,19 @@ ether.fi rose by attaching itself to the hottest narrative of 2023-24, EigenLaye
 
 ## GTM & growth levers
 
-- **Layered points and seasons**: loyalty points scaled with ETH × time, and Season 2 raised the rate 10x for points earned after 15 March 2024 ([ether.fi docs](https://etherfi.gitbook.io/etherfi/getting-started/loyalty-points)). Each season ended in a token distribution. Engagement mechanics borrowed from gaming.
-- **Points leverage via integrations**: Pendle markets for eETH let farmers loop points exposure; partner protocols ran "points boosting" programs, extending reach at partners' expense.
-- **Product laddering**: Stake (savings) then Liquid (automated strategy vaults) then Cash (spending), explicitly mapped to a banking product suite.
+- **Layered points and seasons**: loyalty points scaled with ETH × time, and Season 2 raised the rate 10x for points earned after 15 March 2024 ([ether.fi docs](https://etherfi.gitbook.io/etherfi/getting-started/loyalty-points)). Each season ended in a token distribution. The mechanics were borrowed from gaming.
+- **Points leverage via integrations**: Pendle markets for eETH let farmers loop points exposure. Partner protocols ran "points boosting" programs, which extended ether.fi's reach at their expense.
+- **A ladder of products**: Stake (savings), then Liquid (automated strategy vaults), then Cash (spending), modeled on what a bank offers.
 
 ## Distribution channels & the neobank pivot
 
-Initially: the EigenLayer points economy and DeFi integrations. Then: **consumer fintech rails**. The "Cash" card was announced in September 2024 and lets people borrow against yield-bearing collateral to spend, instead of selling it ([Cointelegraph](https://cointelegraph.com/news/ether-fi-crypto-native-credit-card-zk-rollup-scroll)). In spring 2025 ether.fi reframed itself as a neobank and began offering the card in some U.S. states ([The Paypers](https://thepaypers.com/crypto-web3-and-cbdc/news/etherfi-to-become-a-neobank)). On volume, be careful: a widely repeated $10M+/day figure has no source we could find. The tracked figure was about $1.7M a day in January 2026 ([PaymentScan](https://paymentscan.xyz/cards/etherfi)), and has grown since (see the December update).
+At first, users came from the EigenLayer points economy and DeFi integrations. Then ether.fi moved to **consumer fintech rails**. The "Cash" card was announced in September 2024 and lets people borrow against yield-bearing collateral to spend, instead of selling it ([Cointelegraph](https://cointelegraph.com/news/ether-fi-crypto-native-credit-card-zk-rollup-scroll)). In spring 2025 ether.fi reframed itself as a neobank and began offering the card in some U.S. states ([The Paypers](https://thepaypers.com/crypto-web3-and-cbdc/news/etherfi-to-become-a-neobank)). Be careful with volume figures: a widely repeated $10M+/day figure has no source we could find. The tracked figure was about $1.7M a day in January 2026 ([PaymentScan](https://paymentscan.xyz/cards/etherfi)), and has grown since (see the December update).
 
-The pivot targets everyday banking customers rather than a shrinking pool of restaking TVL. The aim: convert a farmed, mercenary user base into daily-active fintech customers while the position was still strong.
+The pivot goes after everyday banking customers instead of a shrinking pool of restaking TVL. ether.fi wanted to turn mercenary farmers into daily fintech customers while its position was still strong.
 
 ## Update: December 2026
 
-Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+Where the two disagree, trust this section over the text above. [Appendix E](../appendix-e-claim-audit.md) shows how each source was checked.
 
 - **People use the card.** PaymentScan shows $149M of card volume in November 2026, about $5M a day, up from about $54M in January ([PaymentScan](https://paymentscan.xyz/cards/etherfi)). The July correction held for early 2026 and no longer does.
 - **Card profit is not proven.** DefiLlama tracks $16.2M of revenue over the past year from Cash and $7.6M from Stake ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). But the Cash figure is an estimate: DefiLlama multiplies card spending by a flat 1.38% ([method](https://api.llama.fi/summary/fees/etherfi-cash-liquid?dataType=dailyRevenue)) and does not subtract cashback. BlockPinned measured the card at around breakeven after cashback in October ([BlockPinned](https://terminal.blockpinned.com/en/ethfi/)). The second act has won users. Whether it makes money is open.
@@ -37,7 +37,7 @@ Where this section and the text above disagree, this section is newer. How each 
 
 ## GTM lessons (inference)
 
-- Attach early to a rising narrative and out-execute on incentives, but recognize you are renting the category's growth, not owning it.
+- Join a rising narrative early and run better incentives than anyone else, but remember that you are renting the category's growth, not owning it.
 - Stacked points (yours plus the platform beneath you) outcompete single-layer rewards.
-- The endgame for yield protocols is owning a daily-use relationship. Spending products convert TVL into retention.
+- Yield protocols should aim to be something people use every day. Spending products turn TVL into retention.
 - The second act has to earn revenue, not attention. ether.fi's card has real daily use, though its profit after cashback is unproven. [EigenCloud](eigencloud.md)'s platform brought in almost nothing and is being wound down.

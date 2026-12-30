@@ -1,6 +1,6 @@
 # Appendix D: Onchain Proof
 
-Some claims in this playbook do not need a news source. You can read them from Ethereum yourself. This page lists those checks and their latest results.
+You can check some claims in this playbook on Ethereum yourself, without a news source. This page lists those checks and their latest results.
 
 ## Run it yourself
 

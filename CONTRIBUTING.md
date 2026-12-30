@@ -7,7 +7,7 @@ This project is an open-source playbook on DeFi go-to-market and growth strategy
 - **Correct a claim.** If a fact is wrong, outdated, or the source doesn't support it, open a PR with the fix and cite your source.
 - **Verify a claim.** The easiest way to start. See [below](#verify-a-claim).
 - **Refresh a metric.** TVL, revenue, and user-count figures are point-in-time snapshots and will drift. PRs that update a metric should note the new snapshot date and source.
-- **Add a case study.** Propose a new protocol using the structure below. Explain in the PR description why it adds a distinct GTM pattern not already covered (see the [GTM archetype map](docs/15-synthesis.md#gtm-archetype-map)). This project favors pattern coverage over exhaustiveness.
+- **Add a case study.** Propose a new protocol using the structure below. Explain in the PR description why it adds a distinct GTM pattern not already covered (see the [GTM archetype map](docs/15-synthesis.md#gtm-archetype-map)). This project would rather cover more patterns than more protocols.
 - **Extend the synthesis.** If a new cross-protocol pattern emerges from the case studies, propose an addition to [docs/15-synthesis.md](docs/15-synthesis.md).
 
 ## Verify a claim
@@ -23,6 +23,7 @@ If a claim is about a past TVL, supply or revenue figure, `python3 scripts/check
 ## Style
 
 - Write "onchain" and "offchain", with no hyphen.
+- Write like a person. Cut run-ups ("the key point is"), "not X but Y" when nobody claimed X, and closing lines that repeat the paragraph.
 - No em dashes or en dashes. Use a comma, a colon or a new sentence, and a plain hyphen in ranges (2020-21).
 - The PDF is built from `docs/` on every deploy. To preview it, run `pip install markdown-it-py==3.0.0` and `python3 scripts/build_pdf.py`.
 
@@ -68,7 +69,7 @@ Followed by these sections:
 - **Founding wedge**: the first job-to-be-done or pain point the protocol solved.
 - **GTM & growth levers**: the specific tactics that compounded, as a bulleted list.
 - **Distribution channels**: where users/liquidity actually come from today.
-- **Current phase** (optional but encouraged): what the protocol is doing now, including honest assessment of what isn't working.
+- **Current phase** (optional but encouraged): what the protocol is doing now, including what isn't working.
 - **GTM lessons (inference)**: 2-4 bullets of argued judgment, clearly marked as inference.
 
 After adding a case study, update:
@@ -82,6 +83,6 @@ Prefer protocol-primary sources (blog posts, governance forums, official docs) a
 
 ## Style
 
-- Keep the confidence-tier discipline above everything else. This is what makes the playbook trustworthy rather than just another crypto blog post.
+- Sticking to the confidence tiers matters more than anything else here. It is what makes the playbook trustworthy.
 - Prefer specific, falsifiable claims ("stkAAVE rewards flipped Aave past Compound to #1 in lending, April 2021") over vague ones ("Aave grew a lot").
-- Land each case study on 2-4 GTM lessons that generalize. That's the payoff for a reader who came from the [builder's guide](docs/17-builders-guide.md).
+- End each case study with 2-4 GTM lessons that generalize. They are what readers want when they come from the [builder's guide](docs/17-builders-guide.md).

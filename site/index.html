@@ -306,10 +306,10 @@
     <h1>The Archetype Finder</h1>
     <div class="dateline" id="dateline">December 2026 edition · 15 protocol case studies · <a id="repoLink" href="#" target="_blank" rel="noopener">source</a></div>
     <div class="dateline print-only" id="printDateline"></div>
-    <p class="lede" id="lede">A ten-question diagnostic. If you are already building, it names the
-    go-to-market pattern you are already in, its characteristic failure mode, and your next moves.
-    If you are pre-idea, it recommends a starting archetype grounded in the access you have
-    today, not what sounds appealing. Scoring is transparent and traces to the
+    <p class="lede" id="lede">Answer ten questions. If you are already building, you'll see which go-to-market
+    pattern you are in, how it usually fails, and what to do next. If you don't have an idea yet,
+    you'll get a starting pattern based on the access you have today. The scoring is open and
+    comes from the
     <a id="ledeRepo" href="#" target="_blank" rel="noopener">published research</a>.</p>
     <p class="getpdf"><a href="DeFi-GTM-Playbook.pdf" download>Download the full playbook (PDF)</a></p>
   </header>
@@ -322,8 +322,8 @@
   <main id="app"></main>
 
   <footer>
-    <p class="disclaimer">Research for strategy purposes, not investment advice. Every match is
-    transparent and traces to the case studies it was derived from.</p>
+    <p class="disclaimer">Research for strategy purposes, not investment advice. Every match
+    traces back to the case studies it came from.</p>
     <p class="links-row">
       <a href="DeFi-GTM-Playbook.pdf" download>Playbook PDF</a> &nbsp;·&nbsp;
       <a href="compare.html">Compare archetypes</a> &nbsp;·&nbsp;
@@ -452,7 +452,7 @@
     const runnerUp = kind === "primary" && r.runnerUpId ? ARCHETYPES[r.runnerUpId] : null;
     const runnerUpBlock = runnerUp
       ? `<div class="section-label">Why not ${esc(runnerUp.exemplar)}</div>
-         <p class="notmatch">You scored ${r.totals[r.runnerUpId]} points on the ${esc(runnerUp.name)} pattern, not enough to place, but worth reading if this ${isRecommender ? "recommendation" : "match"} doesn't feel right: <a href="${runnerUp.file}" target="_blank" rel="noopener">${esc(runnerUp.exemplar)} case study</a>, or <a href="compare.html#${id}-${r.runnerUpId}">see the two side by side</a>.</p>`
+         <p class="notmatch">You scored ${r.totals[r.runnerUpId]} points on the ${esc(runnerUp.name)} pattern. That's not enough to place, but it's worth reading if this ${isRecommender ? "recommendation" : "match"} doesn't feel right: <a href="${runnerUp.file}" target="_blank" rel="noopener">${esc(runnerUp.exemplar)} case study</a>, or <a href="compare.html#${id}-${r.runnerUpId}">see the two side by side</a>.</p>`
       : "";
 
     const next90 = a.next90 && !isRecommender
@@ -554,12 +554,12 @@
       let read = "";
       if (exemplar && med != null) {
         read = `${esc(a.exemplar)} sits ${rank} the median for its category: ${rank === "above"
-          ? "the exemplar is a category leader, which is the pattern you'd be measured against."
-          : "a reminder that the exemplar's playbook worked even from outside the top of its category."} `;
+          ? "it leads its category, so that is what you'd be measured against."
+          : "its playbook worked even from outside the top of its category."} `;
       }
       if (!exemplar) read = `DeFiLlama's feed has no TVL for ${esc(a.exemplar)} right now. `;
       if (a.benchNote) read += `${esc(a.benchNote)} `;
-      read += `Category economics concentrate: the ${esc(a.llamaCategory)} category holds ${fmtUsd(total)} across ${catProtos.length} tracked protocols.`;
+      read += `The ${esc(a.llamaCategory)} category holds ${fmtUsd(total)} across ${catProtos.length} tracked protocols.`;
 
       slot.innerHTML = `
         <div class="stat-grid">
@@ -575,7 +575,7 @@
           </div>
         </div>
         <p class="bench-read">${read}</p>
-        <p class="bench-note">Live from <a href="https://defillama.com" target="_blank" rel="noopener">DeFiLlama</a>, ${today}. Figures drift constantly, treat as point-in-time.</p>`;
+        <p class="bench-note">Live from <a href="https://defillama.com" target="_blank" rel="noopener">DeFiLlama</a>, ${today}. Figures change constantly.</p>`;
     } catch (e) {
       slot.innerHTML = `
         <p class="bench-read" style="color:var(--muted)">Live data unavailable right now${e && e.name === "AbortError" ? " (request timed out)" : ""}. The published December 2026 snapshot still applies: see the
@@ -596,8 +596,8 @@
     if (r.lowConfidence) {
       const noFitTitle = isRecommender ? "The field is open, no strong lean yet" : "No single archetype fits cleanly";
       const noFitBody = isRecommender
-        ? "A common, legitimate result before you've secured a real cold-start resource or distribution relationship, not a failure of the diagnostic. The highest-leverage next step is landing one decisive resource (a real parent-treasury relationship, a real partner conversation, a real incumbent to build on) rather than continuing to plan in the abstract."
-        : "Your answers don't concentrate on one pattern; that's a finding, not a failure.";
+        ? "This is common before you've secured a real cold-start resource or distribution relationship. What would help most now is landing one of them (a parent treasury, a partner conversation, an incumbent to build on) instead of planning in the abstract."
+        : "Your answers are spread across several patterns.";
       html += `
         <div class="noclean">
           <div class="memo-head"><div class="memo-row"><span class="memo-tag">${isRecommender ? "No clean recommendation" : "No clean fit"}</span></div></div>
@@ -626,7 +626,7 @@
       // Flags all point at incentive/durability risk, route to the calculator.
       const hasMercenary = flags.some((f) => f.title === "Mercenary TVL risk");
       if (hasMercenary) {
-        html += `<p class="steps-more links" style="margin-top:14px">Pressure-test your incentive plan against the durable-loop framework → <a href="calculator.html">Incentive Durability calculator</a></p>`;
+        html += `<p class="steps-more links" style="margin-top:14px">Test whether your incentive plan would last → <a href="calculator.html">Incentive Durability calculator</a></p>`;
       }
     }
 
