@@ -16,7 +16,7 @@ What was wrong, missing or out of date in the July 2026 edition (v13), and what 
 | **Search** | Only a search extract of the page was read |
 | **Unchecked** | Carried over from an earlier edition |
 
-A claim with no link beside it and no row here is **Unchecked**. The [final review](#older-claims-checked-in-the-final-review) linked or removed the older data claims it could, and nearly all of its links have been opened.
+A claim with no link beside it and no row here is **Unchecked**. The [final review](#older-claims-checked-in-the-final-review) linked or removed the older data claims it could, and all of its links have been opened.
 
 ## Corrections
 
@@ -72,14 +72,14 @@ The July text had almost no links. On 29 December each data claim in it was test
 
 | Where | July 2026 claim | What the source shows | Evidence |
 |---|---|---|---|
-| Sky | DAI plus USDS supply was flat through mid-2025, and DAI "resurged" | Up 55% in the first half of 2025, all from USDS. DAI slipped 2%. Also corrected in the synthesis | Data |
+| Sky | DAI plus USDS supply was flat through mid-2025, and DAI "resurged" | Partly right. Supply was flat in the second quarter and DAI did recover by August, but combined supply had jumped 54% in the first quarter, all from USDS | Data, Opened |
 | Sky | USDS grew ~86% in 2026 | Up 53% from 1 January to the April peak. Now shown as supply on dates | Data |
 | Spark | Over $170M of annualized revenue | $15.8M in 2025 | Data |
 | Spark | Liquidity Layer peaked near $2.8B | $4.55B on 27 July 2025 | Data |
 | Spark | "200K users" did not survive onchain scrutiny | The two counts measure different things. Reworded, also on the website | Opened |
 | Uniswap | Liquidity grew ~15,000% in 2020 | About 80 times, from $27M to $2.2B | Data |
 | Uniswap | SushiSwap took "billions", and daily volume passed $1B shortly after the airdrop | SushiSwap got about $810M. Volume stayed under $1B until 26 October 2020 | Opened, Data |
-| Ethena | Shards ended when USDe reached $1B on 1 April 2024 | $1B came in mid-March. The campaign closed at the start of April | Data, Search |
+| Ethena | Shards ended when USDe reached $1B on 1 April 2024 | $1B came in mid-March. The campaign closed on 1 April | Data, Opened |
 | Lido | 15 LDO per referred staker | 15 LDO per ETH staked, in the proposal | Opened |
 | Lido | First Curve program was about 1M LDO | 5M LDO over a month | Opened |
 | Aave | Blockdaemon uses Aave exclusively | True of the 2025 announcement. Morpho vaults were added in March 2026 | Opened |
@@ -106,23 +106,23 @@ Links that had only been read as search extracts were opened and compared with t
 | ether.fi | Card opened to U.S. users in April 2025 | Reported on 1 May 2025, in select states at first |
 | Curve | A two-week bribe round paid $15M in January 2022 | The source is gone. Replaced with a record $21M round in April 2022 |
 | Morpho | Curators earn fees on the deposits they attract | They can charge fees, and some vaults charge none |
+| Sky | Endgame is often blamed for slow adoption (Blockworks) | It calls adoption mixed but does not blame Endgame. Now marked as inference |
 
-**Links that still need a person to open them**
+**Opened by a maintainer**
 
-These sites refuse automated visits or were down. Treat the claims as **Search**.
+Ten pages refuse automated visits or were down, so a maintainer opened them by hand on 30 December. Nine backed the claim, and the Sky one is corrected above.
 
-| Case study | Claim | Link |
+| Case study | Confirmed | Link |
 |---|---|---|
-| Aave | The LEND migration opened in October 2020 (the 100:1 rate is confirmed) | [Glassnode](https://research.glassnode.com/aave-token-analysis-migration-staking/) |
+| Aave | The LEND migration went live on 2 October 2020 | [Glassnode](https://research.glassnode.com/aave-token-analysis-migration-staking/) |
 | Lido | SEC staff statement, August 2025 | [SEC](https://www.sec.gov/newsroom/press-releases/2025-104-securities-exchange-commission-division-corporation-finance-issues-staff-statement-certain-liquid) |
-| Sky | Endgame blamed for slow adoption | [Blockworks](https://blockworks.co/news/sky-dao-adoption) |
 | Spark | Proposed $200M starting ceiling | [CoinDesk](https://www.coindesk.com/markets/2023/02/08/makerdao-contributors-propose-first-native-liquidity-market-focused-on-dai-stablecoin/) |
-| Ethena | Exact end date of Shards (1 or 2 April) | [CoinGecko](https://www.coingecko.com/learn/ethena-labs-airdrop-shard-campaign) |
-| Maple | MIP-019 passed. The news page we opened was written two days before the vote closed | [Vote](https://gl.app/dao/maple.eth/proposals/0x8151eb49b56770b882e8d9b6affd4a698572fc6eec31001c74bd977f61c84374) |
+| Ethena | Shards ended on 1 April 2024, and was set to end at three months or $1B | [CoinGecko](https://www.coingecko.com/learn/ethena-labs-airdrop-shard-campaign) |
+| Maple | MIP-019 passed with over 99% in favor, closing 31 October 2025 | [Vote](https://gl.app/dao/maple.eth/proposals/0x8151eb49b56770b882e8d9b6affd4a698572fc6eec31001c74bd977f61c84374) |
 | JustLend | Launch on 7 December 2020 | [DappRadar](https://dappradar.com/blog/tron-launches-defi-lending-platform-justlend) |
 | JustLend | sTRX and energy rental, April 2023 | [Press release](https://cryptoslate.com/press-releases/defi-platform-justlend-dao-unveils-staked-trx-and-energy-rental-features/) |
 | Synthesis | Jupiter bought Rain.fi | [Crypto Briefing](https://cryptobriefing.com/jupiter-credit-market-acquisition) |
-| Synthesis | BIP-919 passed in April 2026 (its text was opened) | [Vote](https://gl.app/dao/balancer.eth/proposals/0x7271327178bf9be6b2bfc98eb38b76bfe4416248ea557fea34a65cd8c139dc10) |
+| Synthesis | BIP-919 passed in April 2026 | [Vote](https://gl.app/dao/balancer.eth/proposals/0x7271327178bf9be6b2bfc98eb38b76bfe4416248ea557fea34a65cd8c139dc10) |
 
 ## Hyperliquid sources
 
@@ -144,7 +144,7 @@ The case study is new in this edition. **Opened:** every linked page, including 
 | Curve | TVL peaked at $24.3B on 5 January 2022 | Data |
 | Pendle | TVL peaked at $13.39B on 19 September 2025, and at $6.7B in June 2024 | Data |
 | EigenCloud | The points-era peak was $20.1B, on 6 June 2024 | Data |
-| Morpho | $175M raise in June 2026, co-led by Paradigm, a16z crypto and Ribbit, at up to $2B | Search |
+| Morpho | $175M raise in June 2026, co-led by Paradigm, a16z crypto and Ribbit, at up to $2B | Opened |
 | Pendle | sPENDLE replaced vePENDLE in January 2026 | Opened |
 | Lido | LDO launched with a 0.4% airdrop to early stakers | Opened |
 
