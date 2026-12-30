@@ -11,12 +11,12 @@ incentive_style: Minimal; product yield
 
 ## Founding wedge
 
-Founded in 2021 by Nathan Allman, formerly of Goldman Sachs ([The Block](https://www.theblock.co/post/411006/late-ondo-founders-mother-seeks-control-of-company-and-removal-of-de-bode-as-ceo)), Ondo pivoted from DeFi structured products to tokenized U.S. Treasuries in January 2023 ([The Block](https://www.theblock.co/amp/post/200611/ondo-finance-tokenized-treasuries-bonds)). The bet: when rates rose, the biggest onchain demand pool would be idle stablecoin treasuries seeking T-bill yield, held by funds and DAOs operating under accreditation regimes. Ondo chose regulatory clarity over permissionless composability, the opposite bet of most of DeFi.
+Founded in 2021 by Nathan Allman, formerly of Goldman Sachs ([The Block](https://www.theblock.co/post/411006/late-ondo-founders-mother-seeks-control-of-company-and-removal-of-de-bode-as-ceo)), Ondo pivoted from DeFi structured products to tokenized U.S. Treasuries in January 2023 ([The Block](https://www.theblock.co/amp/post/200611/ondo-finance-tokenized-treasuries-bonds)). Ondo bet that when rates rose, the biggest source of onchain demand would be idle stablecoin treasuries looking for T-bill yield, held by funds and DAOs bound by accreditation rules. It chose regulatory clarity over permissionless composability, the opposite of what most of DeFi chose.
 
 ## GTM & growth levers
 
-- **Jurisdictional product segmentation**: OUSG for U.S. qualified purchasers, invested largely through BlackRock's BUIDL; USDY, a yield-bearing dollar for non-U.S. retail ($2.15B in August 2026, [Coinpaprika](https://coinpaprika.com/education/ondo-finance-ondo/)). Same engine, two compliant wrappers, near-total market coverage.
-- **Borrowed institutional trust**: association with BlackRock's ecosystem and top custodians compresses years of brand-building.
+- **One product per jurisdiction**: OUSG for U.S. qualified purchasers, invested largely through BlackRock's BUIDL; USDY, a yield-bearing dollar for non-U.S. retail ($2.15B in August 2026, [Coinpaprika](https://coinpaprika.com/education/ondo-finance-ondo/)). With two compliant wrappers around the same engine, Ondo covers nearly the whole market.
+- **Borrowed institutional trust**: being associated with BlackRock's ecosystem and top custodians saved Ondo years of brand-building.
 - **Policy engagement and ecosystem investment** (summits, Washington presence, Ondo Foundation token distribution) built the "institutional RWA leader" position. Tokenized stocks (Global Markets) and an RWA-purpose chain extend the franchise.
 
 ## Distribution channels
@@ -25,7 +25,7 @@ Custodians ([BitGo](https://ondo.finance/blog/bitgo-extends-custody-support-for-
 
 ## Update: December 2026
 
-Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+Where the two disagree, trust this section over the text above. [Appendix E](../appendix-e-claim-audit.md) shows how each source was checked.
 
 - **The founder died and control is in court.** CEO Nathan Allman died in late May 2026, leaving no directors on the board. President Ian De Bode took over as CEO, and Allman's mother sued in Delaware ([The Block](https://www.theblock.co/post/411006/late-ondo-founders-mother-seeks-control-of-company-and-removal-of-de-bode-as-ceo), [Forklog](https://forklog.com/en/power-struggle-emerges-at-ondo-finance-following-founders-death/)). An 18 December ruling backed her position, while De Bode runs daily operations under an earlier order. The remaining claims go to trial in January ([Cointelegraph](https://cointelegraph.com/news/ondo-founder-mother-win-battle-control)). The July edition missed this.
 - **The mix moved from institutions to retail products.** OUSG, the U.S. institutional fund, was $316M on 1 December ([Zerion](https://zerion.io/blog/guide-to-ondo-finance-usdy-ousg-ondo-stocks-and-more/)), against the $1.1B+ the July edition gave for late 2025, a figure with no source. USDY was $2.15B in August ([Coinpaprika](https://coinpaprika.com/education/ondo-finance-ondo/)).
@@ -34,7 +34,7 @@ Where this section and the text above disagree, this section is newer. How each 
 
 ## GTM lessons (inference)
 
-- In regulated categories, compliance is not overhead. It is the moat and the pitch.
-- Segment by jurisdiction, not persona: one asset, multiple wrappers.
+- In regulated categories, compliance is both the moat and the pitch, not overhead.
+- Segment by jurisdiction, not persona, and put several wrappers around one asset.
 - Institutional GTM through familiar rails works, but it scales with sales headcount, not with points.
-- When compliance and trust are the product, corporate governance is part of the product too. A succession plan is GTM infrastructure.
+- When compliance and trust are the product, corporate governance is part of the product too. Have a succession plan.

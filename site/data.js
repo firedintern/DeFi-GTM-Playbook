@@ -14,14 +14,14 @@ const ARCHETYPES = {
     channels: "Wallets, fintechs, white-labels, institutions",
     incentiveStyle: "Late liquidity mining; targeted rewards (Merit, then Merkl)",
     llamaName: "Aave V3", llamaCategory: "Lending",
-    trap: "Embedded distribution means your brand disappears. Make sure economics (revenue share) don't disappear with it.",
+    trap: "When you are embedded, users stop seeing your brand. Make sure your revenue share doesn't disappear with it.",
     file: CS + "aave.md",
     related: ["MORPHO", "ETHENA"],
     next90: {
-      prove: "One flagship partner integration live with real volume",
+      prove: "One big partner integration live with real volume",
       delay: "Building your own consumer front end as the primary channel",
       watch: "Share of deposits arriving via partner surfaces vs. your own app",
-      avoid: "Discounting the partner relationship as \"just distribution.\" It's the product",
+      avoid: "Treating the partner relationship as \"just distribution.\" It's the product",
     },
   },
   LIDO: {
@@ -50,7 +50,7 @@ const ARCHETYPES = {
     channels: "Exchanges, custodians, curators",
     incentiveStyle: "Surgical Merkl campaigns",
     llamaName: "Morpho Blue", llamaCategory: "Lending",
-    trap: "Building on incumbents caps you until you graduate to your own primitive. Plan the Blue moment.",
+    trap: "Building on incumbents limits you until you launch your own primitive. Plan that move early, as Morpho did with Blue.",
     file: CS + "morpho.md",
     related: ["AAVE", "ETHENA"],
     next90: {
@@ -68,7 +68,7 @@ const ARCHETYPES = {
     channels: "Collateral status; Stars; savings rates",
     incentiveStyle: "Revenue-funded yield (DSR)",
     llamaName: "Sky Lending", llamaCategory: "CDP",
-    trap: "Default-asset status is the moat; anything that breaks user habit (rebrand, migration) risks destroying rather than transferring it.",
+    trap: "Being the default asset is your moat. A rebrand or migration that breaks user habits can destroy it instead of transferring it.",
     file: CS + "sky-maker.md",
     related: ["ETHENA", "AAVE"],
     next90: {
@@ -86,7 +86,7 @@ const ARCHETYPES = {
     channels: "Parent ecosystem; multichain savings",
     incentiveStyle: "Seeded liquidity; points seasons",
     llamaName: "Spark Liquidity Layer", llamaCategory: "Onchain Capital Allocator",
-    trap: "Parent-seeded TVL is mercenary at the margin, and check the retail-adoption story yourself. Spark was credited with over 178,000 wallets, but one onchain count found wallets under $100K holding 0.6% of its savings token directly. The moat must migrate from rates to product before subsidies taper.",
+    trap: "Parent-seeded TVL is mercenary at the margin, and check the retail-adoption story yourself. Spark was credited with over 178,000 wallets, but one onchain count found wallets under $100K holding 0.6% of its savings token directly. The product has to become the reason to stay before subsidies taper.",
     file: CS + "spark.md",
     related: ["LIDO", "MORPHO"],
     next90: {
@@ -140,7 +140,7 @@ const ARCHETYPES = {
     channels: "Delegates' networks; Syrup integrations",
     incentiveStyle: "Points retired; revenue buybacks",
     llamaName: "Maple", llamaCategory: "Lending",
-    trap: "In credit, underwriting failure is GTM failure. Risk management is the growth strategy. Separately: Maple's headline $4.73B (Q3 2026) is self-reported AUM including offchain loan-book value, not netted TVL (~$1.8B on DeFiLlama, December 2026). Don't let a comparable's AUM-style reporting inflate your own targets.",
+    trap: "In credit, underwriting failure is GTM failure. Risk management is the growth strategy. Also, Maple's headline $4.73B (Q3 2026) is self-reported AUM including offchain loan-book value, not netted TVL (~$1.8B on DeFiLlama, December 2026). Don't let a comparable's AUM-style reporting inflate your own targets.",
     file: CS + "maple-finance.md",
     related: ["ONDO", "LIDO"],
     next90: {
@@ -176,7 +176,7 @@ const ARCHETYPES = {
     channels: "Custodians, exchanges, 14 chains",
     incentiveStyle: "Minimal; product yield",
     llamaName: "Ondo Yield Assets", llamaCategory: "RWA",
-    trap: "Compliance-first GTM eventually scales with sales headcount, not points. Budget for enterprise sales.",
+    trap: "Compliance-first GTM eventually grows with sales headcount, not points. Budget for enterprise sales.",
     file: CS + "ondo-finance.md",
     related: ["MAPLE", "LIDO"],
     next90: {
@@ -212,7 +212,7 @@ const ARCHETYPES = {
     channels: "Aggregators, API, hooks, own chain/L2",
     incentiveStyle: "One retroactive airdrop; grants",
     llamaName: "Uniswap V3", llamaCategory: "Dexs",
-    trap: "Free growth builds the moat but monetizing too early invites forks. Activate fees only once default status is unassailable.",
+    trap: "Free growth builds the moat, but charging too early invites forks. Turn on fees only once nobody can take your default status.",
     file: CS + "uniswap.md",
     related: ["ETHENA", "SPARK"],
     next90: {
@@ -230,7 +230,7 @@ const ARCHETYPES = {
     channels: "Pool integrations; bribe market",
     incentiveStyle: "Gauge-directed emissions",
     llamaName: "Curve DEX", llamaCategory: "Dexs",
-    trap: "When incentives become a market, expect an aggregator to capture the margin. Emission-denominated moats decay as the emissions' value falls; build the real-revenue engine before the cycle turns, not after.",
+    trap: "When incentives become a market, expect an aggregator to capture the margin. A moat paid for in emissions decays as their value falls, so build a source of real revenue before the cycle turns.",
     file: CS + "curve.md",
     related: ["LIDO", "MORPHO"],
     next90: {
@@ -248,7 +248,7 @@ const ARCHETYPES = {
     channels: "Collateral listings; issuer campaigns",
     incentiveStyle: "Rides others' points; vePENDLE to sPENDLE",
     llamaName: "Pendle V2", llamaCategory: "Yield",
-    trap: "Your TVL is a derivative of everyone else's incentive cycles. Build the cycle-agnostic revenue leg before that cycle turns, not after, and don't call an early uptick proof it worked.",
+    trap: "Your TVL is a derivative of everyone else's incentive cycles. Build revenue that doesn't depend on that cycle before it turns, and don't take an early uptick as proof it worked.",
     file: CS + "pendle.md",
     related: ["CURVE", "ETHENA"],
     next90: {
@@ -283,7 +283,7 @@ const QUESTIONS = [
   {
     short: "Stage",
     title: "What stage are you at?",
-    subtitle: "This sets the rest of the quiz: pre-idea founders get a resource-based recommendation instead of a diagnosis of a shape that doesn't exist yet.",
+    subtitle: "This sets the rest of the quiz. If you don't have an idea yet, you get a recommendation based on the resources you have, not a diagnosis.",
     routing: true,
     options: [
       { label: "Idea / pre-build", steps: ["wedge", "coldstart"], mode: "recommender" },
@@ -315,9 +315,9 @@ const QUESTIONS = [
   {
     short: "Cold start",
     title: "What's your cold-start resource?",
-    subtitle: "The single biggest differentiator: how do you solve day-one liquidity and trust?",
+    subtitle: "This matters more than any other answer. How do you solve day-one liquidity and trust?",
     recommenderTitle: "Do you already have access to one of these: a real conversation, term sheet, or relationship, not a hope?",
-    recommenderSubtitle: "Actual access, not preference. If none of these are real yet, say so. That's the honest answer.",
+    recommenderSubtitle: "We mean access you have, not what you'd prefer. If none of these are real yet, say so.",
     options: [
       { label: "A parent protocol/DAO treasury seeds my liquidity day one", scores: { SPARK: 6, JUSTLEND: 1 } },
       { label: "A chain/foundation sponsors me as their ecosystem default", scores: { JUSTLEND: 6, SPARK: 1 } },
@@ -334,7 +334,7 @@ const QUESTIONS = [
   {
     short: "Primary user",
     title: "Who is your primary user in year one?",
-    subtitle: "Not who you hope to serve eventually. Who actually shows up first.",
+    subtitle: "Pick who actually shows up first, not who you hope to serve eventually.",
     recommenderTitle: "Who would you target first?",
     options: [
       { label: "Retail DeFi users, directly on my front end", scores: { UNI: 2, ETHERFI: 2, LIDO: 1, ETHENA: 1, PENDLE: 3, HYPER: 1 } },
@@ -346,7 +346,7 @@ const QUESTIONS = [
   {
     short: "Yield source",
     title: "What actually pays for the promise you're making to users?",
-    subtitle: "The single strongest predictor of whether growth survives the end of incentives.",
+    subtitle: "Nothing predicts better whether growth survives the end of incentives.",
     recommenderTitle: "What would actually pay for the promise you're planning to make?",
     options: [
       { label: "Credit spreads / treasury yield / real cash flows", scores: { MAPLE: 3, MORPHO: 2, ONDO: 1 } },
@@ -373,7 +373,7 @@ const QUESTIONS = [
   {
     short: "Compliance timing",
     title: "When does compliance actually become necessary for growth?",
-    subtitle: "Not your posture: the timing. Founders over-claim \"compliance-first\" because it sounds mature.",
+    subtitle: "We're asking about timing, not your posture. Founders over-claim \"compliance-first\" because it sounds mature.",
     options: [
       { label: "Day one, it's the wedge, not a later feature", scores: { ONDO: 3, MAPLE: 3 } },
       { label: "After PMF: permissionless core first, permissioned instances once it works", scores: { AAVE: 2, LIDO: 2, MAPLE: 1, ETHENA: 1 } },
@@ -394,9 +394,9 @@ const QUESTIONS = [
   {
     short: "Distribution owner",
     title: "Who owns the relationship that actually brings users in?",
-    subtitle: "Not who uses the product (previous question). Who controls the acquisition channel itself.",
+    subtitle: "An earlier question asked who uses the product. This one asks who controls the channel that brings them in.",
     recommenderTitle: "Who would realistically own the relationship: do you have that partner conversation started, or is it aspirational?",
-    recommenderSubtitle: "If none of these feel \"started, not aspirational,\" the honest answer is the same bootstrapped path as the cold-start question.",
+    recommenderSubtitle: "If none of these conversations has started, choose the one closest to the bootstrapped path you picked for the cold-start question.",
     options: [
       { label: "We do: our own app or front end is the primary touchpoint", scores: { UNI: 2, ETHERFI: 1, ETHENA: 1, HYPER: 2 } },
       { label: "Partners do: exchanges, wallets, custodians, fintechs embed us", scores: { AAVE: 5, MORPHO: 2, ETHENA: 2 } },
@@ -408,7 +408,7 @@ const QUESTIONS = [
   {
     short: "Post-incentive pull",
     title: "If incentives disappeared tomorrow, what would still pull users in?",
-    subtitle: "The durable-loop test: the difference between renting TVL and owning it.",
+    subtitle: "This is the difference between renting TVL and owning it.",
     recommenderTitle: "Once you're live, what's your actual plan to pull users in without incentives? Not what would be nice, what will you build?",
     options: [
       { label: "Deep liquidity, integrations, and composability", scores: { LIDO: 5, MORPHO: 1, CURVE: 3, HYPER: 3, SKY: 3 } },
@@ -437,11 +437,11 @@ const PLAYBOOK_STEPS = {
   },
   coldstart: {
     title: "Cold start",
-    text: "Inherit trust by building on incumbents, inherit capital from a parent balance sheet, or make early liquidity unmistakably credible. (Morpho, Spark, JustLend, Lido)",
+    text: "Inherit trust by building on incumbents, inherit capital from a parent balance sheet, or make early liquidity impossible to doubt. (Morpho, Spark, JustLend, Lido)",
   },
   liquidity: {
     title: "Liquidity",
-    text: "Spend incentives on the doubt-killer, usually exit liquidity for your receipt token. (Lido)",
+    text: "Spend incentives on whatever removes the biggest doubt, usually exit liquidity for your receipt token. (Lido)",
   },
   points: {
     title: "Points, then token",
@@ -457,7 +457,7 @@ const PLAYBOOK_STEPS = {
   },
   institutionalize: {
     title: "Institutionalize",
-    text: "Remove workflow friction instead of rebuilding the product: permissioned instances, custody integrations, governance exit rights, licensed entities. Treat custody stacks and compliance wrappers as distribution rails. (Lido, Aave Horizon, Ondo, Maple)",
+    text: "Remove workflow friction instead of rebuilding the product: permissioned instances, custody integrations, governance exit rights, licensed entities. Treat custody stacks and compliance wrappers as distribution channels. (Lido, Aave Horizon, Ondo, Maple)",
   },
   pivot: {
     title: "Platform pivot",
@@ -465,7 +465,7 @@ const PLAYBOOK_STEPS = {
   },
   replatform: {
     title: "Re-platform from strength",
-    text: "Once category-default, vertically integrate distribution (own chain, own app, own card) before the category commoditizes. (Uniswap, Aave)",
+    text: "Once you are the category default, bring distribution in-house (own chain, own app, own card) before the category commoditizes. (Uniswap, Aave)",
   },
 };
 
@@ -477,13 +477,13 @@ const FLAGS = [
     title: "Mercenary TVL risk",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[9] === 6 && (a[0] === 0 || a[0] === 1),
-    text: "Incentives without a real economic engine rent TVL, they don't buy it. See Spark's campaign-cycle swings (one onchain count found retail wallets holding under 1% of its savings token) and EigenLayer's ~84% drawdown from peak. If you run points or emissions, make sure each subsidy kills a specific adoption doubt.",
+    text: "Incentives with no real economics behind them rent TVL, they don't buy it. See Spark's campaign-cycle swings (one onchain count found retail wallets holding under 1% of its savings token) and EigenLayer's ~84% drawdown from peak. If you run points or emissions, make sure each subsidy kills a specific adoption doubt.",
   },
   {
     title: "Sponsorship ceiling",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[5] === 2,
-    text: "Ecosystem-default status works but doesn't travel. Credibility built inside one chain's ecosystem transfers poorly outside it. See JustLend's limits.",
+    text: "Being an ecosystem's default works, but it doesn't travel. Credibility built inside one chain's ecosystem transfers poorly outside it. See JustLend's limits.",
   },
   {
     title: "Plan the pivot now",
@@ -501,25 +501,25 @@ const FLAGS = [
     title: "Compliance is coming either way",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[6] === 3,
-    text: "Every mature archetype in this set eventually added a compliant access path (Aave Horizon, Lido stVaults, Ethena iUSDe). Institutionalization is a distribution upgrade, not a separate category. Plan the wrapper into your roadmap even if you launch permissionless.",
+    text: "Every mature archetype in this set eventually added a compliant access path (Aave Horizon, Lido stVaults, Ethena iUSDe). It upgraded their distribution without changing the product much. Plan the wrapper into your roadmap even if you launch permissionless.",
   },
   {
     title: "Metric laundering risk",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[2] === 0 || a[4] === 2 || a[1] === 5,
-    text: "Don't mix TVL, deposits, borrowed balances, AUM, and offchain balances into one growth story. Maple's self-reported AUM ($4.73B) and DeFiLlama's netted TVL (~$1.8B) tell different stories from the same protocol. Pick one metric basis and disclose it, because a shifting metric basis makes your GTM narrative untrustworthy the moment someone checks.",
+    text: "Don't mix TVL, deposits, borrowed balances, AUM, and offchain balances into one growth story. Maple's self-reported AUM ($4.73B) and DeFiLlama's netted TVL (~$1.8B) tell different stories from the same protocol. Pick one basis and disclose it. If it keeps shifting, people will stop trusting your numbers the moment someone checks.",
   },
   {
     title: "Channel concentration risk",
     modes: ["diagnostic"],
     test: (a) => (a[8] === 1 || a[8] === 2 || a[8] === 4) && a[5] !== 0,
-    text: "If one exchange, one chain, one foundation, or one treasury explains most of your acquisition, you have dependency risk, not GTM durability. See JustLend's single-ecosystem ceiling and Spark's parent-subsidy dependence. A second independent channel is the test of whether this is a strategy or a subsidy.",
+    text: "If one exchange, one chain, one foundation, or one treasury explains most of your acquisition, you depend on it, and your growth is not durable. See JustLend's single-ecosystem ceiling and Spark's parent-subsidy dependence. A second independent channel would show whether you have a strategy or a subsidy.",
   },
   {
     title: "Compliance theater risk",
     modes: ["diagnostic"],
     test: (a) => a[6] === 0 && a[8] !== 4,
-    text: "A compliance-first story without actual wrappers, licenses, counterparties, or sales capacity behind it is branding, not GTM. Ondo and Maple's compliance-first posture is backed by real institutional sales relationships. If you don't have the sales motion yet, the compliance claim is aspirational, not a moat.",
+    text: "A compliance-first story without actual wrappers, licenses, counterparties, or sales capacity behind it is branding, not GTM. Ondo and Maple's compliance-first posture is backed by real institutional sales relationships. If you don't have the sales motion yet, compliance is an aspiration, not a moat.",
   },
 ];
 

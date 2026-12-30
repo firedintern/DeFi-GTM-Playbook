@@ -2,15 +2,15 @@
 
 **GTM & Growth Strategies of the Leading DeFi Protocols**: fifteen protocol case studies, a cross-protocol synthesis, and a condensed playbook for builders. Edition v14, December 2026.
 
-This project looks at how the most successful DeFi protocols went to market and grew, and distills a repeatable playbook from the patterns. It is open source: corrections, updates as protocols evolve, and new case studies are welcome via PR; see [CONTRIBUTING.md](CONTRIBUTING.md).
+This project looks at how the most successful DeFi protocols went to market and grew, and turns the patterns into a playbook you can repeat. It is open source. Corrections, updates as protocols evolve, and new case studies are welcome via PR (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
-**📄 [Download the full playbook as a PDF](https://firedintern.github.io/DeFi-GTM-Playbook/DeFi-GTM-Playbook.pdf)**: every case study, the synthesis, the condensed playbook and the glossary in one file, rebuilt whenever the docs change.
+**[Download the full playbook as a PDF](https://firedintern.github.io/DeFi-GTM-Playbook/DeFi-GTM-Playbook.pdf)**: every case study, the synthesis, the condensed playbook and the glossary in one file, rebuilt whenever the docs change.
 
-**🧭 Try the interactive tools** built on this research, live at [firedintern.github.io/DeFi-GTM-Playbook](https://firedintern.github.io/DeFi-GTM-Playbook/):
+**Try the interactive tools** built on this research at [firedintern.github.io/DeFi-GTM-Playbook](https://firedintern.github.io/DeFi-GTM-Playbook/):
 
-- **[Archetype Finder](https://firedintern.github.io/DeFi-GTM-Playbook/)**: answer 10 questions and get the closest GTM archetype from the case studies, the trap that comes with it, your stage-appropriate playbook steps, and a live DeFiLlama benchmark showing where that pattern sits today. Pre-idea founders get a grounded recommendation instead of a diagnosis. Scoring is fully transparent: see the [matching spec](site/matching-logic.md).
-- **[Compare Archetypes](https://firedintern.github.io/DeFi-GTM-Playbook/compare.html)**: put any two archetypes side by side (wedge, channels, incentive style, the trap each carries) to see the least-obvious distinctions, like Aave vs. Morpho or Maple vs. Ondo.
-- **[Incentive Durability Calculator](https://firedintern.github.io/DeFi-GTM-Playbook/calculator.html)**: model an incentive plan against the playbook's core test, whether it unlocks a loop that survives after rewards stop, or rents mercenary TVL, and get the single highest-leverage fix.
+- **[Archetype Finder](https://firedintern.github.io/DeFi-GTM-Playbook/)**: answer 10 questions and get the closest GTM archetype from the case studies, the trap that comes with it, your stage-appropriate playbook steps, and a live DeFiLlama benchmark showing where that pattern sits today. If you don't have an idea yet, it recommends a starting point instead of a diagnosis. The [matching spec](site/matching-logic.md) shows exactly how it scores.
+- **[Compare Archetypes](https://firedintern.github.io/DeFi-GTM-Playbook/compare.html)**: put any two archetypes side by side (wedge, channels, incentive style, the trap each carries). It helps most with pairs that look alike, like Aave vs. Morpho or Maple vs. Ondo.
+- **[Incentive Durability Calculator](https://firedintern.github.io/DeFi-GTM-Playbook/calculator.html)**: check whether an incentive plan would start a loop that survives after rewards stop or just rent mercenary TVL, and get the one fix that would help most.
 
 All three are static, self-contained pages (no tracking, no external calls beyond the optional live DeFiLlama lookup) that read directly from the case studies below.
 
@@ -28,8 +28,8 @@ All three are static, self-contained pages (no tracking, no external calls beyon
 
 - **[Market snapshot](docs/01-market-snapshot.md)**: the fifteen-protocol set, TVL, and primary GTM motion at a glance.
 - **Case studies** (in `docs/protocols/`): [Aave](docs/protocols/aave.md), [Lido](docs/protocols/lido.md), [Morpho](docs/protocols/morpho.md), [Sky (MakerDAO)](docs/protocols/sky-maker.md), [Spark](docs/protocols/spark.md), [EigenCloud](docs/protocols/eigencloud.md), [Ethena](docs/protocols/ethena.md), [Maple Finance](docs/protocols/maple-finance.md), [JustLend](docs/protocols/justlend.md), [Ondo Finance](docs/protocols/ondo-finance.md), [ether.fi](docs/protocols/etherfi.md), [Uniswap](docs/protocols/uniswap.md), [Curve](docs/protocols/curve.md), [Pendle](docs/protocols/pendle.md), [Hyperliquid](docs/protocols/hyperliquid.md).
-- **[Cross-protocol synthesis](docs/15-synthesis.md)**: the recurring patterns, incentive-architecture quality test, GTM archetype map, and common failure modes.
-- **[Condensed playbook](docs/16-playbook.md)**: the distilled sequence for a new DeFi protocol's GTM.
+- **[Cross-protocol synthesis](docs/15-synthesis.md)**: the recurring patterns, a test for incentive quality, the GTM archetype map, and common failure modes.
+- **[Condensed playbook](docs/16-playbook.md)**: the steps for a new DeFi protocol's GTM, in order.
 - **[Builder's guide](docs/17-builders-guide.md)**: maps common builder situations ("designing a points campaign," "landing a B2B2C embed") to the case studies worth reading.
 - **[Appendix A: methodology](docs/appendix-a-methodology.md)**: protocol selection rationale and the order of sources we trust.
 - **[Appendix B: GTM grammar](docs/appendix-b-glossary.md)**: the mechanics behind the growth loops (LP tokens, looping, LSTs/LRTs, points, veTokenomics, and more), each explained by why it matters for GTM, plus how to read TVL, fees and revenue. Skim this first if you're new to DeFi.
@@ -47,7 +47,7 @@ Three types of statement appear in this document, and they carry different confi
 2. **Time-sensitive metrics**: TVL, supply, revenue, user counts. Accurate at the stated snapshot (29 December 2026 in the market table and updates, July 2026 in older text) or at the cited report date, and will drift. Treat all figures as point-in-time.
 3. **Analytical inference**: interpretation of why a tactic worked. These sit in "GTM lessons" subsections and in the synthesis, and should be read as argued judgment, not fact. Figures that could only be sourced to secondary summaries are marked "reported."
 
-DeFi GTM rarely looks like SaaS GTM. There is usually no sales team at launch. GTM runs through token incentive design, liquidity bootstrapping, integrations (composability as distribution), narrative and category creation, and increasingly B2B2C embedding into exchanges, wallets, and fintech apps. A useful framing: **DeFi GTM is the system a protocol uses to acquire three scarce resources at the same time: users, liquidity, and credibility.**
+DeFi GTM rarely looks like SaaS GTM. There is usually no sales team at launch. Protocols grow through token incentives, liquidity bootstrapping, integrations, narrative and category creation, and increasingly by being embedded in exchanges, wallets, and fintech apps. In this playbook, **DeFi GTM is the system a protocol uses to acquire three scarce resources at the same time: users, liquidity, and credibility.**
 
 ### Limitations and scope
 

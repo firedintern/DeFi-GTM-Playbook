@@ -11,23 +11,23 @@ incentive_style: One retroactive airdrop; grants
 
 ## Founding wedge
 
-Launched November 2018 by Hayden Adams on an Ethereum Foundation grant, Uniswap's AMM replaced order books with a constant-product formula anyone could LP into, and, decisively, **permissionless listing**: every new token could create its own market instantly. That single property made every token launch in the 2020 DeFi summer an act of Uniswap marketing. TVL grew from about $27M to $2.2B during 2020, roughly 80 times ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). Supply-side onboarding became marketing itself.
+Launched November 2018 by Hayden Adams on an Ethereum Foundation grant, Uniswap's AMM replaced order books with a constant-product formula anyone could LP into. What decided it was **permissionless listing**: every new token could create its own market instantly, so every token launch in the 2020 DeFi summer marketed Uniswap. TVL grew from about $27M to $2.2B during 2020, roughly 80 times ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)).
 
 ## GTM & growth levers
 
-- **No token, until attacked.** SushiSwap's August 2020 vampire attack forked the code and used emissions to pull liquidity away. The threat first swelled Uniswap's own TVL, to nearly $2B, as farmers staked its LP tokens. The migration then cut it from $1.58B to $0.53B in one day, 9 to 10 September ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). SushiSwap walked away with about $810M ([Gemini](https://www.gemini.com/cryptopedia/sushiswap-uniswap-vampire-attack)). Uniswap's response, the **UNI airdrop of September 16, 2020** (400 UNI to each of 251,534 past user addresses, [Uniswap](https://blog.uniswap.org/uni)), is arguably the most consequential GTM act in DeFi history. It rewarded loyalty retroactively rather than bribing prospectively, and set the industry's retroactive-airdrop template. TVL passed its pre-migration high within four days, at $2.1B on 20 September ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). UNI liquidity mining started that week too, so the airdrop does not get all the credit.
-- **Out-innovate the forks**: V3's concentrated liquidity shipped under a Business Source License, converting code from a liability into a time-locked moat.
-- **Developer-first ecosystem**: open source, SDKs, grants, and Foundation builder programs mean thousands of external teams extend the protocol. Uniswap still runs no heavy ongoing emissions.
+- **No token, until attacked.** SushiSwap's August 2020 vampire attack forked the code and used emissions to pull liquidity away. The threat first swelled Uniswap's own TVL, to nearly $2B, as farmers staked its LP tokens. The migration then cut it from $1.58B to $0.53B in one day, 9 to 10 September ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). SushiSwap walked away with about $810M ([Gemini](https://www.gemini.com/cryptopedia/sushiswap-uniswap-vampire-attack)). Uniswap's response, the **UNI airdrop of September 16, 2020** (400 UNI to each of 251,534 past user addresses, [Uniswap](https://blog.uniswap.org/uni)), is arguably the most consequential GTM act in DeFi history. It rewarded past loyalty instead of bribing future users, and the rest of the industry copied the format. TVL passed its pre-migration high within four days, at $2.1B on 20 September ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). UNI liquidity mining started that week too, so the airdrop does not get all the credit.
+- **Out-innovate the forks**: V3's concentrated liquidity shipped under a Business Source License. For as long as the license ran, competitors could not simply copy the code.
+- **Developers first**: thanks to open source code, SDKs, grants, and Foundation builder programs, thousands of external teams extend the protocol. Uniswap still runs no heavy ongoing emissions.
 
 ## Distribution channels
 
-Aggregators and wallets routing volume (1inch and others), integrators via the API, the mobile wallet and UniswapX (intent-based routing), and Unichain, its own L2.
+Volume comes from aggregators and wallets (1inch and others), integrators using the API, the mobile wallet, UniswapX (intent-based routing), and Unichain, its own L2.
 
-V4 (January 2025) reframes GTM around developers: hooks turn pools into programmable infrastructure, and two programs push it. The Foundation's Hook Design Lab gives hook teams such as Bunni and Euler technical, GTM and incentive support ([Uniswap Foundation](https://uniswapfoundation.org/blog/ecosystem-update-sept-2025)). A separate DAO-endorsed Growth Program, run by AlphaGrowth, offers co-marketing ([forum](https://gov.uniswap.org/t/rfc-call-to-ecosystem/25209)). This is the shift from passive network effects to **active ecosystem orchestration**: from "the default DEX" to "the programmable liquidity layer," which changes the GTM model from user acquisition to ecosystem design. The UNIfication proposal (passed December 2025) activated fees and a UNI burn, monetizing default status after seven years of free growth. Spot volume was $49.4B in the 30 days to 29 December 2026, about $1.6B a day, and $4.1T all-time ([DefiLlama](https://api.llama.fi/summary/dexs/uniswap)).
+V4 (January 2025) shifts the focus to developers. Hooks make pools programmable, and two programs promote them. The Foundation's Hook Design Lab gives hook teams such as Bunni and Euler technical, GTM and incentive support ([Uniswap Foundation](https://uniswapfoundation.org/blog/ecosystem-update-sept-2025)). A separate DAO-endorsed Growth Program, run by AlphaGrowth, offers co-marketing ([forum](https://gov.uniswap.org/t/rfc-call-to-ecosystem/25209)). Uniswap used to rely on network effects. Now it is **actively building an ecosystem**, moving from "the default DEX" to "the programmable liquidity layer," and from acquiring users to supporting developers. The UNIfication proposal (passed December 2025) activated fees and a UNI burn, so Uniswap began charging for its default status after seven years of free growth. Spot volume was $49.4B in the 30 days to 29 December 2026, about $1.6B a day, and $4.1T all-time ([DefiLlama](https://api.llama.fi/summary/dexs/uniswap)).
 
 ## Update: December 2026
 
-Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+Where the two disagree, trust this section over the text above. [Appendix E](../appendix-e-claim-audit.md) shows how each source was checked.
 
 - **UNIfication passed and executed in December 2025.** The July edition still called it a proposal. It turned on protocol fees and burned 100M UNI from the treasury. The burn went through at about 4:30 UTC on 28 December 2025. The forum post gives 29 December for execution ([governance](https://gov.uniswap.org/t/unification-proposal/25881), [Cointelegraph](https://cointelegraph.com/news/uniswap-executes-100m-uni-burn-after-fee-switch-approval)).
 - **How it works:** fees collect in a contract called TokenJar and can leave only when someone burns UNI through Firepit ([contracts](https://github.com/Uniswap/protocol-fees#ethereum-mainnet-chain-id-1)). Onchain, 116.4M UNI sits at the burn address, so about 16.4M has been burned on top of the one-time 100M ([Appendix D](../appendix-d-onchain-proof.md)).
@@ -37,6 +37,6 @@ Where this section and the text above disagree, this section is newer. How each 
 
 ## GTM lessons (inference)
 
-- Permissionless supply-side onboarding makes your users your BD team.
-- Retroactive rewards beat prospective bribes. They select for real users and create lasting goodwill.
-- Win fork wars with shipping velocity plus licensing, then monetize only after default status is unassailable.
+- If anyone can list without permission, your users do your BD for you.
+- Rewarding past use beats bribing future users. It picks out real users and creates lasting goodwill.
+- Beat forks by shipping faster and licensing your code, and start charging only once nobody can take your default status.

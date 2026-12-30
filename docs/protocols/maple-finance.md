@@ -11,31 +11,31 @@ incentive_style: Points retired; revenue-funded buybacks
 
 ## Founding wedge
 
-Maple launched in 2021 as an onchain **institutional capital market**: undercollateralized loans to vetted trading firms and market makers, arranged through "pool delegates," professional credit underwriters who set terms, staked first-loss capital, and earned management and performance fees. The wedge was real: crypto trading firms had huge borrowing demand and no onchain venue priced for creditworthiness rather than overcollateralization.
+Maple launched in 2021 as an onchain **institutional capital market**, making undercollateralized loans to vetted trading firms and market makers. The loans were arranged by "pool delegates," professional credit underwriters who set terms, staked first-loss capital, and earned management and performance fees. Crypto trading firms wanted to borrow a great deal, and no onchain venue priced loans on creditworthiness instead of overcollateralization.
 
 ## Crisis and rebuild (a GTM lesson in itself)
 
-The 2022 bear market exposed the model. In December 2022, weeks after FTX failed, Orthogonal Trading defaulted on $36M, about 30% of Maple's active loans ([The Block](https://www.theblock.co/post/192097/maple-finance-default-orthogonal-trading)). TVL was already down to $22M ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). The precise GTM reading: **underwriting failure is a GTM failure**. Maple's entire growth loop ran through pool delegates' credibility. Once that broke, the acquisition engine collapsed alongside the balance sheet.
+The 2022 bear market exposed the model. In December 2022, weeks after FTX failed, Orthogonal Trading defaulted on $36M, about 30% of Maple's active loans ([The Block](https://www.theblock.co/post/192097/maple-finance-default-orthogonal-trading)). TVL was already down to $22M ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). For Maple, **underwriting failure was a GTM failure**. Its whole growth loop ran on the pool delegates' credibility, and when that broke, new business collapsed along with the balance sheet.
 
-The response was a full reset: Maple 2.0 re-architected around secured, overcollateralized lending, tighter delegate standards, cash-management pools (T-bill yield onchain, 2023), and a compliance-forward institutional posture. Trust had to be re-earned product-first, and institutional demand returned only once the underwriting and collateral model matched the new risk regime.
+Maple reset completely. Maple 2.0 was rebuilt around secured, overcollateralized lending, tighter delegate standards, cash-management pools (T-bill yield onchain, 2023), and a more compliance-minded institutional posture. The product had to win back trust first, and institutions returned only once the underwriting and collateral model suited the new level of risk.
 
 ## GTM & growth levers
 
-- **Syrup (May 2024): the retail wrapper.** syrupUSDC gives permissionless depositors access to Maple's institutional lending yield. It is the inverse of the DeFi mullet: an institution-first protocol adding a DeFi-native distribution layer ([Maple](https://maple.finance/news/maple-launches-syrup-institutional-yield-unlocked)). Launch used "Drips" points seasons to bootstrap deposits.
-- **Incentive architecture is evolving from broad points to targeted, revenue-backed mechanisms.** In October 2025 token holders voted, with [over 99% in favor](https://gl.app/dao/maple.eth/proposals/0x8151eb49b56770b882e8d9b6affd4a698572fc6eec31001c74bd977f61c84374), to send 25% of protocol revenue to a fund for SYRUP buybacks and end staking rewards ([MIP-019](https://community.maple.finance/t/mip-019-activate-the-ssf-and-sunset-staking/1042), [crypto.news](https://crypto.news/maple-finance-end-syrup-staking-mip-019-vote-2025/)). Maple also said it would phase out Drips at the end of 2025 for more targeted incentives ([Maple](https://maple.finance/insights/syrupusdc-and-syrupusdt-built-for-scale)). This is a textbook transition from the points era to revenue-backed, deflationary GTM.
-- **Segment expansion**: BTC yield products, trade-finance and energy-finance diversification, and geographic push into APAC, LATAM, and Europe (per Maple's roadmap; reported).
+- **Syrup (May 2024): the retail wrapper.** syrupUSDC gives permissionless depositors access to Maple's institutional lending yield. This is the DeFi mullet in reverse: an institution-first protocol adding DeFi-native distribution ([Maple](https://maple.finance/news/maple-launches-syrup-institutional-yield-unlocked)). Launch used "Drips" points seasons to bootstrap deposits.
+- **Incentives moved from broad points to targeted, revenue-backed ones.** In October 2025 token holders voted, with [over 99% in favor](https://gl.app/dao/maple.eth/proposals/0x8151eb49b56770b882e8d9b6affd4a698572fc6eec31001c74bd977f61c84374), to send 25% of protocol revenue to a fund for SYRUP buybacks and end staking rewards ([MIP-019](https://community.maple.finance/t/mip-019-activate-the-ssf-and-sunset-staking/1042), [crypto.news](https://crypto.news/maple-finance-end-syrup-staking-mip-019-vote-2025/)). Maple also said it would phase out Drips at the end of 2025 for more targeted incentives ([Maple](https://maple.finance/insights/syrupusdc-and-syrupusdt-built-for-scale)). Maple is a textbook case of moving from points to deflationary buybacks funded by revenue.
+- **New segments**: BTC yield products, trade and energy finance, and a push into APAC, LATAM, and Europe (per Maple's roadmap; reported).
 
 ## Scale (time-sensitive, 2025-2026)
 
-The rebuild shows up in the numbers, but label them carefully. Figures above $4B are **Maple's self-reported AUM**, which includes offchain loan-book value. DefiLlama's TVL is far lower. Do not use the two interchangeably. On DefiLlama, TVL went from $265M on 1 January 2025 to $2.5B at year-end, about 9x, and revenue from $2.8M in 2024 to $12.4M in 2025 ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). Lifetime originations passed $25B by September 2026 ([Alea](https://alearesearch.io/reports/benchmark/maple-q3-2026)).
+The rebuild shows up in the numbers, but there are two sets of them. Figures above $4B are **Maple's self-reported AUM**, which includes offchain loan-book value. DefiLlama's TVL is far lower. The two are not interchangeable. On DefiLlama, TVL went from $265M on 1 January 2025 to $2.5B at year-end, about 9x, and revenue from $2.8M in 2024 to $12.4M in 2025 ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). Lifetime originations passed $25B by September 2026 ([Alea](https://alearesearch.io/reports/benchmark/maple-q3-2026)).
 
 ## Distribution channels
 
-Direct institutional BD (borrower and lender relationships; the closest thing to a classic sales motion in this report). **Pool delegates as GTM nodes, beyond underwriting**: each delegate brings its own borrower network and LP base, so Maple grows through delegates' franchises rather than only through the core team. And syrupUSDC/syrupUSDT integrations across DeFi (Pendle markets, money-market collateral listings) for retail reach.
+Maple sells directly to institutional borrowers and lenders, the closest thing to a classic sales motion in this report. **Pool delegates also bring in business**: each has its own borrower network and LP base, so growth does not depend only on the core team. Retail comes through syrupUSDC and syrupUSDT integrations across DeFi (Pendle markets, money-market collateral listings).
 
 ## Update: December 2026
 
-Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
+Where the two disagree, trust this section over the text above. [Appendix E](../appendix-e-claim-audit.md) shows how each source was checked.
 
 - **The ~25% buyback is out of date.** MIP-021, live since 13 July 2026, pays 10%, 20% or 30% of monthly revenue depending on whether it is under $1.5M, up to $2M, or above ([Maple](https://maple.finance/insights/maple-q3-ecosystem-update)). Q3 buybacks came to 13.6% of revenue ([Alea](https://alearesearch.io/reports/benchmark/maple-q3-2026)), and the November round was $132,832, or 10% ([Phemex](https://phemex.com/news/article/maple-finance-buys-back-132k-worth-of-syrup-with-10-of-november-revenue-106121)). The rate also drops when revenue does, so support weakens in the months it is most needed.
 - **AUM and TVL are now 2.7x apart.** Maple reported $4.73B AUM and $4.4M of revenue for Q3 ([Maple](https://maple.finance/insights/maple-q3-ecosystem-update)). DefiLlama shows $1.78B on 29 December ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). Dates and scope both differ.
@@ -43,7 +43,7 @@ Where this section and the text above disagree, this section is newer. How each 
 
 ## GTM lessons (inference)
 
-- Credit protocols sell underwriting, and underwriting failures are GTM catastrophes. Risk management is the growth strategy.
+- Credit protocols sell underwriting, so an underwriting failure is a GTM catastrophe. Risk management is the growth strategy.
 - An institution-first protocol can add retail distribution later via a wrapped product (Syrup). The mullet works in both directions.
-- Revenue-funded buybacks are the credible version of "token value accrual," and therefore a retention tool. Maple is the clearest quantitative example in this set of the shift from points to revenue-backed incentives.
+- Buybacks funded by revenue are the credible version of "token value accrual," which makes them a retention tool. Maple is the clearest quantitative example in this set of the shift from points to revenue-backed incentives.
 - A rules-based buyback is more credible than a promised percentage, because holders can predict it. It is also procyclical, so do not sell it as a floor.

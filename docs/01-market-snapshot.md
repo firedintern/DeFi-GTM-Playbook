@@ -2,7 +2,7 @@
 
 **Global context.** DeFi TVL dropped to [$55.8B on 6 December 2026](https://api.llama.fi/v2/historicalChainTvl), the lowest since February 2024, from a peak of $166.8B on 7 October 2025. ETH's price fell hard over the same period, so much of the drop is repricing and not withdrawals. The latest reading on the same DefiLlama series is $59.7B. The July edition quoted $130-180B, which does not match that series ($71.5B in mid-July).
 
-The case for this protocol set has not changed: TVL and revenue are concentrated, and sustainable fees come from lending, liquid staking, and stablecoin/RWA rails rather than long-tail yield farms (inference; fees by product are in the [raw data](../data/snapshots/2026-12-29-defillama.csv)).
+The reasons for choosing these protocols have not changed: TVL and revenue are concentrated, and sustainable fees come from lending, liquid staking, and stablecoin/RWA rails rather than long-tail yield farms (inference; fees by product are in the [raw data](../data/snapshots/2026-12-29-defillama.csv)).
 
 | Protocol | Category | TVL 10 Jul 2026 | TVL 29 Dec 2026 | Change | Peak | Primary GTM motion | Signature tactic |
 |---|---|---|---|---|---|---|---|
@@ -22,7 +22,7 @@ The case for this protocol set has not changed: TVL and revenue are concentrated
 | [Curve](protocols/curve.md) | DEX (stableswap) | $1.2B | $0.89B | -28% | $24.3B (2022-01) | Incentive-market GTM | veCRV gauges; Curve Wars / CVX |
 | [Pendle](protocols/pendle.md) | Yield tokenization | $1.0B | $0.47B | -54% | $13.4B (2025-09) | Meta-yield venue GTM | PT/YT; rides everyone's points |
 
-**How to read this.** Both dates use DefiLlama's own history for each protocol, which removes overlap between a protocol's products and leaves out borrowed funds. Changes include token price moves.
+Both dates use DefiLlama's own history for each protocol, which removes overlap between a protocol's products and leaves out borrowed funds. Changes include token price moves.
 
 **Some July figures were on a different basis.** The July edition showed Aave at $23.3B, Morpho at $10.8B and Maple at $4.1B. For Aave, that matches TVL plus borrowed funds ($12.8B + $10.3B). The other two look like the same issue. Use this table instead.
 
