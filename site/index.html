@@ -110,6 +110,8 @@
   }
   .masthead .dateline a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--rule-strong); }
   .masthead .dateline a:hover { color: var(--ink); }
+  .getpdf { margin: 14px 0 0; font-size: .92rem; font-weight: 500; }
+  .getpdf a { color: var(--accent); }
   .lede { color: var(--ink-2); font-size: 1.0rem; line-height: 1.62; margin: 18px 0 0; max-width: 60ch; }
 
   /* ── Progress ─────────────────────────────────────────── */
@@ -280,7 +282,7 @@
     }
     * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
     body { font-size: 11pt; }
-    .theme-toggle, .actions, .progress-wrap, .nav { display: none !important; }
+    .theme-toggle, .getpdf, .actions, .progress-wrap, .nav { display: none !important; }
     .wrap { max-width: 100%; padding: 0; }
     .masthead { padding-top: 0; }
     .lede { display: none; }               /* the lede is instructional, not part of the memo */
@@ -309,6 +311,7 @@
     If you are pre-idea, it recommends a starting archetype grounded in the access you have
     today, not what sounds appealing. Scoring is transparent and traces to the
     <a id="ledeRepo" href="#" target="_blank" rel="noopener">published research</a>.</p>
+    <p class="getpdf"><a href="DeFi-GTM-Playbook.pdf" download>Download the full playbook (PDF)</a></p>
   </header>
 
   <div class="progress-wrap" id="progressWrap">
@@ -322,6 +325,7 @@
     <p class="disclaimer">Research for strategy purposes, not investment advice. Every match is
     transparent and traces to the case studies it was derived from.</p>
     <p class="links-row">
+      <a href="DeFi-GTM-Playbook.pdf" download>Playbook PDF</a> &nbsp;·&nbsp;
       <a href="compare.html">Compare archetypes</a> &nbsp;·&nbsp;
       <a href="calculator.html">Incentive durability</a> &nbsp;·&nbsp;
       <a id="specLink" href="#" target="_blank" rel="noopener">Scoring methodology</a> &nbsp;·&nbsp;

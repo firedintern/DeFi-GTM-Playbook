@@ -13,7 +13,7 @@ Added in the December 2026 edition. Sources are linked inline, and [Appendix E](
 
 ## Founding wedge
 
-Traders wanted the speed of a centralized exchange without handing over custody. Hyperliquid's answer was to build a blockchain around one application: a fully on-chain order book for perpetual futures.
+Traders wanted the speed of a centralized exchange without handing over custody. Hyperliquid's answer was to build a blockchain around one application: a fully onchain order book for perpetual futures.
 
 The team were market makers first. They ran proprietary crypto trading from 2020, moved into DeFi in mid-2022, and found the existing venues slow and badly designed ([docs](https://hyperliquid.gitbook.io/hyperliquid-docs/about-hyperliquid/core-contributors)). They fixed the product they had been trading against.
 
@@ -58,7 +58,7 @@ HIP-3 changed what the exchange is. It went from about 2% of volume at the start
 **Still open**
 
 - DefiLlama shows trade[XYZ] open interest at about half of what Hyperliquid's API gives ($2.3B against $4.5B). The reason was not found.
-- Current market share. Against centralized exchanges, The Block put it at a record 6.63% of monthly perp volume in May 2026 ([The Block](https://www.theblock.co/post/403384/hyperliquid-record-share-global-perps-market-hip-3-tops-62-billion-monthly-volume)). For on-chain perps alone, published 2026 figures range from 44% to over 70%, so none is quoted here as fact.
+- Current market share. Against centralized exchanges, The Block put it at a record 6.63% of monthly perp volume in May 2026 ([The Block](https://www.theblock.co/post/403384/hyperliquid-record-share-global-perps-market-hip-3-tops-62-billion-monthly-volume)). For onchain perps alone, published 2026 figures range from 44% to over 70%, so none is quoted here as fact.
 - How much volume arrives through third-party front ends.
 
 ## GTM lessons (inference)

@@ -27,13 +27,13 @@ This is not a full DeFi glossary. It covers only the mechanics that drive the gr
 
 - **Yield farming.** Doing things in DeFi (LPing, lending, staking) for rewards. The bootstrap engine; the strategic question is always whether the rewards create durable loops or rent mercenary capital.
 - **Liquidity mining (LM).** Emitting tokens to LPs or lenders based on capital supplied. Era 1 of the [incentive stack](15-synthesis.md#the-evolution-of-the-incentive-stack): effective but mercenary unless anchored to real yield or a safety brand.
-- **Points programs / seasons.** Off-chain points accrued for behaviors (depositing, looping, referring) over defined seasons, later converted to tokens via airdrop. Era 2: lets teams tune incentives toward high-value behaviors before committing token supply.
+- **Points programs / seasons.** Offchain points accrued for behaviors (depositing, looping, referring) over defined seasons, later converted to tokens via airdrop. Era 2: lets teams tune incentives toward high-value behaviors before committing token supply.
 - **Retroactive airdrop.** Token distribution to past users based on historical activity ([Uniswap](protocols/uniswap.md)'s 400 UNI). Selects for real users and creates goodwill instead of bribing prospective mercenaries.
 
 ## B.5 RWAs, stablecoins, and savings
 
 - **Stablecoin.** A token holding stable value, fiat-backed (USDC, USDS) or synthetic (USDe). The central rails of DeFi; being the default unit of account is one of the deepest moats.
-- **Real-world assets (RWAs).** Off-chain assets (T-bills, credit) tokenized onchain. RWA yield funds sustainable incentives ([Sky](protocols/sky-maker.md)'s DSR, [Spark](protocols/spark.md), [Ondo](protocols/ondo-finance.md), USDtb), underpinning Era 3.
+- **Real-world assets (RWAs).** Offchain assets (T-bills, credit) tokenized onchain. RWA yield funds sustainable incentives ([Sky](protocols/sky-maker.md)'s DSR, [Spark](protocols/spark.md), [Ondo](protocols/ondo-finance.md), USDtb), underpinning Era 3.
 - **Savings rate / savings vault.** Protocol-set yield on holding a stablecoin (DSR, sUSDS, sGHO). A monetary GTM lever: it drives stablecoin demand and stickiness directly.
 
 ## B.6 Governance, tokenomics, and bribes
@@ -48,7 +48,7 @@ Most data disputes about DeFi are two people using one word for two things. This
 
 - **TVL.** Assets sitting in a protocol, net of what has been borrowed out. It is a balance on a date, so never add TVL across dates. It also moves with token prices: compare in ETH or units before calling a rise "growth" ([EigenCloud](protocols/eigencloud.md)).
 - **Deposits (or supplied).** Usually includes funds that were then lent out, so it is larger than TVL. [Aave](protocols/aave.md) ended 2025 with $55B of deposits and $30.5B of TVL.
-- **AUM.** Whatever the issuer decides to count, often including off-chain loans ([Maple](protocols/maple-finance.md)). Not comparable with TVL.
+- **AUM.** Whatever the issuer decides to count, often including offchain loans ([Maple](protocols/maple-finance.md)). Not comparable with TVL.
 - **Fees, revenue, holder revenue.** Fees are everything users pay. Revenue is the part the protocol keeps after paying lenders, LPs and stakers. Holder revenue is the part that reaches token holders through buybacks, burns or payouts. [Morpho](protocols/morpho.md) has $37.8M of monthly fees and no revenue. [Sky](protocols/sky-maker.md) made $187M of revenue in a year and passed on $57M.
 - **Minted and circulating supply.** A stablecoin contract can hold tokens nobody has borrowed. crvUSD shows 2.02B minted and $187M circulating ([Curve](protocols/curve.md)).
 - **Volume and open interest.** Volume is a flow over a period. Open interest is a balance at a moment. For trading venues, both say more than TVL ([Hyperliquid](protocols/hyperliquid.md)).

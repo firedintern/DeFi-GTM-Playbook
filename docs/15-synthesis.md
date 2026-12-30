@@ -4,8 +4,8 @@
 
 Three eras are visible across these fifteen stories.
 
-- **Era 1, liquidity mining (2020–21)**: Compound-style emissions, adopted by Aave and countered by Uniswap's retroactive airdrop. Effective but mercenary.
-- **Era 2, points and seasons (2023–25)**: Ethena, EigenLayer, ether.fi, Spark, and Maple's Syrup ran pre-token point campaigns: deferred, off-balance-sheet, expectation-priced incentives tuned toward high-value behaviors before committing token supply.
+- **Era 1, liquidity mining (2020-21)**: Compound-style emissions, adopted by Aave and countered by Uniswap's retroactive airdrop. Effective but mercenary.
+- **Era 2, points and seasons (2023-25)**: Ethena, EigenLayer, ether.fi, Spark, and Maple's Syrup ran pre-token point campaigns: deferred, off-balance-sheet, expectation-priced incentives tuned toward high-value behaviors before committing token supply.
 - **Era 3, revenue-backed and embedded growth (2025 onward)**: Sky's RWA-funded savings rates, Aave's sGHO, Maple's revenue-funded buybacks and Drips retirement, and B2B2C integrations. Incentives funded by real cash flow, distribution through platforms rather than campaigns.
 
 ## What changed by December 2026
@@ -46,7 +46,7 @@ A related lens: incentive quality is inseparable from which risk rung the yield 
 | [Uniswap](protocols/uniswap.md) | Permissionless AMM | Developer platform | Aggregators, API, hooks, own chain/L2 | One retroactive airdrop; grants |
 | [Curve](protocols/curve.md) | Stable-asset AMM | Incentive marketplace (ve) | Pool integrations; bribe market | Gauge-directed emissions |
 | [Pendle](protocols/pendle.md) | Yield tokenization (PT/YT) | Meta-yield venue | Collateral listings; issuer campaigns | Rides others' points; vePENDLE to sPENDLE |
-| [Hyperliquid](protocols/hyperliquid.md) | On-chain order book at exchange speed | Owned venue, opened to builders | Own app; wallets (builder codes); HIP-3 deployers | Points, one airdrop; fee-funded buybacks |
+| [Hyperliquid](protocols/hyperliquid.md) | Onchain order book at exchange speed | Owned venue, opened to builders | Own app; wallets (builder codes); HIP-3 deployers | Points, one airdrop; fee-funded buybacks |
 
 ## Recurring strategic patterns
 
@@ -56,7 +56,7 @@ A related lens: incentive quality is inseparable from which risk rung the yield 
 - **Default-asset network effects are the deepest moat, and the most fragile to self-inflicted damage** (DAI outliving its own replacement; stETH's and UNI's endurance).
 - **Category creation compresses CAC to zero** (EigenLayer, Ethena), but narrative TVL churns when yields normalize. Corollary: yield engines built on cyclical sources (funding-rate basis for Ethena, points expectations for EigenLayer) need structural hedges. Ethena's TradFi wrappers (iUSDe, USDtb) are best read as GTM risk hedges, not expansion moves. Its planned Converge chain never launched.
 - **Capital as GTM** (Spark, Keel; JustLend by sponsorship): seeded liquidity and honored rates beat advertised APYs. Sustainable only when backed by parent revenue. Ecosystem sponsorship (JustLend) is the same pattern with a chain, not a protocol, as the parent.
-- **Institutionalization is a distribution upgrade, not a separate category.** In most cases the product barely changes; the access path does. Custody workflows (Lido–Anchorage), permissioned wrappers (Aave Horizon, Ethena iUSDe), compliance-native design (Ondo, Maple). Custody, governance controls, and reporting standards are the new distribution rails.
+- **Institutionalization is a distribution upgrade, not a separate category.** In most cases the product barely changes; the access path does. Custody workflows (Lido and Anchorage), permissioned wrappers (Aave Horizon, Ethena iUSDe), compliance-native design (Ondo, Maple). Custody, governance controls, and reporting standards are the new distribution rails.
 - **Trust is a growth asset, and decentralization is part of it.** Surviving cycles without a major exploit compounds into distribution power (Uniswap, Maker). Aave belonged on this list until April 2026, when bad collateral from Kelp left it with a nine-figure shortfall. Underwriting failure is the converse proof (Maple 2022). Proactive decentralization (Lido DVT/CSM, dual governance) defuses the concentration critiques that cap institutional adoption.
 - **Escape velocity requires a second act.** Uniswap to Unichain/hooks, ether.fi to neobanking, Aave to consumer app plus stablecoin, Maple to retail Syrup. Category leadership decays; winners re-platform from strength. EigenLayer to cloud is the counterexample: the second act never found paying demand and is being wound down.
 - **Win the venue, then rent out its edges.** [Hyperliquid](protocols/hyperliquid.md) built one deep order book, then let wallets own the front end and deployers own the listings, each paid from the flow they bring. [Morpho](protocols/morpho.md) runs the same split with curators. The catch is concentration: one deployer holds 98% of Hyperliquid's builder-made open interest.

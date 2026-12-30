@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Re-run the playbook's on-chain checks against any Ethereum JSON-RPC endpoint.
+"""Re-run the playbook's onchain checks against any Ethereum JSON-RPC endpoint.
 
 Usage:
     python3 scripts/verify_onchain.py                      # latest block, print only

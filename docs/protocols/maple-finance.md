@@ -25,9 +25,9 @@ The response was a full reset: Maple 2.0 re-architected around secured, overcoll
 - **Incentive architecture is evolving from broad points to targeted, revenue-backed mechanisms.** In October 2025 token holders voted to send 25% of protocol revenue to a fund for SYRUP buybacks and end staking rewards ([MIP-019](https://community.maple.finance/t/mip-019-activate-the-ssf-and-sunset-staking/1042), [crypto.news](https://crypto.news/maple-finance-end-syrup-staking-mip-019-vote-2025/)). Maple also said it would phase out Drips at the end of 2025 for more targeted incentives ([Maple](https://maple.finance/insights/syrupusdc-and-syrupusdt-built-for-scale)). This is a textbook transition from the points era to revenue-backed, deflationary GTM.
 - **Segment expansion**: BTC yield products, trade-finance and energy-finance diversification, and geographic push into APAC, LATAM, and Europe (per Maple's roadmap; reported).
 
-## Scale (time-sensitive, 2025–2026)
+## Scale (time-sensitive, 2025-2026)
 
-The rebuild shows up in the numbers, but label them carefully. Figures above $4B are **Maple's self-reported AUM**, which includes off-chain loan-book value. DefiLlama's TVL is far lower. Do not use the two interchangeably. On DefiLlama, TVL went from $265M on 1 January 2025 to $2.5B at year-end, about 9x, and revenue from $2.8M in 2024 to $12.4M in 2025 ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). Lifetime originations passed $25B by September 2026 ([Alea](https://alearesearch.io/reports/benchmark/maple-q3-2026)).
+The rebuild shows up in the numbers, but label them carefully. Figures above $4B are **Maple's self-reported AUM**, which includes offchain loan-book value. DefiLlama's TVL is far lower. Do not use the two interchangeably. On DefiLlama, TVL went from $265M on 1 January 2025 to $2.5B at year-end, about 9x, and revenue from $2.8M in 2024 to $12.4M in 2025 ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). Lifetime originations passed $25B by September 2026 ([Alea](https://alearesearch.io/reports/benchmark/maple-q3-2026)).
 
 ## Distribution channels
 
