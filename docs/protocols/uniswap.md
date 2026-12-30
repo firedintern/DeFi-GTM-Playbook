@@ -34,6 +34,7 @@ Where the two disagree, trust this section over the text above. [Appendix E](../
 - **It earns real money now.** DefiLlama tracks $6.3M of protocol revenue in the past 30 days, mostly from V3 ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
 - **Fees expanded in stages**: eight more networks in February 2026 and many V4 pools in July, per secondary coverage. No official post was found, though the V4 fee contracts are listed in the repo above.
 - **V4 is close to V3.** V4 holds $0.92B and V3 $1.13B ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
+- **The app became a place to launch and list assets.** Since June 2026 any team can set up a token auction in the web app. Aztec raised $59M from over 17,000 bidders with the same auction contracts in November 2025 ([Uniswap Labs](https://www.aol.com/articles/uniswap-labs-launches-auction-creation-192900000.html)). 430+ of Ondo's tokenized stocks and ETFs were live in Uniswap's apps by July ([Uniswap Labs](https://uniswap.substack.com/p/building-with-rwas)).
 
 ## GTM lessons (inference)
 

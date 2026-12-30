@@ -64,6 +64,31 @@ These were in the first December draft, written from search extracts.
 | Sky | The flagged share of PSM volume was 0.03% | Sky did say 0.03%, but its risk adviser said under 0.06%, and $518M of $968B is 0.054% |
 | Aave | A vote sent all Aave-branded revenue to the DAO | That is the framework. The binding April vote approved the funding for Aave Labs |
 
+## Launches the first draft missed
+
+The first December pass checked existing claims and numbers. It did not search each protocol for new products, so it missed launches. A reader spotted Ethena Pay on 30 December, although it was already a row in [our own snapshot](../data/snapshots/2026-12-29-defillama.csv). All 15 protocols were then searched for launches and deals.
+
+| Where | Added |
+|---|---|
+| Ethena | Ethena Pay, the Wirex deal, Tether's planned investment |
+| Aave | Aave App |
+| Lido | Lido Lend, swaps, newer stVaults figure |
+| Morpho | Robinhood Earn, vault access to Midnight |
+| Spark, Sky | FX Layer, Grove's facility with Galaxy |
+| EigenCloud | Darkbloom |
+| Maple | syrupUSDC on Arc, syrupUSDG |
+| JustLend | SBM V2, rebrand |
+| Ondo | December memorandums in Asia, Uniswap listing |
+| ether.fi | Stocks, metals and portfolio loans |
+| Uniswap | Auctions, tokenized stocks |
+| Curve | LlamaLend V2 |
+| Pendle | Nothing new found beyond its Q4 update |
+| Hyperliquid | HIP-4, HYPE ETFs |
+
+**Opened:** every page linked for these items. Many are secondary coverage, because Ethena's blog showed no posts to an automated reader and several news sites refused. The terms of Tether's investment come from Ethena's post as quoted by CoinJournal. The search favored large English-language news, so smaller launches may still be missing.
+
+The maintainer then researched seven open questions, and each answer was checked against a source. That settled three: Lido's 2027 votes passed, Aave's buybacks are still paused, and outside builders can launch HIP-4 markets with a 500,000 HYPE stake. An early report of 1,000,000 HYPE was out of date.
+
 ## Older claims, checked in the final review
 
 The July text had almost no links. On 29 December each data claim in it was tested against DefiLlama's history, a primary source or news coverage, then linked, corrected or removed. The past values are saved in [history checks](../data/snapshots/2026-12-29-history-checks.csv), and `python3 scripts/check_history.py` rebuilds them.
@@ -152,13 +177,13 @@ The case study is new in this edition. **Opened:** every linked page, including 
 
 | Where | Question |
 |---|---|
-| Aave | Have AAVE buybacks resumed since the April pause? |
+| Ethena | Who pays for Ethena Pay's reward boost, and how many people use it? Ethena has not disclosed either |
+| Ethena | How large is Tether's planned investment, and when does it close? Not disclosed |
 | Aave | Is there an official Merit retirement post? |
-| EigenCloud | Did the Protocol Council approve ELIP-21? |
+| EigenCloud | Will the Protocol Council approve ELIP-21? Still a draft at the end of December |
 | Sky | How much of Keel's $500M was actually deployed? |
 | Maple | Why does the syrupUSDC contract show $641M when coverage says $2.36B? |
 | Sky | Why does Sky report $9.70B USDS at Q3 when DefiLlama shows $6.67B? |
-| Lido | Did the December 2026 vote on the 2027 plan pass? |
 | Hyperliquid | Why is trade[XYZ] open interest $4.5B on Hyperliquid's API and $2.3B on DefiLlama? |
 | Spark | Is the $170M revenue figure gross income before Sky's share? |
 
