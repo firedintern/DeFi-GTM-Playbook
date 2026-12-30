@@ -16,9 +16,15 @@ This project is an open-source playbook on DeFi go-to-market and growth strategy
 2. Open the source and check that it supports the number, the date and the wording.
 3. Open a PR. If it holds, change the evidence label to **Opened**. If it does not, fix the claim and add a row under Corrections.
 
-If a contract can settle it, add an [on-chain check](docs/appendix-d-onchain-proof.md#add-a-check) instead. That beats any article.
+If a contract can settle it, add an [onchain check](docs/appendix-d-onchain-proof.md#add-a-check) instead. That beats any article.
 
 If a claim is about a past TVL, supply or revenue figure, `python3 scripts/check_history.py` shows how to read it from DefiLlama's free API.
+
+## Style
+
+- Write "onchain" and "offchain", with no hyphen.
+- No em dashes or en dashes. Use a comma, a colon or a new sentence, and a plain hyphen in ranges (2020-21).
+- The PDF is built from `docs/` on every deploy. To preview it, run `pip install markdown-it-py==3.0.0` and `python3 scripts/build_pdf.py`.
 
 ## How to cite
 

@@ -46,7 +46,7 @@ Aave's channel mix today:
 
 The strategic read: Aave is competing to become the default credit substrate for third-party interfaces, not a destination app.
 
-## Current phase (2025–2026)
+## Current phase (2025-2026)
 
 2025 was Aave's best year: deposits peaked at $75B and ended the year at $55B ([Aave](https://aave.com/blog/aave-2025-recap)). Deposits count borrowed funds; TVL does not, and it ended 2025 at $30.5B ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). GHO, the native stablecoin, changes the economics of distribution: Aave keeps the interest on GHO loans instead of a slice of it, and sGHO savings holds part of the supply as sticky deposits. Owning the monetary asset lets Aave fund incentives and retention from margin instead of treasury.
 
@@ -57,7 +57,7 @@ Horizon (August 2025, with VanEck, Circle, Ripple, WisdomTree, Securitize and ot
 Where this section and the text above disagree, this section is newer. How each source was checked: [Appendix E](../appendix-e-claim-audit.md).
 
 - **The KelpDAO exploit is the biggest omission in the July edition.** On 18 April 2026 an attacker drained 116,500 rsETH (~$292M) from Kelp's LayerZero bridge with a forged message and borrowed real assets against it on Aave ([The Block](https://www.theblock.co/post/398204/kelp-dao-shifts-blame-layerzero)). Aave's own contracts were not reported as broken. The collateral it had listed was. Aave's first report modeled $123.7M or $230.1M of bad debt, depending on how Kelp shared the loss (The Block).
-- **The debt is still being cleared.** On 26 December 2026 the DAO passed Proposal 565, committing up to 39,639 ETH (~$63M) from its treasury. Reported remaining shortfall: 52,964 WETH on Ethereum Core and about 29,835 WETH on Arbitrum. The approved amount covers about 75% of the Ethereum gap and nothing on Arbitrum. The spend would leave roughly $31M in the treasury, by one delegate's estimate ([Forklog](https://forklog.com/en/aave-dao-approves-up-to-63m-to-cover-debts-after-kelp-hack/), [Forex Crunch](https://www.forexcrunch.com/blog/2026/12/29/aave-dao-39639-eth-kelp-exploit-bad-debt/)). The Ethereum figure is confirmed on-chain: the pool itself records a deficit of 52,964 WETH ([Appendix D](../appendix-d-onchain-proof.md)).
+- **The debt is still being cleared.** On 26 December 2026 the DAO passed Proposal 565, committing up to 39,639 ETH (~$63M) from its treasury. Reported remaining shortfall: 52,964 WETH on Ethereum Core and about 29,835 WETH on Arbitrum. The approved amount covers about 75% of the Ethereum gap and nothing on Arbitrum. The spend would leave roughly $31M in the treasury, by one delegate's estimate ([Forklog](https://forklog.com/en/aave-dao-approves-up-to-63m-to-cover-debts-after-kelp-hack/), [Forex Crunch](https://www.forexcrunch.com/blog/2026/12/29/aave-dao-39639-eth-kelp-exploit-bad-debt/)). The Ethereum figure is confirmed onchain: the pool itself records a deficit of 52,964 WETH ([Appendix D](../appendix-d-onchain-proof.md)).
 - **Almost half of TVL was gone in a week.** It went from $26.4B on 18 April to $14.3B on 24 April. It has been roughly flat since July: $12.8B on 10 July, $13.9B now ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)).
 - **The $23.3B in the July edition was not TVL.** On 10 July DefiLlama showed $12.8B of TVL and $10.3B borrowed. The published figure matches the two added together.
 - **Three core contributors left in one spring.** BGD Labs announced its exit in February, the Aave Chan Initiative in March ([The Block](https://www.theblock.co/news/defi/2026-03-03-aave-chan-initiative-marc-zeller-leave-governance-tensions-391872)), and risk manager Chaos Labs in April ([Tiger Research](https://reports.tiger-research.com/p/is-chaos-labs-exit-the-privatization-eng)).
@@ -71,5 +71,5 @@ Where this section and the text above disagree, this section is newer. How each 
 - Kill a failing model fast. The pivot, not the ICO, created the company.
 - In financial products, safety is a brand. Invest in it structurally (Safety Module), not rhetorically.
 - Grow margin by owning the money leg (GHO) once you own the flow.
-- The largest growth channel in 2025–2026 DeFi is other people's front ends.
+- The largest growth channel in 2025-2026 DeFi is other people's front ends.
 - Listing collateral is a partnership, and you inherit the partner's weakest link. Aave's safety brand took its worst hit from someone else's bridge configuration.

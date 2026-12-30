@@ -4,6 +4,8 @@
 
 This project looks at how the most successful DeFi protocols went to market and grew, and distills a repeatable playbook from the patterns. It is open source: corrections, updates as protocols evolve, and new case studies are welcome via PR; see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+**📄 [Download the full playbook as a PDF](https://firedintern.github.io/DeFi-GTM-Playbook/DeFi-GTM-Playbook.pdf)**: every case study, the synthesis, the condensed playbook and the glossary in one file, rebuilt whenever the docs change.
+
 **🧭 Try the interactive tools** built on this research, live at [firedintern.github.io/DeFi-GTM-Playbook](https://firedintern.github.io/DeFi-GTM-Playbook/):
 
 - **[Archetype Finder](https://firedintern.github.io/DeFi-GTM-Playbook/)**: answer 10 questions and get the closest GTM archetype from the case studies, the trap that comes with it, your stage-appropriate playbook steps, and a live DeFiLlama benchmark showing where that pattern sits today. Pre-idea founders get a grounded recommendation instead of a diagnosis. Scoring is fully transparent: see the [matching spec](site/matching-logic.md).
@@ -17,7 +19,7 @@ All three are static, self-contained pages (no tracking, no external calls beyon
 - **New case study: [Hyperliquid](docs/protocols/hyperliquid.md)**, the first perpetuals exchange in the set.
 - **Every case study has a December 2026 update** with claims linked to their sources.
 - **[Claim audit](docs/appendix-e-claim-audit.md)**: what the July edition got wrong, what is still open, and how each claim was checked.
-- **[On-chain proof](docs/appendix-d-onchain-proof.md)**: claims you can re-check against Ethereum with one command.
+- **[Onchain proof](docs/appendix-d-onchain-proof.md)**: claims you can re-check against Ethereum with one command.
 - **[Raw data](data/snapshots/)**: the dataset behind the TVL table.
 
 **Want to help?** Most data claims now link to a source, and the [claim audit](docs/appendix-e-claim-audit.md#older-claims-checked-in-the-final-review) says which of those links still need someone to open them. Pick one, find a source, and [confirm or correct the claim](CONTRIBUTING.md#verify-a-claim).
@@ -32,7 +34,7 @@ All three are static, self-contained pages (no tracking, no external calls beyon
 - **[Appendix A: methodology](docs/appendix-a-methodology.md)**: protocol selection rationale and the order of sources we trust.
 - **[Appendix B: GTM grammar](docs/appendix-b-glossary.md)**: the mechanics behind the growth loops (LP tokens, looping, LSTs/LRTs, points, veTokenomics, and more), each explained by why it matters for GTM, plus how to read TVL, fees and revenue. Skim this first if you're new to DeFi.
 - **[Appendix C: the risk ladder](docs/appendix-c-risk-ladder.md)**: why APY alone is not a GTM metric, an eight-rung risk taxonomy (adapted from Re7 Capital) from native staking to basis trading, and which case studies sit on which rung.
-- **[Appendix D: on-chain proof](docs/appendix-d-onchain-proof.md)**: contract reads that back specific claims, and a script to repeat them.
+- **[Appendix D: onchain proof](docs/appendix-d-onchain-proof.md)**: contract reads that back specific claims, and a script to repeat them.
 - **[Appendix E: claim audit](docs/appendix-e-claim-audit.md)**: corrections, confirmations and open questions.
 
 ## Methodology and how to read claims

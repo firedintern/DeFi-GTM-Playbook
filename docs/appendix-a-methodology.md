@@ -12,7 +12,7 @@ Sources sit next to the claims they support, in each case study. This page used 
 
 **Order of preference**
 
-1. **On-chain reads.** Contract values at a stated block ([Appendix D](appendix-d-onchain-proof.md)).
+1. **Onchain reads.** Contract values at a stated block ([Appendix D](appendix-d-onchain-proof.md)).
 2. **DefiLlama.** TVL, fees, revenue, stablecoin supply and hacks, through the [free API](https://api-docs.defillama.com/). Saved copies are in [data/snapshots](../data/snapshots/).
 3. **The protocol itself.** Governance votes, docs, reports and blog posts. Good for what was decided and when, weaker for how well it went.
 4. **Named news outlets.** The Block, Cointelegraph, Fortune and others.
@@ -28,6 +28,6 @@ Sources sit next to the claims they support, in each case study. This page used 
 
 - [JustLend](protocols/justlend.md): mostly first-party material.
 - [Spark](protocols/spark.md): user counts and revenue differ widely between sources.
-- [Ondo](protocols/ondo-finance.md): DefiLlama returns no TVL for it, so its size rests on one on-chain count.
+- [Ondo](protocols/ondo-finance.md): DefiLlama returns no TVL for it, so its size rests on one onchain count.
 
 [Appendix E](appendix-e-claim-audit.md) records what was corrected and how each source was checked. This is research for strategy purposes, not investment advice.

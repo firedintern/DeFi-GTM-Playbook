@@ -10,7 +10,7 @@ What was wrong, missing or out of date in the July 2026 edition (v13), and what 
 
 | Label | Meaning |
 |---|---|
-| **On-chain** | Read from a contract at a stated block. See [Appendix D](appendix-d-onchain-proof.md) |
+| **Onchain** | Read from a contract at a stated block. See [Appendix D](appendix-d-onchain-proof.md) |
 | **Data** | Taken from a saved dataset in [data/](../data/) |
 | **Opened** | Someone read the linked page and it supports the claim |
 | **Search** | Only a search extract of the page was read |
@@ -36,7 +36,7 @@ A claim with no link beside it and no row here is **Unchecked**. The [final revi
 | Ondo | OUSG holds $1.1B+ | Outdated | $316M on 1 December 2026 | Opened |
 | Pendle | A 30-day uptick may signal recovery | Outdated | TVL fell another 54% from 10 July | Data |
 | Sky | The migration "completed in April 2026" and was the largest in crypto history | Unsupported | Exchanges converted from April to May. The superlative traces to one blog | Opened (dates), Search (superlative) |
-| Curve | crvUSD supply cannot be verified (~$120M to $2B+) | Resolved | 2.02B minted, about 188M circulating on DefiLlama. Sources mixed the two | On-chain, Data |
+| Curve | crvUSD supply cannot be verified (~$120M to $2B+) | Resolved | 2.02B minted, about 188M circulating on DefiLlama. Sources mixed the two | Onchain, Data |
 | Uniswap | UNIfication is a proposal, after "eight years" of free growth | Wrong | Passed December 2025, seven years after launch | Opened |
 | ether.fi | Card volume is $0.65-2M a day | Outdated | About $5M a day in November 2026 | Opened |
 | Synthesis | veBAL ended with a "November 2025 exploit-driven shutdown" | Wrong | The exploit was November 2025. The Labs shutdown was March 2026 | Opened |
@@ -76,7 +76,7 @@ The July text had almost no links. On 29 December each data claim in it was test
 | Sky | USDS grew ~86% in 2026 | Up 53% from 1 January to the April peak. Now shown as supply on dates | Data |
 | Spark | Over $170M of annualized revenue | $15.8M in 2025 | Data |
 | Spark | Liquidity Layer peaked near $2.8B | $4.55B on 27 July 2025 | Data |
-| Spark | "200K users" did not survive on-chain scrutiny | The two counts measure different things. Reworded, also on the website | Search |
+| Spark | "200K users" did not survive onchain scrutiny | The two counts measure different things. Reworded, also on the website | Search |
 | Uniswap | Liquidity grew ~15,000% in 2020 | About 80 times, from $27M to $2.2B | Data |
 | Uniswap | SushiSwap took "billions", and daily volume passed $1B shortly after the airdrop | SushiSwap got about $810M. Volume stayed under $1B until 26 October 2020 | Opened, Data |
 | Ethena | Shards ended when USDe reached $1B on 1 April 2024 | $1B came in mid-March. The campaign closed on 1 April | Data, Search |
@@ -89,7 +89,7 @@ The July text had almost no links. On 29 December each data claim in it was test
 | Maple | Revenue grew 50-150% a year | $2.8M in 2024 to $12.4M in 2025, about 4.4 times | Data |
 | Synthesis | Balancer voted to phase out veBAL, and the wind-down was open | The wind-down vote passed in September 2026 | Search |
 
-**Removed, because no source was found:** ETHLend's ~$3M volume, Bitget's 80M users, GHO's $10-to-$1 economics and sGHO figures (Aave); a ~60% share of the exchange market (Ethena); "100+ AVSs" (EigenCloud); a 30-50M user target market and the $0.65-2M a day range (ether.fi); "30+ curators" providing Midnight's launch liquidity and a CEO quote (Morpho); a thin salesforce (Ondo); $2.5B earmarked and a 60% rise in Solana RWAs (Sky); Boros driving most on-chain yield trading (Pendle); API speed and chain counts (Uniswap).
+**Removed, because no source was found:** ETHLend's ~$3M volume, Bitget's 80M users, GHO's $10-to-$1 economics and sGHO figures (Aave); a ~60% share of the exchange market (Ethena); "100+ AVSs" (EigenCloud); a 30-50M user target market and the $0.65-2M a day range (ether.fi); "30+ curators" providing Midnight's launch liquidity and a CEO quote (Morpho); a thin salesforce (Ondo); $2.5B earmarked and a 60% rise in Solana RWAs (Sky); Boros driving most onchain yield trading (Pendle); API speed and chain counts (Uniswap).
 
 **Kept without a source, and marked in the text:** Aave's and Morpho's lists of wallet and fintech partners. Ondo's custodian names (Fireblocks, Zodia) also have none.
 
@@ -118,21 +118,21 @@ These support older claims, but only a search extract of the page was read. Trea
 
 ## Hyperliquid sources
 
-The case study is new in this edition. **Opened:** every linked page, including Hyperliquid's docs. **On-chain:** everything in [Appendix D](appendix-d-onchain-proof.md#hyperliquid).
+The case study is new in this edition. **Opened:** every linked page, including Hyperliquid's docs. **Onchain:** everything in [Appendix D](appendix-d-onchain-proof.md#hyperliquid).
 
 | Claim | Finding | Evidence |
 |---|---|---|
-| 31% of HYPE was airdropped | 27.1% reached users at genesis (270.9M to 94,019 addresses) | On-chain. The labels on non-user balances are inferred from their size |
-| HIP-3 opened listing to anyone | True, but one deployer holds 98% of its open interest | On-chain |
+| 31% of HYPE was airdropped | 27.1% reached users at genesis (270.9M to 94,019 addresses) | Onchain. The labels on non-user balances are inferred from their size |
+| HIP-3 opened listing to anyone | True, but one deployer holds 98% of its open interest | Onchain |
 
 ## Confirmed
 
 | Where | Claim | Evidence |
 |---|---|---|
-| Aave | 52,964 WETH of bad debt remains on Ethereum Core | On-chain |
-| Morpho | No protocol fee can be collected on Morpho Blue: the fee recipient is unset | On-chain |
-| Uniswap | More than 100M UNI has been burned (116.4M) | On-chain |
-| Curve | Convex controls about half of veCRV (54.9%) | On-chain |
+| Aave | 52,964 WETH of bad debt remains on Ethereum Core | Onchain |
+| Morpho | No protocol fee can be collected on Morpho Blue: the fee recipient is unset | Onchain |
+| Uniswap | More than 100M UNI has been burned (116.4M) | Onchain |
+| Curve | Convex controls about half of veCRV (54.9%) | Onchain |
 | Curve | TVL peaked at $24.3B on 5 January 2022 | Data |
 | Pendle | TVL peaked at $13.39B on 19 September 2025, and at $6.7B in June 2024 | Data |
 | EigenCloud | The points-era peak was $20.1B, on 6 June 2024 | Data |

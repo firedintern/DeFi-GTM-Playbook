@@ -1,4 +1,4 @@
-# Appendix D: On-Chain Proof
+# Appendix D: Onchain Proof
 
 Some claims in this playbook do not need a news source. You can read them from Ethereum yourself. This page lists those checks and their latest results.
 
@@ -89,7 +89,7 @@ Add an entry to [data/onchain/checks.json](../data/onchain/checks.json): the con
 
 ## Proofs still wanted
 
-These claims could be proven on-chain but have no verified transaction or contract here yet. Good first contributions:
+These claims could be proven onchain but have no verified transaction or contract here yet. Good first contributions:
 
 | Claim | What would prove it |
 |---|---|

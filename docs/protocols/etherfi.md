@@ -11,7 +11,7 @@ incentive_style: Stacked/seasonal points
 
 ## Founding wedge
 
-ether.fi rose by attaching itself to the hottest narrative of 2023–24, EigenLayer restaking, as a liquid restaking token (LRT) issuer with a differentiator: non-custodial staking where users retain key control. Its eETH let holders farm two point systems at once (EigenLayer points + ether.fi loyalty points), which made it one of the cycle's favorite farming assets.
+ether.fi rose by attaching itself to the hottest narrative of 2023-24, EigenLayer restaking, as a liquid restaking token (LRT) issuer with a differentiator: non-custodial staking where users retain key control. Its eETH let holders farm two point systems at once (EigenLayer points + ether.fi loyalty points), which made it one of the cycle's favorite farming assets.
 
 ## GTM & growth levers
 

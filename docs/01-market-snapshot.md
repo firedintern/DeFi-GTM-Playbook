@@ -26,7 +26,7 @@ The case for this protocol set has not changed: TVL and revenue are concentrated
 
 **Some July figures were on a different basis.** The July edition showed Aave at $23.3B, Morpho at $10.8B and Maple at $4.1B. For Aave, that matches TVL plus borrowed funds ($12.8B + $10.3B). The other two look like the same issue. Use this table instead.
 
-- (a) DefiLlama's feed has no history for Ondo. This is [Bitquery's on-chain count](https://bitquery.io/investigations/ondo-finance-tokens-onchain) across 14 chains, at the end of 19 November.
+- (a) DefiLlama's feed has no history for Ondo. This is [Bitquery's onchain count](https://bitquery.io/investigations/ondo-finance-tokens-onchain) across 14 chains, at the end of 19 November.
 - (b) Mostly trader collateral, so it is not comparable with lending or staking deposits. Fees and open interest are better measures.
 - Maple also reports $4.73B of AUM for Q3 2026, which is a different measure.
 

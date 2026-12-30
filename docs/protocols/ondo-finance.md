@@ -1,7 +1,7 @@
 ---
 protocol: Ondo Finance
 category: RWA / treasuries
-tvl_snapshot: "~$3.6B (about Dec 2026, Bitquery on-chain count; was $3.5B in July 2026)"
+tvl_snapshot: "~$3.6B (about Dec 2026, Bitquery onchain count; was $3.5B in July 2026)"
 gtm_archetype: Compliance-first institutional
 main_channels: Custodians, exchanges, 14 chains
 incentive_style: Minimal; product yield
@@ -30,7 +30,7 @@ Where this section and the text above disagree, this section is newer. How each 
 - **The founder died and control is in court.** CEO Nathan Allman died in late May 2026, leaving no directors on the board. President Ian De Bode took over as CEO, and Allman's mother sued in Delaware ([The Block](https://www.theblock.co/post/411006/late-ondo-founders-mother-seeks-control-of-company-and-removal-of-de-bode-as-ceo), [Forklog](https://forklog.com/en/power-struggle-emerges-at-ondo-finance-following-founders-death/)). An 18 December ruling backed her position, while De Bode runs daily operations under an earlier order. The remaining claims go to trial in January ([Cointelegraph](https://cointelegraph.com/news/ondo-founder-mother-win-battle-control)). The July edition missed this.
 - **The mix moved from institutions to retail products.** OUSG, the U.S. institutional fund, was $316M on 1 December ([Zerion](https://zerion.io/blog/guide-to-ondo-finance-usdy-ousg-ondo-stocks-and-more/)), against the $1.1B+ the July edition gave for late 2025, a figure with no source. USDY was $2.15B in August ([Coinpaprika](https://coinpaprika.com/education/ondo-finance-ondo/)).
 - **Tokenized stocks are the growth story, with an asterisk.** Global Markets passed $1B in under eight months ([Yahoo Finance](https://finance.yahoo.com/markets/crypto/articles/ondo-global-markets-tops-1b-103215556.html)). But Bitquery counted $963M of stock and portfolio tokens on 19 November, against the $1.39B Ondo reported. Most of the gap matches SHVon, a token that backs USDY ([Bitquery](https://bitquery.io/investigations/ondo-finance-tokens-onchain)).
-- **On-chain:** Ethereum token counts for OUSG and USDY are in [Appendix D](../appendix-d-onchain-proof.md).
+- **Onchain:** Ethereum token counts for OUSG and USDY are in [Appendix D](../appendix-d-onchain-proof.md).
 
 ## GTM lessons (inference)
 

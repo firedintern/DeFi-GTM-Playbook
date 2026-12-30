@@ -31,7 +31,7 @@ Where this section and the text above disagree, this section is newer. How each 
 
 - **TVL rose 62% to $5.4B** between 10 July and 29 December, the fastest growth in this set, measured the same way on both dates ([TVL history](../../data/snapshots/2026-12-29-tvl-history.csv)). It is $2.84B of staked TRX and $2.59B in lending ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). Part of the rise may be TRX's price, which was not separated out.
 - **Staking earns the money.** Over the past year sTRX produced $37.5M of DefiLlama-tracked revenue and the lending market $1.3M ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)). This is the strongest support yet for reading JustLend as a chain utility and not a money market.
-- **Buybacks are large.** JUST reports 1.88B JST burned over five rounds, 19.01% of total supply. From Q4 it only buys with funds above a $50M reserve floor, starting with an estimated $20.34M ([TokenPost](https://www.tokenpost.com/news/business/40121), [KuCoin](https://www.kucoin.com/news/flash/just-upgrades-jst-buyback-burn-mechanism-with-20-34m-surplus-funds)). These are first-party claims. Tron is not covered by the [on-chain checks](../appendix-d-onchain-proof.md) yet.
+- **Buybacks are large.** JUST reports 1.88B JST burned over five rounds, 19.01% of total supply. From Q4 it only buys with funds above a $50M reserve floor, starting with an estimated $20.34M ([TokenPost](https://www.tokenpost.com/news/business/40121), [KuCoin](https://www.kucoin.com/news/flash/just-upgrades-jst-buyback-burn-mechanism-with-20-34m-surplus-funds)). These are first-party claims. Tron is not covered by the [onchain checks](../appendix-d-onchain-proof.md) yet.
 
 ## GTM lessons (inference)
 
