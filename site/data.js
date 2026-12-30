@@ -86,7 +86,7 @@ const ARCHETYPES = {
     channels: "Parent ecosystem; multichain savings",
     incentiveStyle: "Seeded liquidity; points seasons",
     llamaName: "Spark Liquidity Layer", llamaCategory: "Onchain Capital Allocator",
-    trap: "Parent-seeded TVL is mercenary at the margin, and check the retail-adoption story yourself. Spark cites over 178,000 savings wallets, but one onchain count found 2,824 retail wallets holding sUSDS directly, with under 1% of the money. The moat must migrate from rates to product before subsidies taper.",
+    trap: "Parent-seeded TVL is mercenary at the margin, and check the retail-adoption story yourself. Spark was credited with over 178,000 wallets, but one onchain count found wallets under $100K holding 0.6% of its savings token directly. The moat must migrate from rates to product before subsidies taper.",
     file: CS + "spark.md",
     related: ["LIDO", "MORPHO"],
     next90: {

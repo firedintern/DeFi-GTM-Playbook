@@ -100,4 +100,4 @@ These claims could be proven onchain but have no verified transaction or contrac
 | JST burned: 1.88B | JST balance of the burn address on Tron |
 | First SKY burn: 2.86M, 13 September 2026 | The burn transaction hash |
 | Convex started locking CRV in May 2021 | The first Convex lock on the veCRV contract |
-| 2,824 retail wallets hold sUSDS directly | A public query with its wallet definition |
+| Wallets under $100K hold 0.6% of sUSDS directly | A public query with its wallet definition |

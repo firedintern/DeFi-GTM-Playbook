@@ -35,7 +35,7 @@ Adapted from [DefiLlama's risk and yield guides](https://github.com/DefiLlama/de
 1. **Hack history.** Look at the protocol and at what it plugs into. [Aave](protocols/aave.md)'s worst loss came from Kelp's bridge. No recorded hack means none was recorded, not that the code is safe ([DefiLlama hacks list](https://api.llama.fi/hacks)).
 2. **Oracle.** Find out what sets the price of the collateral, and what happens if it is wrong.
 3. **Base yield against rewards.** Separate what borrowers or traders pay from what the protocol emits. Only the first survives when incentives end.
-4. **Concentration.** Check how many depositors hold most of the money. Four addresses hold about a third of sUSDS ([Spark](protocols/spark.md)).
+4. **Concentration.** Check how many depositors hold most of the money. In June 2026 four wallets held 39% of sUSDS ([Spark](protocols/spark.md)).
 5. **Exit size.** Compare your position with the liquidity available today, not with TVL.
 
 ## Source and scope note

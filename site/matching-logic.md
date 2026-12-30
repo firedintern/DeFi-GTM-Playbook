@@ -247,7 +247,7 @@ Scoring is identical in both modes: same weights, same engine, same 14 archetype
 | LIDO | Subsidizing liquidity works only if integrations make it permanent before subsidies taper |
 | MORPHO | Building on incumbents caps you until you graduate to your own primitive. Plan the Blue moment |
 | SKY | Default-asset status is the moat; anything that breaks user habit (rebrand, migration) risks destroying rather than transferring it |
-| SPARK | Parent-seeded TVL is mercenary at the margin, and verify retail-adoption claims yourself. Spark cites over 178,000 savings wallets, but one onchain count found 2,824 retail wallets holding sUSDS directly, with under 1% of the money. The moat must migrate from rates to product before subsidies taper |
+| SPARK | Parent-seeded TVL is mercenary at the margin, and verify retail-adoption claims yourself. Spark was credited with over 178,000 wallets, but one onchain count found wallets under $100K holding 0.6% of its savings token directly. The moat must migrate from rates to product before subsidies taper |
 | EIGEN | Narrative TVL is fast in, fast out. Plan the platform pivot **before** incentives decay |
 | ETHENA | Cyclical yield needs a structural hedge (TradFi wrappers) built while the cycle is still favorable |
 | MAPLE | In credit, underwriting failure is GTM failure. Risk management *is* the growth strategy. Separately: Maple's headline $4.73B (Q3 2026) is self-reported AUM including offchain loan-book value, not netted TVL (~$1.8B on DeFiLlama, December 2026). Don't let a comparable's AUM-style reporting inflate your own targets |
