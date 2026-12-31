@@ -124,7 +124,7 @@ th,td{text-align:left;vertical-align:top;padding:1.4mm 1.2mm;border-bottom:.4pt 
 thead{display:table-header-group}thead th{border-bottom:.8pt solid #16181d}tr{break-inside:avoid}
 td:first-child a,.date{white-space:nowrap}p:has(+ul),p:has(+ol){break-after:avoid}
 .facts{background:#f4f2ee}.facts th{width:30mm;color:#767d8a;font-weight:400}
-.cover{box-sizing:border-box;width:210mm;height:296.8mm;padding:20mm 20mm 17mm;background:#123a2f;color:#fff;box-shadow:0 0 0 3mm #123a2f;
+.cover{box-sizing:border-box;width:210mm;height:297mm;padding:20mm 20mm 17mm;background:#123a2f;color:#fff;
  display:flex;flex-direction:column;overflow:hidden;print-color-adjust:exact;-webkit-print-color-adjust:exact}
 .cover p{margin:0}.cover a{color:#fff;text-decoration:none}
 .cover .top,.cover .foot{display:flex;justify-content:space-between;font:8.6pt "Plex Mono",monospace;color:#b9cfc5}
