@@ -2,21 +2,21 @@
 protocol: Ethena
 category: Synthetic dollar
 tvl_snapshot: "$5.4B (29 Dec 2026 DefiLlama; $4.5B on 10 July 2026, same method)"
-gtm_archetype: Points meta + CEX rails
+gtm_archetype: Points plus exchanges
 main_channels: CEX collateral/pairs; loop venues
 incentive_style: Seasonal points on composability loops
 ---
 
-# Ethena: The Points Meta, Perfected
+# Ethena: How points and exchanges grew a new dollar
 
-## Founding wedge
+## The problem it solved first
 
 Ethena opened USDe to the public in early 2024: a "synthetic dollar" backed by staked ETH hedged with short perpetual futures, whose funding-rate income makes the dollar itself yield-bearing (sUSDe, the "Internet Bond"). The yield **is** what draws users in. In a bull market it paid far more than holding USDC, and it felt like using any stablecoin.
 
-## GTM & growth levers
+## How it grew
 
 - **Seasonal points campaigns.** "Shards" was built to end after three months or at $1B of USDe, whichever came first. Supply passed $1B in mid-March 2024 ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)) and the campaign closed on 1 April, after about six weeks ([Bitcoin.com](https://news.bitcoin.com/ethena-details-ena-airdrop-for-shard-holders-announces-bitcoin-sats-campaign), [CoinGecko](https://www.coingecko.com/learn/ethena-labs-airdrop-shard-campaign)). On 2 April 750M ENA, 5% of supply, was airdropped ([The Block](https://www.theblock.co/post/285212/ethena-labs-to-airdrop-750-million-ena-tokens-on-april-2)), and the "Sats" seasons began. Points rewarded the highest-leverage behaviors: LPing, locking, and referring.
-- **Composability loops created demand.** Pendle (yield-splitting points leverage), Morpho and Aave (looping sUSDe collateral: borrow against a deposit, redeposit the proceeds, repeat) let farmers multiply their exposure, so each integration added far more TVL than its users' own deposits.
+- **Using USDe in other apps created demand.** Pendle (yield-splitting points leverage), Morpho and Aave (looping sUSDe collateral: borrow against a deposit, redeposit the proceeds, repeat) let farmers multiply their exposure, so each integration added far more TVL than its users' own deposits.
 - **Timing**: Ethena launched when people wanted both real yield and points to farm. That was a choice, not luck.
 
 ```
@@ -34,7 +34,7 @@ Ethena growth loop: native yield, points, CEX rails
                          (Converge chain announced, never launched)
 ```
 
-## Distribution channels
+## Where its users come from
 
 **Centralized exchanges are Ethena's moat.** [Bybit](https://www.theblock.co/post/292881/bybit-usde) added USDe as collateral and in spot pairs in 2024. [Binance](https://www.theblock.co/news/business/2025-09-09-binance-integrates-ethenas-usde-yield-bearing-collateral-binance-earn-370058) followed in September 2025 with reward-bearing collateral, Earn products and spot pairs, in front of an estimated 280M users. The venues that host Ethena's hedges also distribute its product. Chain expansion follows leverage demand: Hyperliquid, and Solana venues (Jupiter, Kamino).
 
@@ -52,7 +52,7 @@ Where the two disagree, trust this section over the text above. [Appendix E](../
 - **It is growing fast from a small base, with subsidized rewards.** Accounts held $45M on 29 December ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)), up from $18M on 17 November ([DefiLlama](https://api.llama.fi/protocol/ethena-pay)). That is under 1% of USDe, and the USDe in it is already counted in Ethena's TVL. Card spending reportedly passed $10M by 4 December ([ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/marktberichte/ethena-usde-price-ethena-pay-launches-in-31-us-states/70655653)). Balances earn up to 6%, against 4.75% on sUSDe on 2 December. The extra is a discretionary boost that needs one card purchase a month, plus 4-5% cashback in AVAX. Founder Guy Young said the source of the money beyond USDe's own yield is not being disclosed ([The Block](https://www.theblock.co/news/web3/2026-09-01-ethena-pay-app-avalanche-yield-cashback-413225)).
 - **Tether plans to invest.** On 8 December Ethena announced a planned strategic investment from Tether, with an option on up to 3% of ENA supply over the next year. Tether Gold would become the only collateral for USDe's gold trade, and Ethena would launch USDTe, a tokenized credit product ([CoinJournal](https://coinjournal.net/news/ethena-surges-25-following-tether-partnership-as-ena-bulls-target-0-13/)). The amount, valuation and closing date have not been disclosed ([KuCoin](https://www.kucoin.com/blog/ethena-and-tether-partnership-what-is-usdte)), so treat it as announced, not done.
 
-## GTM lessons (inference)
+## What to learn from it (our view)
 
 - A product with its own yield markets itself. Points can amplify that value but can't replace it.
 - Design points around composability. If you reward the loops, integrations will drive the growth.

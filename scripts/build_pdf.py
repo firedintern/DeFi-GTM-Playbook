@@ -33,8 +33,8 @@ PARTS = [
     ("Patterns and playbook", ["docs/15-synthesis.md", "docs/16-playbook.md", "docs/17-builders-guide.md"]),
     ("Reference", ["docs/appendix-b-glossary.md", "docs/appendix-c-risk-ladder.md"]),
 ]
-FACTS = [("category", "Category"), ("gtm_archetype", "GTM archetype"), ("main_channels", "Main channels"),
-         ("incentive_style", "Incentive style"), ("tvl_snapshot", "TVL")]
+FACTS = [("category", "Category"), ("gtm_archetype", "Growth model"), ("main_channels", "Users come from"),
+         ("incentive_style", "How it rewards users"), ("tvl_snapshot", "TVL")]
 md = MarkdownIt("commonmark").enable("table")
 
 

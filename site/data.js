@@ -1,4 +1,4 @@
-// GTM Archetype Finder: quiz data.
+// Growth model finder: quiz data.
 // Generated from matching-logic.md, which is the source of truth.
 // Edit weights there first, then mirror them here.
 
@@ -7,9 +7,9 @@ const CS = REPO + "/blob/main/docs/protocols/";
 
 const ARCHETYPES = {
   AAVE: {
-    name: "Embedded B2B2C",
+    name: "Built into other apps",
     exemplar: "Aave",
-    thesis: "From failed P2P startup to embedded yield infrastructure.",
+    thesis: "From failed P2P startup to the lending behind other apps.",
     wedge: "Pooled money markets",
     channels: "Wallets, fintechs, white-labels, institutions",
     incentiveStyle: "Late liquidity mining; targeted rewards (Merit, then Merkl)",
@@ -25,9 +25,9 @@ const ARCHETYPES = {
     },
   },
   LIDO: {
-    name: "Liquidity-first",
+    name: "Liquidity first",
     exemplar: "Lido",
-    thesis: "Winning by making liquidity the product.",
+    thesis: "Winning by making staked ETH easy to sell.",
     wedge: "Liquid staking wrapper",
     channels: "DeFi integrations; custody workflows",
     incentiveStyle: "Bridge subsidies (Curve LDO)",
@@ -43,9 +43,9 @@ const ARCHETYPES = {
     },
   },
   MORPHO: {
-    name: "Embedded B2B infrastructure",
+    name: "Lending engine for other apps",
     exemplar: "Morpho",
-    thesis: "The pure B2B play: sell through everyone else's app.",
+    thesis: "Growing inside everyone else's app.",
     wedge: "Rate optimization → primitive",
     channels: "Exchanges, custodians, curators",
     incentiveStyle: "Surgical Merkl campaigns",
@@ -61,9 +61,9 @@ const ARCHETYPES = {
     },
   },
   SKY: {
-    name: "Monetary distribution",
+    name: "Become the default dollar",
     exemplar: "Sky (MakerDAO)",
-    thesis: "The power and peril of being the default.",
+    thesis: "The upside and risk of being the default.",
     wedge: "Decentralized stablecoin",
     channels: "Collateral status; Stars; savings rates",
     incentiveStyle: "Revenue-funded yield (DSR)",
@@ -79,9 +79,9 @@ const ARCHETYPES = {
     },
   },
   SPARK: {
-    name: "Capital seeding",
+    name: "Backed by a parent's money",
     exemplar: "Spark",
-    thesis: "Capital as go-to-market.",
+    thesis: "Growing on its parent's money.",
     wedge: "Subsidized rates + savings",
     channels: "Parent ecosystem; multichain savings",
     incentiveStyle: "Seeded liquidity; points seasons",
@@ -97,9 +97,9 @@ const ARCHETYPES = {
     },
   },
   EIGEN: {
-    name: "Category creation",
+    name: "Invent a category",
     exemplar: "EigenCloud (EigenLayer)",
-    thesis: "Category creation as GTM.",
+    thesis: "Growing by inventing a category.",
     wedge: "Restaking (new category)",
     channels: "LRT issuers; AVS ecosystem",
     incentiveStyle: "Points-before-token; deposit caps",
@@ -115,9 +115,9 @@ const ARCHETYPES = {
     },
   },
   ETHENA: {
-    name: "Points meta + CEX rails",
+    name: "Points plus exchanges",
     exemplar: "Ethena",
-    thesis: "The points meta, perfected.",
+    thesis: "How points and exchanges grew a new dollar.",
     wedge: "Yield-bearing dollar",
     channels: "CEX collateral/pairs; loop venues",
     incentiveStyle: "Seasonal points on loops",
@@ -133,9 +133,9 @@ const ARCHETYPES = {
     },
   },
   MAPLE: {
-    name: "Institution-first + retail wrapper",
+    name: "Institutions first, then everyone",
     exemplar: "Maple Finance",
-    thesis: "Institutional credit, then a retail wrapper.",
+    thesis: "Loans to institutions, then a product for everyone else.",
     wedge: "Onchain institutional credit",
     channels: "Delegates' networks; Syrup integrations",
     incentiveStyle: "Points retired; revenue buybacks",
@@ -151,9 +151,9 @@ const ARCHETYPES = {
     },
   },
   JUSTLEND: {
-    name: "Ecosystem-sponsored default",
+    name: "Backed by its home chain",
     exemplar: "JustLend",
-    thesis: "Ecosystem-default status on Tron.",
+    thesis: "Tron's default place to lend.",
     wedge: "Tron default money market",
     channels: "Tron wallets; founder promotion",
     incentiveStyle: "Ecosystem subsidy",
@@ -169,9 +169,9 @@ const ARCHETYPES = {
     },
   },
   ONDO: {
-    name: "Compliance-first institutional",
+    name: "Compliance first",
     exemplar: "Ondo Finance",
-    thesis: "Compliance-first, institution-led.",
+    thesis: "Compliance first, institutions first.",
     wedge: "Tokenized treasuries",
     channels: "Custodians, exchanges, 14 chains",
     incentiveStyle: "Minimal; product yield",
@@ -187,9 +187,9 @@ const ARCHETYPES = {
     },
   },
   ETHERFI: {
-    name: "Narrative surfing + points",
+    name: "Ride a trend with points",
     exemplar: "ether.fi",
-    thesis: "Narrative surfing, then escaping the commodity trap.",
+    thesis: "Riding the restaking trend, then becoming a money app.",
     wedge: "LRT with key control",
     channels: "Points economy → consumer fintech",
     incentiveStyle: "Stacked/seasonal points",
@@ -205,9 +205,9 @@ const ARCHETYPES = {
     },
   },
   UNI: {
-    name: "Developer platform",
+    name: "Platform for developers",
     exemplar: "Uniswap",
-    thesis: "Default status through simplicity, defended by airdrop.",
+    thesis: "Simple enough to become the default, defended with an airdrop.",
     wedge: "Permissionless AMM",
     channels: "Aggregators, API, hooks, own chain/L2",
     incentiveStyle: "One retroactive airdrop; grants",
@@ -223,9 +223,9 @@ const ARCHETYPES = {
     },
   },
   CURVE: {
-    name: "Incentive marketplace (ve)",
+    name: "Marketplace for token rewards",
     exemplar: "Curve",
-    thesis: "Incentives as the product, and the market that grew on top.",
+    thesis: "Selling its own token rewards, and the market that grew around them.",
     wedge: "Stable-asset AMM",
     channels: "Pool integrations; bribe market",
     incentiveStyle: "Gauge-directed emissions",
@@ -241,9 +241,9 @@ const ARCHETYPES = {
     },
   },
   PENDLE: {
-    name: "Meta-yield venue",
+    name: "Earn from others' rewards",
     exemplar: "Pendle",
-    thesis: "The meta-yield venue that monetizes everyone else's GTM.",
+    thesis: "Making money from everyone else's rewards.",
     wedge: "Yield tokenization (PT/YT)",
     channels: "Collateral listings; issuer campaigns",
     incentiveStyle: "Rides others' points; vePENDLE to sPENDLE",
@@ -259,9 +259,9 @@ const ARCHETYPES = {
     },
   },
   HYPER: {
-    name: "Owned venue, opened to builders",
+    name: "Own exchange, opened to partners",
     exemplar: "Hyperliquid",
-    thesis: "Build the best venue on your own chain, then let others bring the users and the markets.",
+    thesis: "Build the best exchange on your own chain, then let others bring the users and the markets.",
     wedge: "Onchain order book at exchange speed",
     channels: "Own app; wallets via builder codes; market deployers",
     incentiveStyle: "Points, one large airdrop, fee-funded buybacks",
@@ -295,7 +295,7 @@ const QUESTIONS = [
   {
     short: "Category",
     title: "What are you building?",
-    subtitle: "Your category: the wedge you attack first.",
+    subtitle: "Pick the product you'll launch first.",
     recommenderTitle: "What are you planning to build?",
     options: [
       { label: "Lending / money market", scores: { AAVE: 3, MORPHO: 2, SPARK: 1, JUSTLEND: 1 } },
@@ -313,8 +313,8 @@ const QUESTIONS = [
     ],
   },
   {
-    short: "Cold start",
-    title: "What's your cold-start resource?",
+    short: "Starting point",
+    title: "What do you have to get started?",
     subtitle: "This matters more than any other answer. How do you solve day-one liquidity and trust?",
     recommenderTitle: "Do you already have access to one of these: a real conversation, term sheet, or relationship, not a hope?",
     recommenderSubtitle: "We mean access you have, not what you'd prefer. If none of these are real yet, say so.",
@@ -344,7 +344,7 @@ const QUESTIONS = [
     ],
   },
   {
-    short: "Yield source",
+    short: "Who pays",
     title: "What actually pays for the promise you're making to users?",
     subtitle: "Nothing predicts better whether growth survives the end of incentives.",
     recommenderTitle: "What would actually pay for the promise you're planning to make?",
@@ -358,8 +358,8 @@ const QUESTIONS = [
     ],
   },
   {
-    short: "Chain posture",
-    title: "What's your chain posture?",
+    short: "Chains",
+    title: "Which chains will you be on?",
     subtitle: null,
     recommenderTitle: "What's your chain plan?",
     options: [
@@ -371,19 +371,19 @@ const QUESTIONS = [
     ],
   },
   {
-    short: "Compliance timing",
+    short: "Compliance",
     title: "When does compliance actually become necessary for growth?",
     subtitle: "We're asking about timing, not your posture. Founders over-claim \"compliance-first\" because it sounds mature.",
     options: [
-      { label: "Day one, it's the wedge, not a later feature", scores: { ONDO: 3, MAPLE: 3 } },
+      { label: "Day one, it's how we get in, not a later feature", scores: { ONDO: 3, MAPLE: 3 } },
       { label: "After PMF: permissionless core first, permissioned instances once it works", scores: { AAVE: 2, LIDO: 2, MAPLE: 1, ETHENA: 1 } },
       { label: "Only for a specific institutional wrapper, not the core product", scores: { MAPLE: 2, LIDO: 1, ETHENA: 1 } },
-      { label: "Probably never core to this wedge", scores: { UNI: 1, AAVE: 1, HYPER: 1 } },
+      { label: "Probably never core to this product", scores: { UNI: 1, AAVE: 1, HYPER: 1 } },
     ],
   },
   {
-    short: "Category status",
-    title: "What's the state of your category?",
+    short: "Market",
+    title: "How established is your market?",
     subtitle: null,
     options: [
       { label: "Crowded, I win on execution and distribution", scores: { AAVE: 1, MORPHO: 2, ETHERFI: 1, HYPER: 1 } },
@@ -392,11 +392,11 @@ const QUESTIONS = [
     ],
   },
   {
-    short: "Distribution owner",
+    short: "Who brings users",
     title: "Who owns the relationship that actually brings users in?",
     subtitle: "An earlier question asked who uses the product. This one asks who controls the channel that brings them in.",
     recommenderTitle: "Who would realistically own the relationship: do you have that partner conversation started, or is it aspirational?",
-    recommenderSubtitle: "If none of these conversations has started, choose the one closest to the bootstrapped path you picked for the cold-start question.",
+    recommenderSubtitle: "If none of these conversations has started, choose the one closest to the bootstrapped path you picked for the question about getting started.",
     options: [
       { label: "We do: our own app or front end is the primary touchpoint", scores: { UNI: 2, ETHERFI: 1, ETHENA: 1, HYPER: 2 } },
       { label: "Partners do: exchanges, wallets, custodians, fintechs embed us", scores: { AAVE: 5, MORPHO: 2, ETHENA: 2 } },
@@ -406,7 +406,7 @@ const QUESTIONS = [
     ],
   },
   {
-    short: "Post-incentive pull",
+    short: "Without rewards",
     title: "If incentives disappeared tomorrow, what would still pull users in?",
     subtitle: "This is the difference between renting TVL and owning it.",
     recommenderTitle: "Once you're live, what's your actual plan to pull users in without incentives? Not what would be nice, what will you build?",
@@ -432,39 +432,39 @@ const STAGE_INDEX = 0;
 
 const PLAYBOOK_STEPS = {
   wedge: {
-    title: "Wedge",
+    title: "Solve one urgent problem",
     text: "Attack one balance-sheet pain point that becomes urgent during a market, chain, or regulatory transition. (Aave, Lido, Maple, Ethena)",
   },
   coldstart: {
-    title: "Cold start",
+    title: "Borrow trust or money to start",
     text: "Inherit trust by building on incumbents, inherit capital from a parent balance sheet, or make early liquidity impossible to doubt. (Morpho, Spark, JustLend, Lido)",
   },
   liquidity: {
-    title: "Liquidity",
+    title: "Remove the biggest doubt",
     text: "Spend incentives on whatever removes the biggest doubt, usually exit liquidity for your receipt token. (Lido)",
   },
   points: {
-    title: "Points, then token",
+    title: "Points first, token later",
     text: "Run seasonal points targeting referrals, locking, and integrations; airdrop retroactively; keep 50%+ of supply for long-duration user distribution. Judge the program on what remains when rewards fall, not on peak TVL. (Ethena, ether.fi, Spark, Uniswap)",
   },
   loops: {
-    title: "Composability loops",
+    title: "Get your asset used elsewhere",
     text: "Get your asset into yield markets (Pendle-style) and as collateral into major money markets before scaling incentives. (Ethena, ether.fi, Maple)",
   },
   embed: {
-    title: "Embed",
+    title: "Get built into a bigger app",
     text: "Pursue one flagship B2B2C integration (exchange, wallet, fintech) with revenue share. It derisks every later enterprise deal. (Morpho, Aave, Ethena)",
   },
   institutionalize: {
-    title: "Institutionalize",
+    title: "Make it easy for institutions",
     text: "Remove workflow friction instead of rebuilding the product: permissioned instances, custody integrations, governance exit rights, licensed entities. Treat custody stacks and compliance wrappers as distribution channels. (Lido, Aave Horizon, Ondo, Maple)",
   },
   pivot: {
-    title: "Platform pivot",
+    title: "Plan your next product early",
     text: "If early TVL is narrative-driven, plan the platform pivot before incentives decay. Waiting until churn shows up in the data is too late. (EigenCloud, ether.fi)",
   },
   replatform: {
-    title: "Re-platform from strength",
+    title: "Rebuild while you're ahead",
     text: "Once you are the category default, bring distribution in-house (own chain, own app, own card) before the category commoditizes. (Uniswap, Aave)",
   },
 };
@@ -474,25 +474,25 @@ const PLAYBOOK_STEPS = {
 // 4=YieldSource, 5=ChainPosture, 6=ComplianceTiming, 7=CategoryStatus, 8=DistOwner, 9=PostIncentivePull
 const FLAGS = [
   {
-    title: "Mercenary TVL risk",
+    title: "Your users may leave with the rewards",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[9] === 6 && (a[0] === 0 || a[0] === 1),
     text: "Incentives with no real economics behind them rent TVL, they don't buy it. See Spark's campaign-cycle swings (one onchain count found retail wallets holding under 1% of its savings token) and EigenLayer's ~84% drawdown from peak. If you run points or emissions, make sure each subsidy kills a specific adoption doubt.",
   },
   {
-    title: "Sponsorship ceiling",
+    title: "Your sponsor sets your limits",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[5] === 2,
     text: "Being an ecosystem's default works, but it doesn't travel. Credibility built inside one chain's ecosystem transfers poorly outside it. See JustLend's limits.",
   },
   {
-    title: "Plan the pivot now",
+    title: "Plan your next product now",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[7] === 2,
     text: "Category creators must plan the platform pivot before incentive decay. Then check that the new product earns: ether.fi's card found daily users, though its profit is unproven, while EigenCloud's platform found little paying demand and is being wound down.",
   },
   {
-    title: "Underwriting is your GTM",
+    title: "Bad loans can end your growth",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[1] === 5,
     text: "Credit protocols sell underwriting. One default can kill the growth loop alongside the balance sheet. Maple's 2022 Orthogonal default nearly killed the protocol. Risk management is the growth strategy.",
@@ -501,22 +501,22 @@ const FLAGS = [
     title: "Compliance is coming either way",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[6] === 3,
-    text: "Every mature archetype in this set eventually added a compliant access path (Aave Horizon, Lido stVaults, Ethena iUSDe). It upgraded their distribution without changing the product much. Plan the wrapper into your roadmap even if you launch permissionless.",
+    text: "Every mature protocol in this set eventually added a compliant access path (Aave Horizon, Lido stVaults, Ethena iUSDe). It upgraded their distribution without changing the product much. Plan the wrapper into your roadmap even if you launch permissionless.",
   },
   {
-    title: "Metric laundering risk",
+    title: "Don't mix your metrics",
     modes: ["diagnostic", "recommender"],
     test: (a) => a[2] === 0 || a[4] === 2 || a[1] === 5,
     text: "Don't mix TVL, deposits, borrowed balances, AUM, and offchain balances into one growth story. Maple's self-reported AUM ($4.73B) and DeFiLlama's netted TVL (~$1.8B) tell different stories from the same protocol. Pick one basis and disclose it. If it keeps shifting, people will stop trusting your numbers the moment someone checks.",
   },
   {
-    title: "Channel concentration risk",
+    title: "You may depend on one channel",
     modes: ["diagnostic"],
     test: (a) => (a[8] === 1 || a[8] === 2 || a[8] === 4) && a[5] !== 0,
     text: "If one exchange, one chain, one foundation, or one treasury explains most of your acquisition, you depend on it, and your growth is not durable. See JustLend's single-ecosystem ceiling and Spark's parent-subsidy dependence. A second independent channel would show whether you have a strategy or a subsidy.",
   },
   {
-    title: "Compliance theater risk",
+    title: "Compliance needs substance",
     modes: ["diagnostic"],
     test: (a) => a[6] === 0 && a[8] !== 4,
     text: "A compliance-first story without actual wrappers, licenses, counterparties, or sales capacity behind it is branding, not GTM. Ondo and Maple's compliance-first posture is backed by real institutional sales relationships. If you don't have the sales motion yet, compliance is an aspiration, not a moat.",

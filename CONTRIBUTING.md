@@ -8,7 +8,7 @@ This project is an open-source playbook on DeFi go-to-market and growth strategy
 - **Verify a claim.** The easiest way to start. See [below](#verify-a-claim).
 - **Refresh a metric.** TVL, revenue, and user-count figures are point-in-time snapshots and will drift. PRs that update a metric should note the new snapshot date and source.
 - **Check for launches.** When you refresh a case study, also search for new products, apps, partnerships and investors since the last edition, and look for rows in the [data snapshot](data/snapshots/) that the case study never mentions. Updating old numbers is not enough.
-- **Add a case study.** Propose a new protocol using the structure below. Explain in the PR description why it adds a distinct GTM pattern not already covered (see the [GTM archetype map](docs/15-synthesis.md#gtm-archetype-map)). This project would rather cover more patterns than more protocols.
+- **Add a case study.** Propose a new protocol using the structure below. Explain in the PR description why it adds a distinct GTM pattern not already covered (see the [side-by-side table](docs/15-synthesis.md#how-each-protocol-grew-side-by-side)). This project would rather cover more patterns than more protocols.
 - **Extend the synthesis.** If a new cross-protocol pattern emerges from the case studies, propose an addition to [docs/15-synthesis.md](docs/15-synthesis.md).
 
 ## Verify a claim
@@ -24,7 +24,7 @@ If a claim is about a past TVL, supply or revenue figure, `python3 scripts/check
 ## Style
 
 - Write "onchain" and "offchain", with no hyphen.
-- Write like a person. Cut run-ups ("the key point is"), "not X but Y" when nobody claimed X, and closing lines that repeat the paragraph.
+- Write like a person, titles included: plain words in sentence case. Cut run-ups ("the key point is"), "not X but Y" when nobody claimed X, and closing lines that repeat the paragraph.
 - No em dashes or en dashes. Use a comma, a colon or a new sentence, and a plain hyphen in ranges (2020-21).
 - The PDF is built from `docs/` on every deploy. To preview it, run `pip install markdown-it-py==3.0.0` and `python3 scripts/build_pdf.py`.
 
@@ -38,13 +38,13 @@ If a claim is about a past TVL, supply or revenue figure, `python3 scripts/check
 - For TVL, name the DefiLlama product and say what is included.
 - Say which measure you mean: TVL, deposits or AUM; fees, revenue or holder revenue. See [reading the numbers](docs/appendix-b-glossary.md#b7-reading-the-numbers).
 
-## Confidence classes: how to write claims
+## Say how sure you are
 
-Every claim in this playbook should be classifiable into one of three confidence levels (see the [README](README.md#methodology-and-how-to-read-claims) for the full explanation):
+Every claim in this playbook should be classifiable into one of three confidence levels (see the [README](README.md#how-we-work-and-how-to-read-the-claims) for the full explanation):
 
 1. **Verified facts**: corroborated by a primary source (protocol blog/announcement) or multiple independent reports. Name the source inline for load-bearing claims.
 2. **Time-sensitive metrics**: TVL, supply, revenue, user counts. Mark these explicitly as time-sensitive and state the snapshot date.
-3. **Analytical inference**: your interpretation of why something worked. Keep this in "GTM lessons" sections, clearly separated from facts. If a figure only traces back to a secondary/explainer-grade summary, mark it "reported."
+3. **Analytical inference**: your interpretation of why something worked. Keep this in "What to learn from it (our view)" sections, clearly separated from facts. If a figure only traces back to a secondary/explainer-grade summary, mark it "reported."
 
 Do not blend these tiers in the same sentence without signaling which one you're in.
 
@@ -59,7 +59,7 @@ category: <one of: Lending, Liquid staking, Lending infra, Stablecoin (CDP),
            Capital allocator, Restaking, Synthetic dollar, Institutional credit,
            RWA / treasuries, Restaking / neobank, DEX, or a new category>
 tvl_snapshot: "$X.XB (Month Year DeFiLlama)"
-gtm_archetype: <short label, e.g. "Embedded B2B2C">
+gtm_archetype: <short label, e.g. "Built into other apps">
 main_channels: <short list>
 incentive_style: <short label>
 ---
@@ -67,18 +67,18 @@ incentive_style: <short label>
 
 Followed by these sections:
 
-- **Founding wedge**: the first job-to-be-done or pain point the protocol solved.
-- **GTM & growth levers**: the specific tactics that compounded, as a bulleted list.
-- **Distribution channels**: where users/liquidity actually come from today.
-- **Current phase** (optional but encouraged): what the protocol is doing now, including what isn't working.
-- **GTM lessons (inference)**: 2-4 bullets of argued judgment, clearly marked as inference.
+- **The problem it solved first**: what users needed that nobody else gave them.
+- **How it grew**: the specific tactics that worked, as a bulleted list.
+- **Where its users come from**: where users/liquidity actually come from today.
+- **Where it stands** (optional but encouraged; put the month in the title): what the protocol is doing now, including what isn't working.
+- **What to learn from it (our view)**: 2-4 bullets of argued judgment, clearly marked as inference.
 
 After adding a case study, update:
 - [docs/01-market-snapshot.md](docs/01-market-snapshot.md) (add a row to the table)
-- [docs/15-synthesis.md](docs/15-synthesis.md) (add a row to the GTM archetype map, and reference the new protocol in relevant pattern bullets if applicable)
+- [docs/15-synthesis.md](docs/15-synthesis.md) (add a row to the side-by-side table, and reference the new protocol in relevant pattern bullets if applicable)
 - [README.md](README.md) (add a link under Case studies)
 
-## Sourcing bar
+## Which sources to use
 
 Prefer protocol-primary sources (blog posts, governance forums, official docs) and named outlets (The Block, CoinDesk, Fortune, Blockworks) over aggregator/explainer summaries. If a claim's only source is an explainer-grade summary, mark it "reported" rather than stating it plainly. Link sources inline, next to the claim.
 
@@ -86,4 +86,4 @@ Prefer protocol-primary sources (blog posts, governance forums, official docs) a
 
 - Sticking to the confidence tiers matters more than anything else here. It is what makes the playbook trustworthy.
 - Prefer specific, falsifiable claims ("stkAAVE rewards flipped Aave past Compound to #1 in lending, April 2021") over vague ones ("Aave grew a lot").
-- End each case study with 2-4 GTM lessons that generalize. They are what readers want when they come from the [builder's guide](docs/17-builders-guide.md).
+- End each case study with 2-4 lessons that apply to other protocols. They are what readers want when they come from the [builder's guide](docs/17-builders-guide.md).

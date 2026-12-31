@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Compare GTM Archetypes: DeFi GTM Playbook</title>
-<meta name="description" content="Put any two DeFi GTM archetypes side by side: wedge, distribution channels, incentive style, the trap each carries, and their 90-day priorities.">
+<title>Compare growth models: DeFi GTM Playbook</title>
+<meta name="description" content="Put any two DeFi growth models side by side: what each launched with, where users come from, how it rewards them, the trap each carries, and their 90-day priorities.">
 <style>
   @font-face { font-family:"Inter";font-style:normal;font-weight:400;font-display:swap;src:url("fonts/inter-400.woff2") format("woff2"); }
   @font-face { font-family:"Inter";font-style:normal;font-weight:500;font-display:swap;src:url("fonts/inter-500.woff2") format("woff2"); }
@@ -108,20 +108,20 @@
 <div class="wrap">
   <header class="masthead">
     <div class="kicker">DeFi GTM Playbook</div>
-    <h1>Compare Archetypes</h1>
+    <h1>Compare growth models</h1>
     <div class="dateline"><a id="finderLink" href="index.html">the finder</a> · <a href="calculator.html">incentive durability</a> · <a href="DeFi-GTM-Playbook.pdf" download>playbook PDF</a> · <a id="repoLink" href="#" target="_blank" rel="noopener">source</a></div>
-    <p class="lede">Put any two GTM archetypes side by side. This helps most with
+    <p class="lede">Put any two growth models side by side. This helps most with
     protocols that share a category but grow in different ways, like Aave and Morpho or Maple
     and Ondo. A green marker shows where the two differ.</p>
   </header>
 
   <div class="pickers">
     <div class="picker">
-      <label for="selA">Archetype A</label>
+      <label for="selA">First model</label>
       <select id="selA"></select>
     </div>
     <div class="picker">
-      <label for="selB">Archetype B</label>
+      <label for="selB">Second model</label>
       <select id="selB"></select>
     </div>
   </div>
@@ -166,9 +166,9 @@
 
   // The three comparison rows the research treats as most distinguishing, then thesis + trap.
   const ROWS = [
-    { key: "wedge", label: "Primary wedge" },
-    { key: "channels", label: "Main channels" },
-    { key: "incentiveStyle", label: "Incentive style" },
+    { key: "wedge", label: "What it launched with" },
+    { key: "channels", label: "Where users come from" },
+    { key: "incentiveStyle", label: "How it rewards users" },
     { key: "thesis", label: "In one line" },
     { key: "trap", label: "The trap", isTrap: true },
   ];
@@ -209,7 +209,7 @@
         </thead>
         <tbody>${rowsHtml}</tbody>
       </table>
-      ${same ? `<p class="readrow" style="color:var(--muted)">Pick two different archetypes to see where they diverge.</p>` : `
+      ${same ? `<p class="readrow" style="color:var(--muted)">Pick two different growth models to see where they differ.</p>` : `
       <p class="readrow">Read the full case studies:
         <a href="${a.file}" target="_blank" rel="noopener">${esc(a.exemplar)}</a> &nbsp;·&nbsp;
         <a href="${b.file}" target="_blank" rel="noopener">${esc(b.exemplar)}</a>

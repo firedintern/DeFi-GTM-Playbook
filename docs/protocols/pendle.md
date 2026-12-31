@@ -2,27 +2,27 @@
 protocol: Pendle
 category: Yield tokenization
 tvl_snapshot: "$0.47B (29 Dec 2026 DefiLlama; $1.0B on 10 July 2026, same method)"
-gtm_archetype: Meta-yield venue
+gtm_archetype: Earn from others' rewards
 main_channels: Collateral listings; issuer campaigns
 incentive_style: Rides others' points; vePENDLE to sPENDLE
 ---
 
-# Pendle: The Meta-Yield Venue That Monetizes Everyone Else's GTM
+# Pendle: Making money from everyone else's rewards
 
-## Founding wedge
+## The problem it solved first
 
 Pendle launched on mainnet in June 2021 ([Binance Research](https://www.binance.com/research/projects/pendle)), led by TN Lee, with the idea of tokenizing yield itself. Take any yield-bearing asset, wrap it into a standardized yield token (SY), then split it into a Principal Token (PT), which redeems at par at maturity and therefore trades at a discount (a fixed rate, DeFi's zero-coupon bond), and a Yield Token (YT), which captures all the yield the asset generates until maturity. DeFi had floating yields everywhere and no way to lock in a rate or trade on where rates would go. Pendle built that interest-rate market, including a custom AMM designed for assets that decay to a known value at expiry.
 
 Pendle launched just before the 2022 bear market with almost no product-market fit: TVL never passed $81M before June 2023, and was $4M on 1 June 2022 ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). The team kept shipping (V2, Q4 2022). No other protocol in this set is a better example of surviving until the market produces your use case.
 
-## GTM & growth levers
+## How it grew
 
 - **It caught two narratives.** The first breakout came from the 2023 LST narrative (stETH pools made fixed-rate ETH staking real). The second, far larger one came from the 2024 points meta. Pendle did not create either wave, but it was the venue both of them needed.
 - **vePENDLE (V2): lock PENDLE up to two years** for gauge voting on emissions, fee share, and boosted LP rewards. It descends directly from [Curve](curve.md)'s model and got its own Convex-style aggregators: Penpie and Equilibria accumulated vePENDLE and resold access to boosts and votes, a miniature Curve Wars one protocol down.
-- **Education as GTM.** PT/YT mechanics are hard, so Pendle invested unusually heavily in Pendle Academy, docs, and yield-math content. With a product this complex, teaching the market is how you win users, and every explainer brought in more potential buyers.
-- **Listings as distribution.** Each new pool (a new LST, LRT, or stablecoin) imported that asset's community. Pool listings, directed by vePENDLE votes, worked like a stock exchange courting IPOs.
+- **Teaching was the marketing.** PT/YT mechanics are hard, so Pendle invested unusually heavily in Pendle Academy, docs, and yield-math content. With a product this complex, teaching the market is how you win users, and every explainer brought in more potential buyers.
+- **Each listing brought new users.** Each new pool (a new LST, LRT, or stablecoin) imported that asset's community. Pool listings, directed by vePENDLE votes, worked like a stock exchange courting IPOs.
 
-## The points meta symbiosis: PT/YT as everyone else's leverage venue
+## How Pendle profits from other protocols' points
 
 This is Pendle's version of Curve's CRV/CVX story, and the reason Pendle appears in half the other case studies in this report. When points programs took over DeFi GTM ([Ethena](ethena.md)'s Sats, [ether.fi](etherfi.md)'s loyalty points, EigenLayer restaking points), Pendle's split became a points machine. Buying YT gets you all the yield and all the points of the underlying at leverage, for a fraction of the capital, so farmers piled in. Buying PT gets you a fixed yield, paid for by those same farmers' exuberance, so fixed-income buyers piled in on the other side. The issuers (Ethena, ether.fi) got amplified TVL and deeper campaigns without spending anything extra.
 
@@ -30,15 +30,15 @@ So Pendle made money from other protocols' incentive programs. Every new points 
 
 It also works in reverse. Pendle's TVL is effectively a derivative of everyone else's incentive cycles, so when enthusiasm for points fades or funding rates fall, Pendle drains too. Pendle is now trying to remove that structural risk.
 
-## Distribution channels
+## Where its users come from
 
 Nearly all of Pendle's channels are inside DeFi and rely on composability: (a) integrations that make PTs productive elsewhere, above all PTs as collateral on Aave and Morpho, which enabled the looping meta and tied three of this report's case studies into one flow; (b) the vePENDLE aggregator layer (Penpie, Equilibria) marketing Pendle yields to their own users; (c) issuer partnerships, where every points-running protocol promoted its own Pendle pools; (d) Citadels, the institutional and non-EVM expansion track aimed at TradFi fixed-income desks and new ecosystems; and (e) Boros (2025), extending yield trading to perp funding rates, launched on Arbitrum on 5 August 2025 ([OAK Research](https://oakresearch.io/en/analyses/innovations/boros-funding-rate-futures-on-pendle)).
 
-## Current phase & honest assessment (time-sensitive)
+## Where it stood in July 2026
 
 The drawdown is ongoing. From the verified $13.39B peak (September 19, 2025), TVL fell to $3.78B by mid-January 2026, kept falling through H1 2026 to $1.45B by June 1, and sat at $1.0B on 10 July ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). That was already more than 90% off peak, in the same class as Curve's ~95%, and for the same structural reason: a venue priced off other protocols' incentive cycles decays when those cycles turn. In relative terms, current TVL sits closer to the January 2024 pre-points base ($234M) than to the peak.
 
-Pendle has responded, but none of it is proven yet. Boros moves beyond points and staking yield into perp funding rates, a market that exists whatever the cycle. Citadels goes after institutional demand for fixed income, which does not depend on the cycle either. And in January 2026 Pendle replaced vePENDLE with sPENDLE, which swaps multi-year locks for a 14-day withdrawal period ([The Block](https://www.theblock.co/post/386255/pendle-retires-vependle-multi-year-lockups-as-spendle-staking-goes-live)), part of the industry-wide retreat from rigid multi-year ve-locks (see [synthesis](../15-synthesis.md#archetypes-not-fully-covered-here)). But the decline continued for months after all three moves shipped, so the business cannot yet lean on the parts that don't depend on the cycle. Pendle remains the default venue for fixed rates and yield trading onchain. Whether fixed income can become a durable base for a business built on incentives is an open question. Check the live figure before relying on this section.
+Pendle has responded, but none of it is proven yet. Boros moves beyond points and staking yield into perp funding rates, a market that exists whatever the cycle. Citadels goes after institutional demand for fixed income, which does not depend on the cycle either. And in January 2026 Pendle replaced vePENDLE with sPENDLE, which swaps multi-year locks for a 14-day withdrawal period ([The Block](https://www.theblock.co/post/386255/pendle-retires-vependle-multi-year-lockups-as-spendle-staking-goes-live)), part of the industry-wide retreat from rigid multi-year ve-locks (see [synthesis](../15-synthesis.md#approaches-we-dont-fully-cover)). But the decline continued for months after all three moves shipped, so the business cannot yet lean on the parts that don't depend on the cycle. Pendle remains the default venue for fixed rates and yield trading onchain. Whether fixed income can become a durable base for a business built on incentives is an open question. Check the live figure before relying on this section.
 
 ## Update: December 2026
 
@@ -50,7 +50,7 @@ Where the two disagree, trust this section over the text above. [Appendix E](../
 - **Citadels has names attached.** Markets on funds from Janus Henderson, Franklin Templeton and Partners Group are live (same source).
 - **Lock-free staking replaced a model Pendle said few people used.** It blamed long lock-ups and complexity for vePENDLE's low adoption ([Cointelegraph](https://cointelegraph.com/news/pendle-replace-governance-token-after-lack-adoption)). About a third of supply is now staked across both systems (Q4 update). The sPENDLE token itself has 27.6M in supply ([Appendix D](../appendix-d-onchain-proof.md)). The rest of the reported 92M should be converted vePENDLE, which is non-transferable. That split is not verified.
 
-## GTM lessons (inference)
+## What to learn from it (our view)
 
 - Be the venue for other protocols' growth spending, so that everyone else's marketing budget becomes your order flow. After Curve, this is the strongest version of composability as distribution.
 - Survive until the market produces your use case. Pendle had two years of almost no traction before the breakout, and its moat was that it kept shipping through the bear market.

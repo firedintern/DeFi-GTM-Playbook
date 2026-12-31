@@ -2,24 +2,24 @@
 protocol: Uniswap
 category: DEX
 tvl_snapshot: "$2.6B (29 Dec 2026 DefiLlama; $3.0B on 10 July 2026, same method)"
-gtm_archetype: Developer platform
+gtm_archetype: Platform for developers
 main_channels: Aggregators, API, hooks, own chain/L2
 incentive_style: One retroactive airdrop; grants
 ---
 
-# Uniswap: Default Status Through Simplicity, Defended by Airdrop
+# Uniswap: Simple enough to become the default, defended with an airdrop
 
-## Founding wedge
+## The problem it solved first
 
 Launched November 2018 by Hayden Adams on an Ethereum Foundation grant, Uniswap's AMM replaced order books with a constant-product formula anyone could LP into. What decided it was **permissionless listing**: every new token could create its own market instantly, so every token launch in the 2020 DeFi summer marketed Uniswap. TVL grew from about $27M to $2.2B during 2020, roughly 80 times ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)).
 
-## GTM & growth levers
+## How it grew
 
 - **No token, until attacked.** SushiSwap's August 2020 vampire attack forked the code and used emissions to pull liquidity away. The threat first swelled Uniswap's own TVL, to nearly $2B, as farmers staked its LP tokens. The migration then cut it from $1.58B to $0.53B in one day, 9 to 10 September ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). SushiSwap walked away with about $810M ([Gemini](https://www.gemini.com/cryptopedia/sushiswap-uniswap-vampire-attack)). Uniswap's response, the **UNI airdrop of September 16, 2020** (400 UNI to each of 251,534 past user addresses, [Uniswap](https://blog.uniswap.org/uni)), is arguably the most consequential GTM act in DeFi history. It rewarded past loyalty instead of bribing future users, and the rest of the industry copied the format. TVL passed its pre-migration high within four days, at $2.1B on 20 September ([DefiLlama history](../../data/snapshots/2026-12-29-history-checks.csv)). UNI liquidity mining started that week too, so the airdrop does not get all the credit.
 - **Out-innovate the forks**: V3's concentrated liquidity shipped under a Business Source License. For as long as the license ran, competitors could not simply copy the code.
 - **Developers first**: thanks to open source code, SDKs, grants, and Foundation builder programs, thousands of external teams extend the protocol. Uniswap still runs no heavy ongoing emissions.
 
-## Distribution channels
+## Where its users come from
 
 Volume comes from aggregators and wallets (1inch and others), integrators using the API, the mobile wallet, UniswapX (intent-based routing), and Unichain, its own L2.
 
@@ -36,7 +36,7 @@ Where the two disagree, trust this section over the text above. [Appendix E](../
 - **V4 is close to V3.** V4 holds $0.92B and V3 $1.13B ([snapshot](../../data/snapshots/2026-12-29-defillama.csv)).
 - **The app became a place to launch and list assets.** Since June 2026 any team can set up a token auction in the web app. Aztec raised $59M from over 17,000 bidders with the same auction contracts in November 2025 ([Uniswap Labs](https://www.aol.com/articles/uniswap-labs-launches-auction-creation-192900000.html)). 430+ of Ondo's tokenized stocks and ETFs were live in Uniswap's apps by July ([Uniswap Labs](https://uniswap.substack.com/p/building-with-rwas)).
 
-## GTM lessons (inference)
+## What to learn from it (our view)
 
 - If anyone can list without permission, your users do your BD for you.
 - Rewarding past use beats bribing future users. It picks out real users and creates lasting goodwill.

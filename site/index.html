@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DeFi GTM Archetype Finder: DeFi GTM Playbook</title>
-<meta name="description" content="A ten-question diagnostic that maps your protocol to the closest go-to-market archetype from fifteen case studies of DeFi's largest winners, the trap that comes with it, and what to do next.">
-<meta property="og:title" content="DeFi GTM Archetype Finder">
-<meta property="og:description" content="Map your protocol to the closest GTM archetype from fifteen DeFi case studies. Transparent scoring, the trap that comes with each pattern, and your next moves.">
+<title>Find your growth model: DeFi GTM Playbook</title>
+<meta name="description" content="A ten-question diagnostic that maps your protocol to the closest growth model from fifteen case studies of DeFi's largest winners, the trap that comes with it, and what to do next.">
+<meta property="og:title" content="Find your DeFi growth model">
+<meta property="og:description" content="Map your protocol to the closest growth model from fifteen DeFi case studies. Transparent scoring, the trap that comes with each pattern, and your next moves.">
 <meta property="og:type" content="website">
 <style>
   @font-face {
@@ -303,7 +303,7 @@
 <div class="wrap">
   <header class="masthead">
     <div class="kicker">DeFi GTM Playbook</div>
-    <h1>The Archetype Finder</h1>
+    <h1>Find your growth model</h1>
     <div class="dateline" id="dateline">December 2026 edition · 15 protocol case studies · <a id="repoLink" href="#" target="_blank" rel="noopener">source</a></div>
     <div class="dateline print-only" id="printDateline"></div>
     <p class="lede" id="lede">Answer ten questions. If you are already building, you'll see which go-to-market
@@ -326,7 +326,7 @@
     traces back to the case studies it came from.</p>
     <p class="links-row">
       <a href="DeFi-GTM-Playbook.pdf" download>Playbook PDF</a> &nbsp;·&nbsp;
-      <a href="compare.html">Compare archetypes</a> &nbsp;·&nbsp;
+      <a href="compare.html">Compare growth models</a> &nbsp;·&nbsp;
       <a href="calculator.html">Incentive durability</a> &nbsp;·&nbsp;
       <a id="specLink" href="#" target="_blank" rel="noopener">Scoring methodology</a> &nbsp;·&nbsp;
       <a id="footerRepo" href="#" target="_blank" rel="noopener">Source on GitHub</a>
@@ -435,7 +435,7 @@
     return { totals, contribs, ranked, primary, secondary, runnerUpId, confidence, lowConfidence };
   }
 
-  const CONFIDENCE_LABEL = { high: "High confidence", mixed: "Mixed archetype", weak: "Weak fit" };
+  const CONFIDENCE_LABEL = { high: "High confidence", mixed: "Mixed model", weak: "Weak fit" };
 
   function archetypeCard(id, kind, r, mode) {
     const a = ARCHETYPES[id];
@@ -446,7 +446,7 @@
       .join(" · ");
     const bandLabel = kind === "primary" ? `<span class="band ${r.confidence}">${CONFIDENCE_LABEL[r.confidence]}</span>` : "";
     const tag = isRecommender
-      ? (kind === "secondary" ? "Runner-up" : "Suggested archetype")
+      ? (kind === "secondary" ? "Runner-up" : "Suggested growth model")
       : (kind === "secondary" ? "Secondary match" : "Primary match");
 
     const runnerUp = kind === "primary" && r.runnerUpId ? ARCHETYPES[r.runnerUpId] : null;
@@ -594,9 +594,9 @@
     let html = "";
 
     if (r.lowConfidence) {
-      const noFitTitle = isRecommender ? "The field is open, no strong lean yet" : "No single archetype fits cleanly";
+      const noFitTitle = isRecommender ? "No clear match yet" : "No single growth model fits";
       const noFitBody = isRecommender
-        ? "This is common before you've secured a real cold-start resource or distribution relationship. What would help most now is landing one of them (a parent treasury, a partner conversation, an incumbent to build on) instead of planning in the abstract."
+        ? "This is common before you've secured real starting capital, trust or a distribution partner. What would help most now is landing one of them (a parent treasury, a partner conversation, an incumbent to build on) instead of planning in the abstract."
         : "Your answers are spread across several patterns.";
       html += `
         <div class="noclean">
@@ -624,7 +624,7 @@
       html += `<div class="flags-head">Watch-outs from your answers</div>`;
       html += flags.map((f) => `<div class="flag"><strong>${esc(f.title)}</strong><p>${esc(f.text)}</p></div>`).join("");
       // Flags all point at incentive/durability risk, route to the calculator.
-      const hasMercenary = flags.some((f) => f.title === "Mercenary TVL risk");
+      const hasMercenary = flags.some((f) => f.title === "Your users may leave with the rewards");
       if (hasMercenary) {
         html += `<p class="steps-more links" style="margin-top:14px">Test whether your incentive plan would last → <a href="calculator.html">Incentive Durability calculator</a></p>`;
       }
@@ -647,13 +647,13 @@
     if (!r.lowConfidence) loadBenchmark(r.primary);
     // Rich permalink: the tab/share title reflects the actual result.
     if (r.lowConfidence) {
-      document.title = "No clean fit: DeFi GTM Archetype Finder";
+      document.title = "No clear match: find your growth model";
     } else {
-      document.title = `${ARCHETYPES[r.primary].name} (${ARCHETYPES[r.primary].exemplar}): DeFi GTM Archetype Finder`;
+      document.title = `${ARCHETYPES[r.primary].name} (${ARCHETYPES[r.primary].exemplar}): find your growth model`;
     }
     document.getElementById("restart").addEventListener("click", () => {
       answers = []; history.replaceState(null, "", location.pathname);
-      document.title = "DeFi GTM Archetype Finder: DeFi GTM Playbook";
+      document.title = "Find your growth model: DeFi GTM Playbook";
       window.scrollTo(0, 0); render();
     });
     document.getElementById("share").addEventListener("click", (e) => {
@@ -669,7 +669,7 @@
       if (r.lowConfidence) {
         verdict = isRecommender ? "No clean recommendation" : "No clean fit";
       } else {
-        const label = isRecommender ? "Suggested archetype" : "Primary match";
+        const label = isRecommender ? "Suggested growth model" : "Primary match";
         verdict = `${label}: ${ARCHETYPES[r.primary].name} (the ${ARCHETYPES[r.primary].exemplar} pattern)`;
       }
       pd.textContent = `${verdict} · Generated ${today}`;

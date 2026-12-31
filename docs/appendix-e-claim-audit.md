@@ -1,4 +1,4 @@
-# Appendix E: Claim Audit, December 2026
+# Appendix E: Claim audit, December 2026
 
 What was wrong, missing or out of date in the July 2026 edition (v13), and what replaced it. The evidence links sit next to each claim in the linked case studies.
 

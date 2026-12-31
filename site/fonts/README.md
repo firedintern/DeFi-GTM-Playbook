@@ -1,6 +1,6 @@
 # Self-hosted fonts
 
-These WOFF2 files are self-hosted so the archetype finder has zero external
+These WOFF2 files are self-hosted so the growth model finder has zero external
 network dependencies (no CDN, no Google Fonts call).
 
 - **Inter** (`inter-*.woff2`): UI text. SIL Open Font License 1.1.
