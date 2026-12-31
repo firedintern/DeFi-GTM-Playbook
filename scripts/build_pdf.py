@@ -106,7 +106,7 @@ CSS = """
 @page{size:A4;margin:20mm 18mm 18mm;
  @bottom-left{content:"DeFi GTM Playbook";font:7.5pt Inter,sans-serif;color:#767d8a}
  @bottom-right{content:counter(page);font:7.5pt Inter,sans-serif;color:#767d8a}}
-@page :first{@bottom-left{content:""}@bottom-right{content:""}}
+@page :first{margin:0;@bottom-left{content:""}@bottom-right{content:""}}
 body{font:9.6pt/1.55 Inter,sans-serif;color:#16181d;margin:0}
 section,.toc{break-before:page}
 h1{font-size:20pt;line-height:1.15;letter-spacing:-.02em;margin:0 0 5mm}
@@ -124,9 +124,16 @@ th,td{text-align:left;vertical-align:top;padding:1.4mm 1.2mm;border-bottom:.4pt 
 thead{display:table-header-group}thead th{border-bottom:.8pt solid #16181d}tr{break-inside:avoid}
 td:first-child a,.date{white-space:nowrap}p:has(+ul),p:has(+ol){break-after:avoid}
 .facts{background:#f4f2ee}.facts th{width:30mm;color:#767d8a;font-weight:400}
-.cover{padding-top:62mm}.kick{font:9pt "Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#1b4d3e}
-.cover h1{font-size:34pt;margin:5mm 0 6mm}.cover p{font-size:12pt;color:#3d434e;max-width:135mm}
-.cover .fine{font-size:8.5pt;color:#767d8a;margin-top:60mm;max-width:140mm}
+.cover{box-sizing:border-box;width:210mm;height:296.8mm;padding:20mm 20mm 17mm;background:#123a2f;color:#fff;box-shadow:0 0 0 3mm #123a2f;
+ display:flex;flex-direction:column;overflow:hidden;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.cover p{margin:0}.cover a{color:#fff;text-decoration:none}
+.cover .top,.cover .foot{display:flex;justify-content:space-between;font:8.6pt "Plex Mono",monospace;color:#b9cfc5}
+.cover .top{padding-bottom:4.5mm;border-bottom:.5pt solid #4d7265}
+.cover h1{font-size:60pt;line-height:1;letter-spacing:-.04em;margin:44mm 0 9mm}
+.cover .sub{font-size:16pt;line-height:1.42;color:#dce7e1;max-width:148mm}
+.cover .names{margin-top:auto;padding-top:5mm;border-top:.5pt solid #4d7265;columns:3;column-gap:8mm;font-size:11.5pt;line-height:1.85}
+.cover .foot{margin-top:11mm;padding-top:4.5mm;border-top:.5pt solid #4d7265}
+.cover .fine{font-size:7.8pt;line-height:1.5;color:#9db8ac;margin-top:4mm}
 .toc h2{font-size:10.5pt}.toc ul{list-style:none;padding:0}.toc a{text-decoration:none;color:#16181d}
 """
 
@@ -154,14 +161,17 @@ def main():
     missing = [h for h in re.findall(r'href="#([^"]+)"', body + toc) if h not in ids]
     if missing:
         sys.exit(f"links to missing headings: {missing}")
+    names = "".join(f"<div>{html.escape(re.search(r'^protocol: (.+)$', (ROOT / f).read_text(), re.M)[1].strip(chr(34)))}</div>"
+                    for f in dict(PARTS)["Case studies"])
     page = f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>DeFi GTM Playbook, {edition}</title>
 <style>{fonts()}{CSS}</style></head><body>
-<div class="cover"><div class="kick">Edition {edition}</div><h1>DeFi GTM Playbook</h1>
-<p>How fifteen leading DeFi protocols went to market and grew, and what a new protocol can take from them.</p>
-<p class="fine">Figures are point-in-time and will drift. Sources are linked in the text. Corrections, open questions and
-how each source was checked are in the <a href="{BLOB}docs/appendix-e-claim-audit.md">claim audit</a>. The latest version is at
-<a href="https://firedintern.github.io/DeFi-GTM-Playbook/">firedintern.github.io/DeFi-GTM-Playbook</a>.
-Research for strategy purposes, not investment advice.</p></div>
+<div class="cover"><div class="top"><span>Research report</span><span>{edition.replace(", ", " / ")}</span></div>
+<h1>DeFi GTM<br>Playbook</h1>
+<p class="sub">How fifteen leading DeFi protocols went to market and grew, and what a new protocol can take from them.</p>
+<div class="names">{names}</div>
+<div class="foot"><a href="https://firedintern.github.io/DeFi-GTM-Playbook/">firedintern.github.io/DeFi-GTM-Playbook</a><span>Open source</span></div>
+<p class="fine">Figures are point-in-time and will drift. Sources, corrections and open questions are in the
+<a href="{BLOB}docs/appendix-e-claim-audit.md">claim audit</a> on GitHub. Research for strategy purposes, not investment advice.</p></div>
 <div class="toc"><h1>Contents</h1>{toc}</div>{body}</body></html>"""
     with tempfile.TemporaryDirectory() as tmp:
         src = pathlib.Path(tmp) / "playbook.html"
