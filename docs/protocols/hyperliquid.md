@@ -37,14 +37,15 @@ Hyperliquid opened its exchange to outside partners in three steps, and other pr
 HIP-3 changed the exchange. It went from about 2% of volume at the start of 2026 to around half in July, mostly from stock, index and commodity perps ([The Block](https://www.theblock.co/news/defi/2026-07-13-hyperliquid-hip-3-markets-surge-50-perp-volume-onchain-stock-trading-grows-408064)). On 29 December it was 31% of 24-hour volume and 41% of open interest ([Appendix D](../appendix-d-onchain-proof.md#hyperliquid)).
 
 ```
-   Deep order book + HLP liquidity
-        |
-        v
-   Traders pay fees --> fund buys HYPE --> HYPE is worth staking
-        ^                                        |
-        |                                        v
-   More users and markets <-- wallets (builder codes)
-                              deployers (HIP-3, staked HYPE)
+Hyperliquid growth loop: fees, token, partners
+
+1. Deep order book and HLP liquidity
+        -> 2. Traders pay fees
+        -> 3. The fund buys HYPE
+        -> 4. HYPE is worth staking
+        -> 5. Wallets and deployers plug in (builder codes, HIP-3 with staked HYPE)
+        -> 6. More users and markets
+        -> loops back to 1
 ```
 
 ## Where it stands in December 2026

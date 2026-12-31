@@ -2,7 +2,7 @@
 
 If you are new to how DeFi protocols grow, skim [Appendix B: key terms](appendix-b-glossary.md) first. It defines the terms (looping, LSTs/LRTs, points seasons, veTokenomics) that the case studies assume you already know.
 
-Read the [Cross-Protocol Synthesis](15-synthesis.md) first for the patterns, then jump to the case studies that match your problem. The table lists common situations and what to read for each.
+Read the [What the fifteen protocols have in common](15-synthesis.md) first for the patterns, then jump to the case studies that match your problem. The table lists common situations and what to read for each.
 
 | If you are working on... | Read these case studies | Key idea |
 |---|---|---|

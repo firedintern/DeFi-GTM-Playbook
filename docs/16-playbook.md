@@ -16,4 +16,4 @@ These steps come from the fifteen cases, in rough order. Each one names the prot
 - **If a trend brought your early TVL, plan your next product before rewards shrink** ([EigenCloud](protocols/eigencloud.md), [ether.fi](protocols/etherfi.md)): ether.fi's card handles about $5M a day, though its profit after cashback is unproven. EigenCloud also moved early, but its platform found almost no paying demand and is being wound down. Move before churn shows up in the data, because by then it is too late, but the new product also has to earn.
 - **Rebuild while you're ahead** ([Uniswap](protocols/uniswap.md), [Aave](protocols/aave.md)): once you are the category default, bring distribution in-house (own chain, own app, own card) before the category commoditizes.
 
-See also: [Cross-Protocol Synthesis](15-synthesis.md) for the underlying pattern analysis, and [How to Use This Document as a Builder](17-builders-guide.md) for a situation-to-reading map.
+See also: [What the fifteen protocols have in common](15-synthesis.md) for the underlying pattern analysis, and [Where to start if you're building](17-builders-guide.md) for a situation-to-reading map.

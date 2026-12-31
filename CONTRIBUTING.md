@@ -26,7 +26,7 @@ If a claim is about a past TVL, supply or revenue figure, `python3 scripts/check
 - Write "onchain" and "offchain", with no hyphen.
 - Write like a person, titles included: plain words in sentence case. Cut run-ups ("the key point is"), "not X but Y" when nobody claimed X, and closing lines that repeat the paragraph.
 - No em dashes or en dashes. Use a comma, a colon or a new sentence, and a plain hyphen in ranges (2020-21).
-- The PDF is built from `docs/` on every deploy. To preview it, run `pip install markdown-it-py==3.0.0` and `python3 scripts/build_pdf.py`.
+- The PDF is built from `docs/` on every deploy. To preview it, run `pip install markdown-it-py==3.0.0 pypdf==6.21.4` and `python3 scripts/build_pdf.py`.
 
 ## How to cite
 
