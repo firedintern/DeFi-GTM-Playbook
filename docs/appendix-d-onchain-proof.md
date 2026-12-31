@@ -1,4 +1,4 @@
-# Appendix D: Onchain Proof
+# Appendix D: Onchain proof
 
 You can check some claims in this playbook on Ethereum yourself, without a news source. This page lists those checks and their latest results.
 
@@ -87,7 +87,7 @@ Read at 2026-12-29 22:42 UTC.
 
 Add an entry to [data/onchain/checks.json](../data/onchain/checks.json): the contract, the function, its 4-byte selector (`cast sig "totalSupply()"` prints it), and a link showing where the address came from. Then run the script with `--write`, which saves the results and refreshes the table above.
 
-## Proofs still wanted
+## Checks we still need
 
 These claims could be proven onchain but have no verified transaction or contract here yet. Good first contributions:
 

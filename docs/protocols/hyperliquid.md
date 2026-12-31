@@ -2,16 +2,16 @@
 protocol: Hyperliquid
 category: Perpetuals exchange on its own chain
 tvl_snapshot: "$7.07B (29 Dec 2026 DefiLlama; $5.89B on 10 July 2026, same method). Mostly trader collateral"
-gtm_archetype: Owned venue, opened to builders
+gtm_archetype: Own exchange, opened to partners
 main_channels: Own front end; wallets via builder codes; HIP-3 market deployers
 incentive_style: Points then one large airdrop; fees buy back HYPE
 ---
 
-# Hyperliquid: The Exchange That Launched Without Investors, Then Rented Out Its Order Book
+# Hyperliquid: The exchange that launched without investors, then opened up to partners
 
 Added in the December 2026 edition. Sources are linked inline, and [Appendix E](../appendix-e-claim-audit.md) records which ones were opened. Chain figures are from [Appendix D](../appendix-d-onchain-proof.md#hyperliquid) and can be re-run with one command.
 
-## Founding wedge
+## The problem it solved first
 
 Traders wanted the speed of a centralized exchange without handing over custody. Hyperliquid built a blockchain around one application to give them that: a fully onchain order book for perpetual futures.
 
@@ -19,14 +19,14 @@ The team were market makers first. They ran proprietary crypto trading from 2020
 
 They also took no outside money. The docs state that Hyperliquid Labs is self-funded. That became a selling point, because with no investors to pay, the token could go to users.
 
-## GTM & growth levers
+## How it grew
 
 - **Points for a year, then one large airdrop.** Points ran from 1 November 2023 to 1 May 2024 at 1M a week, then from 29 May to November 2024 at 700K a week. Affiliates earned one point for every four their referrals earned ([docs](https://hyperliquid.gitbook.io/hyperliquid-docs/points)). HYPE launched on 29 November 2024.
 - **The airdrop was smaller than usually quoted.** The announced figure was 31% of supply ([Eco](https://eco.com/support/en/articles/15039718-hyperliquid-airdrop-hype-genesis-facts-and-season-2-status)). The chain's own genesis record shows 270.9M HYPE, or 27.1%, going to 94,019 addresses. The missing 39M appears to sit in the future-emissions balance, which is larger than announced by the same amount.
-- **A house vault solved the cold start.** Anyone can deposit in HLP, which makes markets, takes over liquidations and earns part of the fees ([docs](https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/vaults/protocol-vaults)). New markets had liquidity without paying outside market makers. HLP holds $140M today, down from a $610M peak in August 2025, with $142M of all-time profit ([Appendix D](../appendix-d-onchain-proof.md#hyperliquid)).
+- **A house vault provided the first liquidity.** Anyone can deposit in HLP, which makes markets, takes over liquidations and earns part of the fees ([docs](https://hyperliquid.gitbook.io/hyperliquid-docs/hypercore/vaults/protocol-vaults)). New markets had liquidity without paying outside market makers. HLP holds $140M today, down from a $610M peak in August 2025, with $142M of all-time profit ([Appendix D](../appendix-d-onchain-proof.md#hyperliquid)).
 - **Fees buy the token by rule.** Trading fees go to HLP, market deployers and the Assistance Fund. The fund converts its share to HYPE automatically and the docs count that HYPE as burned ([docs](https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees)). It holds 50.6M HYPE that cost $1.55B ([Appendix D](../appendix-d-onchain-proof.md#hyperliquid)).
 
-## Distribution: from own front end to other people's
+## Where its users come from: its own app, then other people's
 
 Hyperliquid opened its exchange to outside partners in three steps, and other protocols could copy them.
 
@@ -37,17 +37,18 @@ Hyperliquid opened its exchange to outside partners in three steps, and other pr
 HIP-3 changed the exchange. It went from about 2% of volume at the start of 2026 to around half in July, mostly from stock, index and commodity perps ([The Block](https://www.theblock.co/news/defi/2026-07-13-hyperliquid-hip-3-markets-surge-50-perp-volume-onchain-stock-trading-grows-408064)). On 29 December it was 31% of 24-hour volume and 41% of open interest ([Appendix D](../appendix-d-onchain-proof.md#hyperliquid)).
 
 ```
-   Deep order book + HLP liquidity
-        |
-        v
-   Traders pay fees --> fund buys HYPE --> HYPE is worth staking
-        ^                                        |
-        |                                        v
-   More users and markets <-- wallets (builder codes)
-                              deployers (HIP-3, staked HYPE)
+Hyperliquid growth loop: fees, token, partners
+
+1. Deep order book and HLP liquidity
+        -> 2. Traders pay fees
+        -> 3. The fund buys HYPE
+        -> 4. HYPE is worth staking
+        -> 5. Wallets and deployers plug in (builder codes, HIP-3 with staked HYPE)
+        -> 6. More users and markets
+        -> loops back to 1
 ```
 
-## Current phase & honest assessment (time-sensitive)
+## Where it stands in December 2026
 
 - **The business is large.** DefiLlama shows [$112M of fees and $84.5M of revenue](https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyRevenue) over 30 days, and $736M of revenue over a year. The first week of December set a record at $39M of fees ([Cointelegraph](https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline)), so the 30-day figure is flattered by one volatile week.
 - **TVL is the wrong scoreboard.** The $7.07B is mostly trader collateral, not deposits seeking yield. Do not rank it against Aave or Lido. Use open interest and fees.
@@ -63,7 +64,7 @@ HIP-3 changed the exchange. It went from about 2% of volume at the start of 2026
 - Current market share. Against centralized exchanges, The Block put it at a record 6.63% of monthly perp volume in May 2026 ([The Block](https://www.theblock.co/post/403384/hyperliquid-record-share-global-perps-market-hip-3-tops-62-billion-monthly-volume)). For onchain perps alone, published 2026 figures range from 44% to over 70%, so none is quoted here as fact.
 - How much volume arrives through third-party front ends.
 
-## GTM lessons (inference)
+## What to learn from it (our view)
 
 - Win on product first, then open the platform. Builder codes and HIP-3 worked because there was already an order book worth plugging into.
 - Pay distributors from the flow they bring. Builder codes cost the protocol nothing up front and end when the volume does.

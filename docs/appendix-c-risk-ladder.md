@@ -1,10 +1,10 @@
-# Appendix C: The Risk Ladder
+# Appendix C: The risk ladder
 
 Any protocol that advertises an APY is also saying something about risk, whether it means to or not. Two products at 8% APY are not the same offer if one carries smart-contract risk on a single audited lending pool and the other carries 3x liquidation risk on a looped position. **Compare APY per unit of risk, never APY alone.** The risks to count are smart-contract risk (bugs, exploits), oracle risk (mispriced collateral), liquidity risk (cannot exit at NAV), counterparty risk (issuer or exchange fails), leverage risk (liquidation cascade), and adverse-selection risk (informed traders extract value from passive positions).
 
-This matters for GTM as well as for allocation, because **a protocol's risk rung determines which customers it can actually sell to, and how sensitive they are to incentives.** A protocol pitching 20%+ via looping is not after the same depositor as one pitching 4% via staking. Its depositors are fewer, more risk-tolerant, and typically more mercenary, and the [incentive-quality test](15-synthesis.md#incentive-architecture-quality-mercenary-tvl-vs-durable-loops) already treats them with more suspicion. If you present a high-risk strategy as a low-risk one, whoever believes you takes on a tail risk nobody has priced.
+This matters for GTM as well as for allocation, because **a protocol's risk rung determines which customers it can actually sell to, and how sensitive they are to incentives.** A protocol pitching 20%+ via looping is not after the same depositor as one pitching 4% via staking. Its depositors are fewer, more risk-tolerant, and typically more mercenary, and the [incentive-quality test](15-synthesis.md#rewards-that-keep-users-vs-rewards-that-rent-them) already treats them with more suspicion. If you present a high-risk strategy as a low-risk one, whoever believes you takes on a tail risk nobody has priced.
 
-## The eight-rung ladder (adapted from Re7 Capital, safest to most aggressive)
+## The eight rungs, safest to riskiest (adapted from Re7 Capital)
 
 | Rung | Strategy | Indicative APY | Primary risks | Case studies on this rung |
 |---|---|---|---|---|
@@ -17,14 +17,14 @@ This matters for GTM as well as for allocation, because **a protocol's risk rung
 | 7 | **Looping**: post a yield-bearing token as collateral, borrow stablecoins, buy more of the same token, repeat | 10-25%+ at 3-5x leverage | Liquidation cascade; multiplies incentive sensitivity (leveraged TVL leaves fast when rewards fall, see [B.2](appendix-b-glossary.md#b2-credit-leverage-and-looping)) | [Ethena](protocols/ethena.md)-style sUSDe looping through Aave/Morpho, [Pendle](protocols/pendle.md) PT/YT leverage |
 | 8 | **Basis trading**: long spot, short the corresponding perpetual, capture the funding rate delta-neutral | 10-20%+ | Exchange counterparty risk, funding-rate reversal in a downtrend, execution slippage on unwind | [Ethena](protocols/ethena.md) |
 
-## The GTM reading
+## What it means for growth
 
-- **Ethena and Pendle appear on three and two rungs respectively**, because both exist to let a user (or another protocol) move up and down this ladder inside a single product. Ethena's sUSDe is rung 3 held plainly, rung 7 when looped, and the basis trade funding it is rung 8. Pendle lets a single yield source be split into a rung-5 fixed claim (PT) and, per [its case study](protocols/pendle.md#the-points-meta-symbiosis-ptyt-as-everyone-elses-leverage-venue), a leveraged claim (YT) that functions like rung 7. Letting users *choose their rung* is a distribution strategy as well as a product feature.
-- **A protocol's rung is a segmentation choice, whether deliberate or not.** [Lido](protocols/lido.md) competing at rung 1 and [JustLend](protocols/justlend.md) or [Aave](protocols/aave.md) competing at rung 4 are selling to depositors who want yield without actively managing risk. That market is much larger, stickier, and less mercenary than rungs 6-8, which fits the finding that liquidity-first and lending archetypes built the deepest, most durable TVL bases (see [synthesis](15-synthesis.md#incentive-architecture-quality-mercenary-tvl-vs-durable-loops)).
+- **Ethena and Pendle appear on three and two rungs respectively**, because both exist to let a user (or another protocol) move up and down this ladder inside a single product. Ethena's sUSDe is rung 3 held plainly, rung 7 when looped, and the basis trade funding it is rung 8. Pendle lets a single yield source be split into a rung-5 fixed claim (PT) and, per [its case study](protocols/pendle.md#how-pendle-profits-from-other-protocols-points), a leveraged claim (YT) that functions like rung 7. Letting users *choose their rung* is a distribution strategy as well as a product feature.
+- **A protocol's rung picks its customers, on purpose or not.** [Lido](protocols/lido.md) competing at rung 1 and [JustLend](protocols/justlend.md) or [Aave](protocols/aave.md) competing at rung 4 are selling to depositors who want yield without actively managing risk. That market is much larger, stickier, and less mercenary than rungs 6-8, which fits the finding that liquidity-first and lending protocols built the deepest, most durable TVL bases (see [synthesis](15-synthesis.md#rewards-that-keep-users-vs-rewards-that-rent-them)).
 - **High-rung strategies borrow credibility from low-rung ones.** Curve's stable AMM (rung 2) and Aave/Morpho's lending markets (rung 4) are the collateral venues that make looping (rung 7) possible at all. The riskiest rungs rest on the safest ones, which is why protocol integrations (Section B.1's ["composability" entry](appendix-b-glossary.md#b1-liquidity-trading-and-composability)) matter as much for risk transmission as for distribution.
-- **Watch for a high rung sold as a low one.** If a protocol's headline APY doesn't disclose which of the six risk categories the depositor is taking on, it is misleading people about yield the way others do about TVL, AUM or compliance (see the [failure modes](15-synthesis.md#common-gtm-failure-modes-anti-playbook)).
+- **Watch for a high rung sold as a low one.** If a protocol's headline APY doesn't disclose which of the six risk categories the depositor is taking on, it is misleading people about yield the way others do about TVL, AUM or compliance (see the [common mistakes](15-synthesis.md#common-mistakes)).
 
-## December 2026 note: rungs are connected
+## December 2026 note: one rung can bring down another
 
 The April 2026 Kelp exploit moved a bridge failure in a restaking token into Aave's WETH pool ([case study](protocols/aave.md#update-december-2026)). Depositors who chose plain lending on rung 4 ended up exposed to a bridge they had never picked. A rung describes the product you bought, not everything it touches.
 
@@ -38,6 +38,6 @@ Adapted from [DefiLlama's risk and yield guides](https://github.com/DefiLlama/de
 4. **Concentration.** Check how many depositors hold most of the money. In June 2026 four wallets held 39% of sUSDS ([Spark](protocols/spark.md)).
 5. **Exit size.** Compare your position with the liquidity available today, not with TVL.
 
-## Source and scope note
+## Sources and limits
 
-Ladder structure, rung ordering, and indicative APY ranges adapted from a public Re7 Capital risk-ladder framework ([May 2026 weekly](https://re7research.substack.com/p/the-weekly-18th-may-2026) is the closest public version we found). The APY ranges are Re7's or the July edition's, and were not re-measured. Case-study mappings, the GTM reading, and all cross-references to this report's other sections are original to this document. Use this appendix to read the case studies, not as investment advice. APY ranges are indicative and will drift (see [README](../README.md#methodology-and-how-to-read-claims)).
+Ladder structure, rung ordering, and indicative APY ranges adapted from a public Re7 Capital risk-ladder framework ([May 2026 weekly](https://re7research.substack.com/p/the-weekly-18th-may-2026) is the closest public version we found). The APY ranges are Re7's or the July edition's, and were not re-measured. Case-study mappings, the GTM reading, and all cross-references to this report's other sections are original to this document. Use this appendix to read the case studies, not as investment advice. APY ranges are indicative and will drift (see [README](../README.md#how-we-work-and-how-to-read-the-claims)).
