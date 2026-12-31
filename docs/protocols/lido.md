@@ -19,7 +19,7 @@ Lido launched on 20 December 2020 ([Lido](https://blog.lido.fi/lido-development-
 - **Integrations came first.** stETH was pushed as collateral into Aave, Maker, and Terra's Anchor. Each integration brought in another protocol's users and helped make stETH DeFi's default yield-bearing asset.
 - **Referral program (July 2021)** paying LDO for referred stake. The proposal set 15 LDO per ETH staked, not per staker, from a 15M LDO pool ([Lido forum](https://research.lido.fi/t/lido-referral-program/715)). Network effects did the rest: deep liquidity attracted integrations, and integrations attracted stake. That took Lido to about 32% of staked ETH in October 2023 ([GSR, via CoinMarketCap](https://coinmarketcap.com/academy/article/lido-daos-staking-dominance)).
 - **Backers who added credibility.** LDO launched January 2021 with only a small airdrop to early stakers, 0.4% of supply ([Lido](https://blog.lido.fi/introducing-ldo/)), plus liquidity mining. There was no large retroactive airdrop. VC backing led by Paradigm (2021), joined by Dragonfly, Coinbase Ventures and others, gave Lido credibility while it was still unproven.
-- **Decentralization helped it grow.** The Community Staking Module and Distributed Validator Technology (Obol, SSV) were funded early, to answer the "Lido too big" criticism before it put institutions off.
+- **Decentralizing to answer critics.** The Community Staking Module and Distributed Validator Technology (Obol, SSV) were funded early, to answer the "Lido too big" criticism before it put institutions off.
 
 ```
 Lido growth loop: liquidity as the product
